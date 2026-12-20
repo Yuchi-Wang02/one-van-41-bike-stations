@@ -1,0 +1,2 @@
+# Count the SQL files in the language bar of the repository page.
+*.sql linguist-detectable linguist-language=SQL
