@@ -1,0 +1,288 @@
+{
+ "source": "Capital Bikeshare station feed (GBFS 2.3 station_information)",
+ "url": "https://gbfs.lyft.com/gbfs/2.3/dca-cabi/en/station_information.json",
+ "read_utc": "2026-12-20 02:56",
+ "note": "Dock counts are as listed on the read date; they may have differed in March 2024 to 2026.",
+ "stations": {
+  "30200": {
+   "name": "9th St & Pennsylvania Ave NW",
+   "lat": 38.89428,
+   "lon": -77.023979,
+   "docks": 27,
+   "feed_id": "5d8b76d9-ae82-464b-87f1-37553a9fec6c"
+  },
+  "31064": {
+   "name": "Gravelly Point",
+   "lat": 38.865029,
+   "lon": -77.039511,
+   "docks": 17,
+   "feed_id": "08256742-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31090": {
+   "name": "Long Bridge Park / Long Bridge Dr & 6th St S",
+   "lat": 38.865553,
+   "lon": -77.05003,
+   "docks": 15,
+   "feed_id": "0825fb66-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31108": {
+   "name": "4th & M St SW",
+   "lat": 38.876815788790616,
+   "lon": -77.01752425622902,
+   "docks": 26,
+   "feed_id": "08247896-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31129": {
+   "name": "15th St & Pennsylvania Ave NW",
+   "lat": 38.89646474748647,
+   "lon": -77.0333808660507,
+   "docks": 19,
+   "feed_id": "3d461075-4edb-497f-89d7-b7beb7595b20"
+  },
+  "31204": {
+   "name": "20th & E St NW",
+   "lat": 38.8963,
+   "lon": -77.045,
+   "docks": 15,
+   "feed_id": "08247aa4-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31206": {
+   "name": "19th & E Street NW",
+   "lat": 38.895734,
+   "lon": -77.043368,
+   "docks": 11,
+   "feed_id": "082482b3-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31217": {
+   "name": "USDA / 12th & C St SW",
+   "lat": 38.886291,
+   "lon": -77.028292,
+   "docks": 39,
+   "feed_id": "08249b7f-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31218": {
+   "name": "L'Enfant Plaza / 7th & C St SW",
+   "lat": 38.886266,
+   "lon": -77.022241,
+   "docks": 15,
+   "feed_id": "08249d44-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31219": {
+   "name": "10th St & Constitution Ave NW",
+   "lat": 38.893028,
+   "lon": -77.026013,
+   "docks": 47,
+   "feed_id": "08249dad-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31220": {
+   "name": "21st & E St NW",
+   "lat": 38.8961140441491,
+   "lon": -77.04661488533019,
+   "docks": 15,
+   "feed_id": "08249cd3-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31231": {
+   "name": "14th & D St NW / John A Wilson Building",
+   "lat": 38.894514,
+   "lon": -77.031617,
+   "docks": 41,
+   "feed_id": "0824c69b-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31235": {
+   "name": "19th St & Constitution Ave NW",
+   "lat": 38.89221235271478,
+   "lon": -77.04307436943054,
+   "docks": 35,
+   "feed_id": "0824cd3d-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31240": {
+   "name": "Ohio Dr & West Basin Dr SW / MLK & FDR Memorials",
+   "lat": 38.88412,
+   "lon": -77.04657,
+   "docks": 35,
+   "feed_id": "0824e68d-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31243": {
+   "name": "4th & C St SW",
+   "lat": 38.88637194054526,
+   "lon": -77.01770067214966,
+   "docks": 48,
+   "feed_id": "08250371-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31244": {
+   "name": "4th & E St SW",
+   "lat": 38.88412,
+   "lon": -77.017445,
+   "docks": 23,
+   "feed_id": "082513a4-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31247": {
+   "name": "Jefferson Dr & 14th St SW",
+   "lat": 38.8885525,
+   "lon": -77.032427,
+   "docks": 27,
+   "feed_id": "08252260-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31248": {
+   "name": "Smithsonian-National Mall / Jefferson Dr & 12th St SW",
+   "lat": 38.888774,
+   "lon": -77.028694,
+   "docks": 27,
+   "feed_id": "082522f0-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31249": {
+   "name": "Jefferson Memorial",
+   "lat": 38.879819,
+   "lon": -77.037413,
+   "docks": 29,
+   "feed_id": "082527e7-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31258": {
+   "name": "Lincoln Memorial",
+   "lat": 38.888255,
+   "lon": -77.0494365,
+   "docks": 27,
+   "feed_id": "08254284-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31259": {
+   "name": "20th St & Virginia Ave NW",
+   "lat": 38.894722,
+   "lon": -77.045128,
+   "docks": 20,
+   "feed_id": "082543d4-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31261": {
+   "name": "Virginia Ave & C St NW",
+   "lat": 38.894112,
+   "lon": -77.044334,
+   "docks": 15,
+   "feed_id": "0824f16b-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31273": {
+   "name": "Hains Point/Buckeye & Ohio Dr SW",
+   "lat": 38.878433,
+   "lon": -77.03023,
+   "docks": 17,
+   "feed_id": "0825bb32-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31284": {
+   "name": "18th & C St NW",
+   "lat": 38.893511,
+   "lon": -77.041544,
+   "docks": 19,
+   "feed_id": "08261aba-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31287": {
+   "name": "10th St & L'Enfant Plaza SW",
+   "lat": 38.88432272414662,
+   "lon": -77.02601015567778,
+   "docks": 24,
+   "feed_id": "08261d9d-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31289": {
+   "name": "Henry Bacon Dr & Lincoln Memorial Circle NW",
+   "lat": 38.890539,
+   "lon": -77.049383,
+   "docks": 21,
+   "feed_id": "0826233f-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31290": {
+   "name": "17th St & Independence Ave SW",
+   "lat": 38.888097,
+   "lon": -77.038325,
+   "docks": 21,
+   "feed_id": "082623bf-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31292": {
+   "name": "22nd St & Constitution Ave NW",
+   "lat": 38.892441,
+   "lon": -77.048947,
+   "docks": 24,
+   "feed_id": "08263c43-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31294": {
+   "name": "7th & E St SW",
+   "lat": 38.88345,
+   "lon": -77.021741,
+   "docks": 20,
+   "feed_id": "082654f4-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31321": {
+   "name": "15th St & Constitution Ave NW",
+   "lat": 38.892244,
+   "lon": -77.033234,
+   "docks": 20,
+   "feed_id": "99e66f13-6f03-4872-9f34-bcd92fe519fd"
+  },
+  "31429": {
+   "name": "Rock Creek Pkwy & Pkwy Dr NW",
+   "lat": 38.8919,
+   "lon": -77.054517,
+   "docks": 20,
+   "feed_id": "2061579755230425156"
+  },
+  "31609": {
+   "name": "Maine Ave & 7th St SW",
+   "lat": 38.878693599396954,
+   "lon": -77.02305436134338,
+   "docks": 21,
+   "feed_id": "0824a68f-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31633": {
+   "name": "Independence Ave & L'Enfant Plaza SW/DOE",
+   "lat": 38.887332,
+   "lon": -77.026141,
+   "docks": 23,
+   "feed_id": "08256e7b-1f3f-11e7-bf6b-3863bb334450"
+  },
+  "31646": {
+   "name": "Maine Ave & 9th St SW",
+   "lat": 38.88044,
+   "lon": -77.025236,
+   "docks": 15,
+   "feed_id": "f33b7c9d-11ff-4059-94e4-4a1206acd7a6"
+  },
+  "31666": {
+   "name": "4th & G St SW",
+   "lat": 38.881116725009335,
+   "lon": -77.01769933104515,
+   "docks": 19,
+   "feed_id": "3f177fa3-6267-4138-82b3-6b528d71d3b2"
+  },
+  "31673": {
+   "name": "Waterfront Park",
+   "lat": 38.874820772513424,
+   "lon": -77.0207878947258,
+   "docks": 19,
+   "feed_id": "94b1507c-7f76-483c-b06a-a4131e0b5970"
+  },
+  "31674": {
+   "name": "Maine Ave & Water St SW",
+   "lat": 38.87674677186661,
+   "lon": -77.02094480395317,
+   "docks": 19,
+   "feed_id": "a41e5bd2-b599-4c47-a36f-31ffa2e2dd0b"
+  },
+  "31678": {
+   "name": "4th & O St SW",
+   "lat": 38.872964,
+   "lon": -77.017585,
+   "docks": 15,
+   "feed_id": "9c6fb0a8-d371-433f-b52e-ca47881156b3"
+  },
+  "31950": {
+   "name": "Long Bridge Aquatic Center",
+   "lat": 38.87056104566178,
+   "lon": -77.04409494996071,
+   "docks": 12,
+   "feed_id": "065defed-8e90-46b9-a106-28d590704cf8"
+  },
+  "33200": {
+   "name": "17th St & New York Ave NW",
+   "lat": 38.896604,
+   "lon": -77.039778,
+   "docks": 15,
+   "feed_id": "47ea64ba-00cd-4762-a90c-240244d1e4c8"
+  }
+ }
+}

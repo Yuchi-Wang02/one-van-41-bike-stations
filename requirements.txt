@@ -1,0 +1,7 @@
+# Python 3.12 or newer. The published numbers come out the same with pandas 2.2 and with pandas 3.0.
+pandas>=2.2.3,<4
+numpy>=1.26,<3
+scipy>=1.11,<2
+openpyxl>=3.1,<4        # excel/build_planner.py
+pillow>=10.1,<13        # docs/art/make_pictures.py
+pytest>=8,<10           # tests/
