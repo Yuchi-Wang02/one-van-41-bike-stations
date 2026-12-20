@@ -1,0 +1,51 @@
+# Rebuilds every published number from the official trip files. The build fails if one of them comes out different.
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install the libraries
+        run: python -m pip install -r requirements.txt
+
+      - name: Pencil tests, no data needed
+        run: python -m pytest tests/test_by_hand.py
+
+      - name: Keep the trip files between runs
+        uses: actions/cache@v5
+        with:
+          path: data/raw
+          key: trip-files-2024-03-2025-03-2026-03
+
+      - name: Fetch the official trip files
+        run: python -m playbook.fetch
+
+      - name: Throw the published numbers away and make them again
+        run: |
+          rm -r results/*.csv results/summary.json results/sql predictions/2027.json docs/data/site.js
+          python -m playbook.run_all
+          python sql/run_sql.py
+          python -m playbook.site_data
+
+      - name: Compare with the published numbers
+        run: python tests/compare_results.py
+
+      - name: All tests
+        run: python -m pytest
