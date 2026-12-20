@@ -1,0 +1,15 @@
+# The trip files: their license does not allow publishing them again. "python -m playbook.fetch" gets them.
+data/raw
+*-capitalbikeshare-tripdata*
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Left behind by the computer and by Excel
+.DS_Store
+~$*
