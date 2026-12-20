@@ -70,20 +70,20 @@ def replay(days, day, opening, parked=None, leave=None, corral=False, vans=0, va
     """Run one day.
 
     opening  {station: bikes at 05:00}
-    parked   {station: (from hour, to hour)}: a van waits at this rack and takes bikes to the depot, as in rack.py
-    leave    the bikes it leaves in the rack (None: as many as at 05:00)
-    corral   people stay at the parked van's rack and take bikes beside it, also while the van is away;
-             after the shift the van goes on until no bike stands beside the rack
+    parked   {station: (from hour, to hour)}: a van waits at this station and takes bikes to the depot, as in rack.py
+    leave    the bikes it leaves in the station (None: as many as at 05:00)
+    corral   people stay at the parked van's station and take bikes beside it, also while the van is away;
+             after the shift the van goes on until no bike stands beside the station
     vans     number of vans that serve every station and react to the live docks, between van_hours
-    van_rule (a, b, c): they take racks fuller than a down to b, and fill racks emptier than c up to half
+    van_rule (a, b, c): they take stations fuller than a down to b, and fill stations emptier than c up to half
     first    a station that these vans put first: they go there whenever half a load waits. The load is what stands above the
              05:00 number when they set off, so riders who come or go during the drive change what is left
-    depot_km how far the depot is from every station (None: there is none, vans unload only at other racks)
+    depot_km how far the depot is from every station (None: there is none, vans unload only at other stations)
     shuttle  (bikes at 14th St, free docks at 12th St) that trigger a run of up to ten bikes over the 324 m
     points   share of riders who accept a reward for returning at 12th St when 14th St is nearly full
     spill=False   riders who find no dock leave the area
     docks_factor, docks_at = {station: docks}   what if there were more or fewer docks
-    ebikes_need_docks=False   an e-bike may lock up beside a full rack
+    ebikes_need_docks=False   an e-bike may lock up beside a full station
     record   optional list that collects (minute, station, what happened, stock)
     """
     here = stations_in(int(day[:4]))
@@ -91,7 +91,7 @@ def replay(days, day, opening, parked=None, leave=None, corral=False, vans=0, va
     docks.update({s: n for s, n in (docks_at or {}).items() if s in docks})
     stock = {s: min(opening[s], docks[s]) for s in here}
     shift = {s: (a * 60, b * 60) for s, (a, b) in (parked or {}).items() if s in docks}
-    back = {s: begin for s, (begin, _) in shift.items()}                    # when the parked van is at its rack again
+    back = {s: begin for s, (begin, _) in shift.items()}                    # when the parked van is at its station again
     keep = {s: stock[s] if leave is None else leave for s in shift}
     first = (first, stock[first]) if first else (None, 0)
     docks[DEPOT], stock[DEPOT] = 10**6, 0
@@ -215,7 +215,7 @@ def replay(days, day, opening, parked=None, leave=None, corral=False, vans=0, va
 def next_job(at, load, stations, stock, coming, docks, rule, first, depot_km, drive):
     """Where a free van goes: the stop that fixes the most docks per minute of work.
 
-    If no rack needs it and it is at least half loaded, it unloads where that is quickest: at a rack with room or at the depot.
+    If no station needs it and it is at least half loaded, it unloads where that is quickest: at a station with room or at the depot.
     If half a load waits at the station that comes first, it goes there, and unloads beforehand if it has to.
     """
     fuller_than, down_to, emptier_than = rule

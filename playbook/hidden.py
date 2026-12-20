@@ -6,13 +6,13 @@ Trying every possible opening stock and keeping the smallest answer gives a floo
 at least this many bikes were moved, however well the station was stocked that morning.
 
 The published floor counts classic bikes only. A classic bike must be returned to a dock;
-an e-bike can sometimes be locked beside a full rack, so e-bikes cannot prove anything here.
+an e-bike can sometimes be locked beside a full station, so e-bikes cannot prove anything here.
 """
 import numpy as np
 
 
 def forced_moves(steps, docks, opening):
-    """Bikes brought in and carried away if somebody acts only when the rack is empty or full."""
+    """Bikes brought in and carried away if somebody acts only when the station is empty or full."""
     stock, added, removed = opening, 0, 0
     for step in steps:                      # -1 = a ride starts here, +1 = a ride ends here
         stock += step

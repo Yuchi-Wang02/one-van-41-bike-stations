@@ -7,7 +7,7 @@ import json
 import numpy as np
 import pandas as pd
 
-from . import bloom, config as cfg, experiments as ex
+from . import config as cfg, experiments as ex
 from .rack import one_day
 
 
@@ -35,7 +35,7 @@ def when(refusals, minutes=10):
 
 
 def road(moves, opening, minutes=10):
-    """Bikes that would stand at the rack if it had endless docks, from 05:00, highest value per step."""
+    """Bikes that would stand at the station if it had endless docks, from 05:00, highest value per step."""
     out, k, level = [], 0, opening
     for end in range(cfg.DAY_START_H * 60 + minutes, 24 * 60 + 1, minutes):
         top = level
@@ -78,17 +78,12 @@ def main():
             van[km] = {"loads": [[int(m), n] for m, n in day(24)["loads"]], "refused": {half * 30: when(day(half / 2)["refusals"]) for half in range(22, 45)}}
         home.append({"day": d, "road": road(moves, opening), "never": when(one_day(moves, cfg.DOCKS_14, opening)["refusals"]), "van": van})
 
-    plans, summary = read("compare_plans"), json.loads((cfg.RESULTS / "summary.json").read_text())
-    by_day = plans.pivot_table(index="plan", columns="day", values="failed", sort=False)
+    summary = json.loads((cfg.RESULTS / "summary.json").read_text())
     site = {
         "docks": cfg.DOCKS_14, "opening": opening, "arrive": cfg.SHIFT[0] * 60, "peakBloom": cfg.PEAK_BLOOM, "march": march, "proof": proof, "home": home,
-        "plans": [{"name": p, "failed": v["failed"], "hours": round(v["hours"]), "perHour": v["kept_per_hour"] and round(v["kept_per_hour"]),
-                   "byDay": [int(x) for x in by_day.loc[p]]} for p, v in summary["plans"].items()],
-        "racks": [{"name": r.name, "x": round(r.km_east, 3), "y": round(r.km_north, 3), "nobody": r.nobody, "sheet": r.run_sheet}
-                  for r in read("where_trips_fail").drop(columns="station").itertuples(index=False)],
-        "testDays": cfg.TEST_DAYS,
-        "weekends": [{"year": int(r.year), "position": int(r.position), "saturday": r.saturday, "share": round(100 * r.basin_share, 1),
-                      "peak": bool(r.is_peak_weekend)} for r in pd.DataFrame(bloom.weekend_table()).itertuples()],
+        "plans": [{"name": p, "failed": v["failed"], "hours": round(v["hours"]), "perHour": v["kept_per_hour"] and round(v["kept_per_hour"])}
+                  for p, v in summary["plans"].items()],
+        "stations": [{"name": r.name, "x": round(r.km_east, 3), "y": round(r.km_north, 3)} for r in read("where_trips_fail").itertuples()],
         "otherRises": sorted(round(x, 3) for x in read("bloom_neighbourhoods")["rise"]), "basinRise": round(summary["crowd"]["rise"], 2),
         "claims": json.loads((cfg.ROOT / "predictions" / "2027.json").read_text())["claims"],
         "sql": (cfg.ROOT / "sql" / "02_bikes_that_left_without_a_trip.sql").read_text(),
