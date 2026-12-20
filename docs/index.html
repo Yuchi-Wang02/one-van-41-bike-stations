@@ -3,100 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Peak Bloom Playbook: 27 docks, 144 bikes</title>
-<meta name="description" content="One bike-share rack beside Washington's cherry trees takes in more bikes than it can hold. When it happens, where to park one van, and when it can go home.">
-<meta property="og:title" content="27 docks. 144 bikes.">
-<meta property="og:description" content="One bike rack overflows when the cherry trees bloom. Where to park one van, and when to send it home. A study of 1.6 million public bike-share trips.">
-<meta property="og:image" content="https://yuchi-wang02.github.io/peak-bloom-playbook/art/social_preview.jpg">
-<meta property="og:url" content="https://yuchi-wang02.github.io/peak-bloom-playbook/">
+<title>One Van, 41 Bike Stations: Where Should It Go?</title>
+<meta name="description" content="One bike-share station beside Washington's cherry trees takes in more bikes than it can hold. A replay of 53,116 trips, a dashboard you can click, and one page for the van driver. By Yuchi Wang.">
+<meta property="og:title" content="One Van, 41 Bike Stations: Where Should It Go?">
+<meta property="og:description" content="Park it at the one that overflows: 49% fewer failed trips in a replay of 53,116 Capital Bikeshare trips. A dashboard you can click, built with Tableau, SQL, Python and Excel by Yuchi Wang.">
+<meta property="og:image" content="https://yuchi-wang02.github.io/one-van-41-bike-stations/art/social_preview.jpg">
+<meta property="og:image:alt" content="A pink road falls from 3,100 failed trips to a parked van with a bike trailer. 49% fewer failed trips in a replay of 53,116 trips.">
+<meta property="og:url" content="https://yuchi-wang02.github.io/one-van-41-bike-stations/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="art/flower.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<noscript><style>.fig, #fig-others, details, .time, #day-maps, #day-play, #day-sum, #home, .plans, .claims { display: none } .proof .words { position: static; width: auto; margin: 64px var(--side) 0 } footer { margin-top: 64px }</style></noscript>
 </head>
 <body>
 
 <header class="hero">
   <svg viewBox="0 0 2256 1160" preserveAspectRatio="xMinYMax slice" aria-hidden="true">
     <image href="art/cover.jpg" width="2256" height="1160"/>
+    <image href="art/van.webp" x="408" y="1032" width="300" height="100.3"/>
     <g id="cover-rider"><image href="art/rider.png" x="-58" y="-108" width="116" height="116"/></g>
   </svg>
-  <nav aria-label="Project files">
-    <span>Peak Bloom Playbook, by Yuchi Wang</span>
-    <a href="run-sheet.html">Run sheet</a>
-    <a href="#home">Try it</a>
-    <a href="https://github.com/Yuchi-Wang02/peak-bloom-playbook">Code</a>
+  <nav aria-label="On this page">
+    <span>A case study by <a href="https://github.com/Yuchi-Wang02">Yuchi Wang</a></span>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#day">Replay</a>
+    <a href="#sheet">Run sheet</a>
+    <a href="https://github.com/Yuchi-Wang02/one-van-41-bike-stations">Code</a>
   </nav>
-  <h1>27 docks.<br>144 bikes.</h1>
-  <p class="lede">On cherry blossom weekends one bike‑share rack in Washington overflows. In a replay of past trips, one van parked beside it cuts failed trips by 49%. A van that serves all 41 stations cuts them by 48%, in more than twice the hours.</p>
+  <h1><span class="van">One van,</span> <span class="stations">41 bike stations.</span> <span class="go">Where should it go?</span></h1>
+  <div class="answer">
+    <p class="say">Park it where bikes overflow.</p>
+    <p class="how">It takes the extra bikes to a depot and comes back.</p>
+    <table>
+      <thead><tr><th scope="col">12 cherry blossom days, replayed</th><th scope="col">failed trips</th><th scope="col">van hours</th></tr></thead>
+      <tbody>
+        <tr class="ours"><th scope="row">Parked at one station</th><td>−49%</td><td>66</td></tr>
+        <tr><th scope="row">Driving to all 41</th><td>−48%</td><td>145</td></tr>
+      </tbody>
+    </table>
+  </div>
 </header>
 
 <main>
-<noscript><p class="col" style="margin-top: 40px">The figures on this page are drawn with JavaScript. Without it, the main pictures and the table of plans are in the <a href="https://github.com/Yuchi-Wang02/peak-bloom-playbook#readme">README</a>.</p></noscript>
+<noscript><p class="col" style="margin-top: 40px">The figures on this page are drawn with JavaScript. Without it, the main pictures and the table of plans are in the <a href="https://github.com/Yuchi-Wang02/one-van-41-bike-stations#readme">README</a>.</p></noscript>
+
+<section class="dash" id="dashboard" aria-labelledby="h-dash">
+  <div class="col head">
+    <h2 id="h-dash"><span class="if-wide">Try the dashboard.</span><span class="if-narrow">The dashboard</span></h2>
+    <p class="if-wide">Ten Tableau pages on Capital Bikeshare at the DC cherry blossom festival. Click a plan, an hour, a day or the menu. Begin with the obvious idea: the shuttle.</p>
+    <p class="if-narrow">Ten Tableau pages on Capital Bikeshare at the DC cherry blossom festival. Here are three of them. Tap a plan under the first.</p>
+  </div>
+  <div class="viewer" id="viewer">
+    <img src="dashboard/plan-1.webp" width="1376" height="810" loading="lazy" alt="Nine plans by failed trips and van hours. Chosen: the van parked at 14th St. 1,573 failed trips, 1,527 fewer than with nobody, 66 van hours, 23 trips kept per hour.">
+  </div>
+  <div class="col plans">
+    <div class="switch" id="plan-pick" role="group" aria-label="Plans to compare"></div>
+    <p class="three" id="plan-said" aria-live="polite"></p>
+  </div>
+  <div class="col crops">
+    <figure>
+      <figcaption>Which stations overflow their docks?</figcaption>
+      <img src="art/dashboard_six_days.jpg" alt="From the page “Six days”: 14th St climbs above its 27 docks on four of the six peak-bloom days, up to +149, while 12th St falls as low as −26." width="900" height="487" loading="lazy">
+    </figure>
+    <figure>
+      <figcaption>When do the stations fill and empty?</figcaption>
+      <img src="art/dashboard_the_hour.jpg" alt="From the page “The hour”: bars above a painted horizon show the bikes that 41 stations gain each hour until 4 pm, and bars in the water show the bikes they lose after that." width="900" height="409" loading="lazy">
+    </figure>
+  </div>
+  <div class="col foot">
+    <p class="cap"><span class="if-wide">Here you click through pictures of the real pages. The workbook does more: follow one station, compare with earlier weekends, point at a number for its details. </span>It has 52 sheets and opens in the free Tableau Reader. Parameter actions carry your choice from page to page, and dynamic zone visibility changes the sky with the hour.</p>
+    <!-- DASHBOARD_URL: the address of the dashboard is the href in the next line, and nowhere else on this page -->
+    <p class="links"><a href="https://github.com/Yuchi-Wang02/one-van-41-bike-stations/tree/main/tableau">Get the Tableau workbook</a></p>
+  </div>
+</section>
 
 <section class="proof" aria-labelledby="h-proof">
   <div class="words">
-    <h2 id="h-proof">At least 117 bikes left this rack by hand.</h2>
-    <p>The public trip file lists rides. It does not list bikes that somebody carried away. So count: add one for each return, take one off for each departure. On 30 March 2025 the count at 14th St climbs by 144. The rack has 27 docks.</p>
+    <h2 id="h-proof">At least 117 bikes were moved by hand.</h2>
+    <p>The public trip file lists rides. It does not list bikes that somebody carried away. So count: add one for each return, take one off for each departure. On 30 March 2025 the count at 14th St climbs by 144. The station has 27 docks.</p>
     <p class="sum"><span>144</span> − <span>27</span> = <b>117</b></p>
   </div>
   <svg class="fig" id="fig-proof" role="img" aria-label="Running count of classic bikes at 14th St on 30 March 2025. It passes 27 docks at 10:37 am and reaches 144 at 6:42 pm."></svg>
 </section>
 <div class="col under">
-  <p class="note">Classic bikes only, because an e-bike can sometimes be locked beside a full rack. With every bike counted it is 125. If the rack had twice the docks, at least 90 would still have left by hand.</p>
+  <p class="note">Classic bikes only, because an e-bike can sometimes be locked beside a full station. With every bike counted it is 125. With twice the docks it would still be at least 90.</p>
   <details>
     <summary>The same count in SQL, for all 93 March days</summary>
     <pre id="sql"></pre>
   </details>
 </div>
 
-<section class="trees col" aria-labelledby="h-trees">
-  <h2 id="h-trees">An early bloom brings an early crowd.</h2>
-  <div class="two">
+<section class="day" id="day" aria-labelledby="h-day">
+  <div class="col head">
+    <h2 id="h-day">Watch one day twice.</h2>
+    <p><b id="day-name"></b> A petal falls where a trip fails: no bike at the start, or no dock at the end. A pink line is a rider sent on to the next free dock. <button type="button" id="day-play">Play</button></p>
+  </div>
+  <div class="time">
+    <svg id="day-road" aria-hidden="true"></svg>
+    <input type="range" id="day-time" min="420" max="1440" step="5" value="1440" aria-label="Time of the day">
+  </div>
+  <div class="col two" id="day-maps">
     <figure>
-      <svg id="fig-trees" role="img" aria-label="Share of the city's rides that start near the Tidal Basin, by weekend. Mid-March: 14.7% in 2024, 7.5% in 2025, 7.2% in 2026. The last weekend of March: 15.9%, 14.5%, 13.0%."></svg>
-      <figcaption>Share of the city’s rides that start within 2 km of the Jefferson Memorial. The flower marks the weekend of peak bloom.</figcaption>
+      <figcaption>
+        <span class="switch" role="group" aria-label="What to compare with"><button type="button" data-left="all">One van for all 41</button><button type="button" data-left="nobody">Nobody helps</button></span>
+        <span class="tally"><span><b id="n-left">201</b> failed trips</span> <span><b id="h-left">12.2</b> van hours</span></span>
+      </figcaption>
+      <canvas id="map-left" role="img" aria-label="Map of the stations with the failed trips of this day and the way the van drove"></canvas>
     </figure>
-    <div>
-      <p>In 2024 the trees peaked on 17 March, about ten days earlier than in the next two years. The crowd came early too: 14.7% of the city’s rides started near the Basin on that weekend. On the same weekend in 2025 and 2026 it was 7.5% and 7.2%.</p>
-      <p>Is every neighborhood busier in late March? I ran the same comparison for 588 others of the same size. None rises by more than 18%. The Basin rises by 63%.</p>
-      <svg id="fig-others" role="img" aria-label="588 other neighborhoods lie between 0.79 and 1.18 times their earlier level. The Basin lies at 1.63."></svg>
-      <p class="cap">Share of rides on the peak weekend against the two weekends before. Each dot is a neighborhood of 41 stations.</p>
+    <figure class="ours">
+      <figcaption>
+        <span class="name">One van parks at 14th St<span id="ahead"></span></span>
+        <span class="tally"><span><b id="n-right">142</b> failed trips</span> <span><b id="h-right">7.3</b> van hours</span></span>
+      </figcaption>
+      <canvas id="map-right" role="img" aria-label="The same map with one van parked at 14th St, which only drives to the depot and back"></canvas>
+    </figure>
+  </div>
+  <div class="col">
+    <p class="sum" id="day-sum"></p>
+    <div class="pick" id="day-pick"></div>
+    <div class="two after">
+      <p>Each van does better on 6 of the 12 days. The parked van wins the four worst, with 845 failed trips against 1,051. Over all 12 days the two are level, but the parked van needs 66 hours for that and the other one 145.</p>
+      <p>When 14th St is full, its riders go on and fill the stations around it. Keep 14th St open, and over the 12 days 65% fewer trips fail at the 13 stations within 1&nbsp;km, where the van never goes.</p>
     </div>
-  </div>
-</section>
-
-<section class="when" aria-labelledby="h-when">
-  <div class="col words">
-    <h2 id="h-when">Nine overflow days in three Marches.</h2>
-    <div class="two">
-      <p>Every March day of three years, one year above the other. The water is the 27 docks. What rises above it had to be taken out by hand. Eight of the nine days are weekend days of the cherry blossom festival, and these three Marches have only 12 of those. The 17 weekend days before the festival have none.</p>
-      <p>In 2024 the crowd came early with the trees, and stayed: the rack overflowed one and two weeks after the peak. So the plan does not chase the bloom date. It follows the festival calendar and one count at 1&nbsp;pm: if 20 more bikes have come in than gone out, the van stays. The rule catches 8 of the 9 overflow days and gives no false alarm on the other 84.</p>
-    </div>
-  </div>
-  <svg class="fig" id="fig-when" role="img" aria-label="Bikes taken out by hand on nine days: 7 and 95 on 23 and 24 March 2024, 88 and 49 on 30 and 31 March 2024, 25, 71 and 117 on 28, 29 and 30 March 2025, 22 and 20 on 28 and 29 March 2026."></svg>
-</section>
-
-<section class="plans col" aria-labelledby="h-plans">
-  <h2 id="h-plans">Park the van.</h2>
-  <p class="intro">I replayed the 53,116 recorded trips of the 12 festival weekend days under every plan and counted the ones that fail: no bike at the start, or no dock at the end. On the day itself they all worked, while somebody was already taking bikes out. So “Nobody helps” is where the replay starts, not what happened.</p>
-  <p class="intro">Every van is the same van, with the same depot 2 km away. The shuttle moves up to ten bikes at a time. The parked van waits at 14th St. As soon as it can take ten bikes and leave eight, it drives them to the depot and comes back. Trips kept are the ones that no longer fail.</p>
-  <table>
-    <thead><tr><th scope="col">Over 12 days</th><th scope="col"><img src="art/petal.svg" alt="" width="20" height="20"> is 100 failed trips</th><th scope="col">Failed trips</th><th scope="col">Hours</th><th scope="col">Trips kept per hour</th></tr></thead>
-    <tbody id="plan-rows"></tbody>
-  </table>
-  <p class="fair">Is that fair to the van that drives around? Tell it that 14th St comes first and it does better than the parked van: 1,394 failed trips. But that takes twelve hours a day and a live map of every rack. From 10 am to 5 pm the two are level: 1,558 failed trips if the van also serves the other 40 stations, 1,576 if it only serves 14th St. Going home at 1 pm on quiet days then saves 20 hours and costs nothing: 1,573.</p>
-  <h3>One full rack fills the racks around it.</h3>
-  <p class="intro">In the replay, when 14th St is full its riders go on to the next free dock and fill the racks around it. Keep 14th St open, and 65% fewer trips fail at the 13 racks within 1 km, where the van never goes. Farther away almost nothing changes.</p>
-  <div class="two maps">
-    <figure><svg id="map-nobody" role="img" aria-label="Map of failed trips with nobody helping: 744 at 14th St, 365 at 12th St and many at the racks around them."></svg><figcaption>Nobody helps: 3,100 failed trips</figcaption></figure>
-    <figure><svg id="map-sheet" role="img" aria-label="Map of failed trips with one van parked at 14th St: 97 at 14th St and 97 at 12th St. The racks more than 1 km away look the same as before."></svg><figcaption>One van parked at 14th St: 1,573 failed trips</figcaption></figure>
-  </div>
-  <p class="cap">Each petal is 10 failed trips, at the rack where they fail. Three racks across the river are left out.</p>
-  <div class="three">
-    <p><b>On days it has not seen.</b> I chose the settings on two springs and tested them on the third. The parked van, seven hours every day, cuts failed trips by 45%. A van for all stations, with the best of 80 rules, cuts them by 36% in the same hours, or by 43% with 14th St first. In a twelve-hour day it is 49% and 52%.</p>
-    <p><b>What would break it.</b> Racks that are too full in the morning. Every plan starts with the racks 30% full at 5 am. Half full, the parked van leaves 3,899 failed trips, the van for all stations 2,946. Or a depot that is far away: at 4 km it is 1,831 against 1,659.</p>
-    <p><b>Docks instead of a van.</b> To do the same with nobody there, this rack would need about 130 docks, with only 8 bikes in them at 5 am. It has 27.</p>
+    <p class="cap">The replay puts a depot 2 km from every station. Its place on this map is made up. Failed trips at three stations across the river are counted, not drawn.</p>
   </div>
 </section>
 
@@ -105,7 +135,7 @@
     <svg class="fig" id="fig-home" aria-hidden="true"></svg>
     <div class="words">
       <p class="cap" id="home-day"></p>
-      <h2 id="h-home" aria-live="polite">If the van stays until <b>5:00 pm</b>, <b>20 riders</b> find no dock or no bike.</h2>
+      <h2 id="h-home">If the van stays until <b>5:00 pm</b>, <b>20 riders</b> find no dock or no bike.</h2>
       <div class="switch" role="group" aria-label="How far the depot is">
         <button type="button" data-km="1">Depot 1 km away</button>
         <button type="button" data-km="2">2 km</button>
@@ -115,19 +145,49 @@
     <input type="range" id="home-time" min="660" max="1320" step="30" value="1020" aria-label="The van goes home at">
   </div>
   <div class="col">
-    <p class="cap">The water is the room in the rack. Each red step is one load, and each petal is one rider with no dock or no bike. This is the 14th St rack on its own. The maps above replay all 41 stations, and riders sent on from other racks come here too, so there it is 744 and 97.</p>
+    <p class="cap">The water is the room in the docks. Each red step is one load, and each petal is one rider with no dock or no bike. This is 14th St on its own, without the riders whom other stations send on.</p>
     <p class="total" id="home-total"></p>
     <div class="days" id="home-days"></div>
   </div>
 </section>
 
-<section class="sheet col" aria-labelledby="h-sheet">
+<section class="when" aria-labelledby="h-when">
+  <div class="col words">
+    <h2 id="h-when">Nine overflow days in three Marches</h2>
+    <div class="two">
+      <p>Every March day of three years, one year above the other. The water is the 27 docks. What rises above it had to be taken out by hand. The station overflowed on 8 of the 12 March weekend days of the cherry blossom festival, on none of the 17 weekend days before it, and on one weekday.</p>
+      <p>In 2024 the trees peaked early, and the station overflowed one and two weeks later. So the plan follows the festival calendar, not the bloom. At 1&nbsp;pm the driver counts: if 20 more bikes have come in than gone out, the van stays. That catches 8 of the 9 overflow days, with no false alarm on the other 84.</p>
+    </div>
+  </div>
+  <svg class="fig" id="fig-when" role="img" aria-label="Bikes taken out by hand on nine days: 7 and 95 on 23 and 24 March 2024, 88 and 49 on 30 and 31 March 2024, 25, 71 and 117 on 28, 29 and 30 March 2025, 22 and 20 on 28 and 29 March 2026."></svg>
+</section>
+
+<section class="checks col" aria-labelledby="h-checks">
+  <h2 id="h-checks">What I checked</h2>
+  <dl>
+    <div><dt>Does the rest of Washington rise as much?</dt><dd><p>No. At peak bloom the share of the city’s rides that start near the Basin rises by 63%. I ran the same comparison for 588 other neighborhoods of the same size. None rises by more than 18%.</p>
+      <svg id="fig-others" role="img" aria-label="588 other neighborhoods lie between 0.79 and 1.18 times their earlier share. The Basin lies at 1.63."></svg></dd></div>
+    <div><dt>Does it work on days it has not seen?</dt><dd><p>I chose the settings on two springs and tested them on the third. The parked van cuts failed trips by 45%. A van for all stations cuts them by 36% in the same hours.</p></dd></div>
+    <div><dt>What if the other van puts 14th St first?</dt><dd><p>Then it wins, if it works from 8 am to 8 pm: 1,394 failed trips in 146 hours, against 1,573 in 66. From 10 am to 5 pm the two are level.</p></dd></div>
+    <div><dt>What would break the plan?</dt><dd><p>Stations that are half full at 5 am: 3,899 failed trips, against 2,946 with the twelve-hour van that drives around. Or a depot 4 km away: 1,831 against 1,659.</p></dd></div>
+    <div><dt>Why not build more docks?</dt><dd><p>To do the same with nobody there, this station would need about 130, with only 8 bikes in them at 5 am. It has 27.</p></dd></div>
+  </dl>
+  <details>
+    <summary>All nine plans in one table</summary>
+    <table class="nine">
+    <thead><tr><th scope="col">Over 12 days</th><th scope="col"><img src="art/petal.svg" alt="One petal" width="20" height="20"> is 100 failed trips</th><th scope="col">Failed trips</th><th scope="col">Hours</th><th scope="col">Trips kept per hour</th></tr></thead>
+    <tbody id="plan-rows"></tbody>
+  </table>
+  </details>
+</section>
+
+<section class="sheet col" id="sheet" aria-labelledby="h-sheet">
   <div class="two">
     <div>
-      <h2 id="h-sheet">It ends in one page.</h2>
-      <p>The run sheet tells a van driver what to do on the March weekends of the 2027 festival: leave the racks about a third full the night before, park at 14th St at 10 am, add up the bikes at 1&nbsp;pm, go home at 5&nbsp;pm.</p>
-      <p>The planner is a simpler version in Excel, hour by hour. Change the day, the docks, the shift or the distance to the depot and see how many vans the rack needs.</p>
-      <p class="links"><a href="run-sheet.pdf">Run sheet (PDF)</a> <a href="https://github.com/Yuchi-Wang02/peak-bloom-playbook/raw/main/excel/Peak_Bloom_Planner.xlsx">Planner (Excel)</a></p>
+      <h2 id="h-sheet">One page for the van driver</h2>
+      <p>For the March weekends of the 2027 festival: leave the stations 30% full the night before, park at 14th St at 10 am, take extra bikes to the depot. Go home at 1&nbsp;pm on a quiet day and at 5&nbsp;pm on a busy one.</p>
+      <p>The planner is a simpler version in Excel, hour by hour. Change the day, the docks, the shift or the distance to the depot and see how many vans the station needs.</p>
+      <p class="links"><a href="run-sheet.pdf">Run sheet (PDF)</a> <a href="https://github.com/Yuchi-Wang02/one-van-41-bike-stations/raw/main/excel/Peak_Bloom_Planner.xlsx">Planner (Excel)</a></p>
     </div>
     <a href="run-sheet.html" class="paper"><img src="art/run_sheet.png" alt="The run sheet, a one-page timetable from this week to 5 pm" width="1650" height="1275" loading="lazy"></a>
   </div>
@@ -136,15 +196,15 @@
 <section class="mind col" aria-labelledby="h-mind">
   <h2 id="h-mind">What I changed my mind about</h2>
   <div class="two">
-    <p>My first advice was to shuttle bikes 324 m to the next rack, at 12th St. It looked obvious: one rack full, the other with room. Then I gave the idea its best of 35 settings, and failed trips fell by only 5%. Even if the two racks were one, with 54 docks, 330 of their 519 hand moves would still be needed. I dropped it.</p>
-    <p>Then I had a crew set the extra bikes beside the rack, and it beat the van. But I had given the crew a truck that cost nothing. So I started again with one rule: every van is the same van, with the same depot. The crew turned out to matter little: 1,504 failed trips with people at the rack, 1,573 without. What counts is which rack comes first.</p>
+    <p>My first advice was to shuttle bikes 324 m to the next station, at 12th St. It looked obvious: one station full, the other with room. Then I gave the idea its best of 35 settings, and failed trips fell by only 5%. Even if the two stations were one, with 54 docks, 330 of their 519 hand moves would still be needed. I dropped it.</p>
+    <p>Then I had a crew set the extra bikes beside the station, and it beat the van. But I had given the crew a truck that cost nothing. So I started again with one rule: every van is the same van, with the same depot. The crew turned out to matter little: 1,504 failed trips with people at the station, 1,573 without. What counts is which station comes first.</p>
   </div>
 </section>
 
-<section class="claims" aria-labelledby="h-claims">
+<section class="claims later" aria-labelledby="h-claims">
   <div class="words">
-    <h2 id="h-claims">Five claims about March 2027</h2>
-    <p>Written on 19 December 2026. When the March trip file comes out in April, a script scores them.</p>
+    <h2 id="h-claims">Five predictions for March 2027</h2>
+    <p>Written on 19 December 2026, each with its chance. When the March trip file comes out in April, a script scores them.</p>
     <ol id="claim-rows"></ol>
     <p class="live" id="live" hidden></p>
   </div>
@@ -156,17 +216,21 @@
   <div class="col two">
     <div>
       <h3>What this cannot tell you</h3>
-      <p>It is a replay of past trips, not a trial. It covers three springs and only March. The depot is made up, and so are the van’s speed and loading times. Bringing the racks to 30% full the night before is not in the hours. The file holds only riders who found a bike and a dock, and it shows an overflow only where somebody had already made room, so it cannot point to a rack that nobody helped. Today’s dock counts are applied to all three years.</p>
+      <p>It is a replay of past trips, not a trial. It covers three springs and only March. The depot is made up, and so are the van’s speed and loading times. Bringing the stations to 30% full the night before is not in the hours. The file holds only riders who found a bike and a dock, and it shows an overflow only where somebody had already made room, so it cannot point to a station that nobody helped. Today’s dock counts are applied to all three years.</p>
     </div>
     <div>
       <h3>Credits</h3>
-      <p>By <a href="https://github.com/Yuchi-Wang02">Yuchi Wang</a>, in Python, SQL and Excel. It began as a two-person class dashboard. Trips: <a href="https://capitalbikeshare.com/system-data">Capital Bikeshare</a>. Peak-bloom dates: <a href="https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm">National Park Service</a>. Claude helped with the code and the text. The paintings were generated with Google Gemini. Not affiliated with Capital Bikeshare, Lyft, DDOT or the National Park Service.</p>
-      <p><a href="https://github.com/Yuchi-Wang02/peak-bloom-playbook/blob/main/METHODS.md">Methods</a> and <a href="https://github.com/Yuchi-Wang02/peak-bloom-playbook">code</a></p>
+      <p>By <a href="https://github.com/Yuchi-Wang02">Yuchi Wang</a>, in Tableau, SQL, Python and Excel. It began as a two-person class dashboard. Trips: <a href="https://capitalbikeshare.com/system-data">Capital Bikeshare</a>. Peak-bloom dates: <a href="https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm">National Park Service</a>. Maps: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Claude helped with the code and the text. The paintings were generated with Google Gemini. Not affiliated with Capital Bikeshare, Lyft, DDOT or the National Park Service.</p>
+      <p><a href="https://github.com/Yuchi-Wang02/one-van-41-bike-stations/blob/main/METHODS.md">Methods</a> and <a href="https://github.com/Yuchi-Wang02/one-van-41-bike-stations">code</a></p>
     </div>
   </div>
 </footer>
 
 <script src="data/site.js"></script>
 <script src="site.js"></script>
+<script src="data/film.js"></script>
+<script src="film.js"></script>
+<script src="data/dashboard.js"></script>
+<script src="dashboard.js"></script>
 </body>
 </html>
