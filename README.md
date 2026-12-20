@@ -79,4 +79,4 @@ It is a replay of past trips, not a trial. It covers three springs and only Marc
 
 ## Credits
 
-By Yuchi Wang. It began as a [two-person class dashboard](https://public.tableau.com/views/Ondutyatpeakbloom/Cover?:showVizHome=no). Trips: [Capital Bikeshare](https://capitalbikeshare.com/system-data). Peak-bloom dates: [National Park Service](https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm). Claude helped with the code and the text. The paintings were generated with Google Gemini. The code is under the MIT license; the trip data has its own and is not included. Not affiliated with Capital Bikeshare, Lyft, DDOT or the National Park Service.
+By Yuchi Wang. It began as a two-person class dashboard. Trips: [Capital Bikeshare](https://capitalbikeshare.com/system-data). Peak-bloom dates: [National Park Service](https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm). Claude helped with the code and the text. The paintings were generated with Google Gemini. The code is under the MIT license; the trip data has its own and is not included. Not affiliated with Capital Bikeshare, Lyft, DDOT or the National Park Service.
