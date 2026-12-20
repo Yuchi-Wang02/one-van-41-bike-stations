@@ -1,8 +1,8 @@
-"""One rack, one van: what a van parked beside the rack can do, and when it can go home.
+"""One station, one van: what a van parked beside the station can do, and when it can go home.
 
-This is simple enough to check by hand. Take the recorded returns (+1) and departures (-1) at one rack in time
-order. A return to a full rack and a departure from an empty one is a rider refused. The van waits beside the
-rack until it can take at least half a load and still leave as many bikes as there were at 05:00. Then it drives
+This is simple enough to check by hand. Take the recorded returns (+1) and departures (-1) at one station in time
+order. A return to a full station and a departure from an empty one is a rider refused. The van waits beside the
+station until it can take at least half a load and still leave as many bikes as there were at 05:00. Then it drives
 to the depot, unloads and comes back. While it is away nobody makes room.
 """
 import math
@@ -17,7 +17,7 @@ def round_trip(bikes, depot_km=cfg.DEPOT_KM, kmh=cfg.VAN_KMH):
 
 def one_day(moves, docks, opening, shift=None, depot_km=cfg.DEPOT_KM):
     """moves = [(minute, +1 or -1), ...]; shift = (from hour, to hour) of the parked van, None if nobody comes."""
-    comes, end = (shift[0] * 60, shift[1] * 60) if shift else (math.inf, 0)       # comes: when the van is next at the rack
+    comes, end = (shift[0] * 60, shift[1] * 60) if shift else (math.inf, 0)       # comes: when the van is next at the station
     stock, waiting, loads, refused = opening, False, [], []
 
     def load_up(minute):

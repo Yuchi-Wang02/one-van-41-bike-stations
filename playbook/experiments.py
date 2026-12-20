@@ -124,7 +124,7 @@ def overflow_days():
 
 
 def pooled_floor():
-    """If 14th and 12th St were one rack with 54 docks: the most any shuttle between them could ever absorb. Classic bikes only."""
+    """If 14th and 12th St were one station with 54 docks: the most any shuttle between them could ever absorb. Classic bikes only."""
     full, rows = whole_march(0), []
     for r in overflow_days():
         if not r["classic_taken_out"]:
@@ -150,14 +150,14 @@ def hidden_moves():
     return rows
 
 
-# ---------------------------------------------------------------- one rack, one van
+# ---------------------------------------------------------------- one station, one van
 
 def _rack(day):
     return test_days().moves(day).get(cfg.S14, [])
 
 
 def clock_out():
-    """When can the parked van go home? Every half hour from 11:00 to 22:00, at the 14th St rack alone."""
+    """When can the parked van go home? Every half hour from 11:00 to 22:00, at the 14th St station alone."""
     rows = []
     for day in cfg.TEST_DAYS:
         opening = round(cfg.OPENING * cfg.DOCKS_14)
@@ -235,7 +235,7 @@ def which_hours():
 
 
 def bikes_to_leave():
-    """How many bikes the parked van leaves in the rack. Published: as many as at 05:00, which is 8."""
+    """How many bikes the parked van leaves in the station. Published: as many as at 05:00, which is 8."""
     numbers = list(range(0, 18, 2))
     return [{"leave": n, **r} for n, r in zip(numbers, score(numbers, lambda n: {**PARKED, "leave": n}))]
 
@@ -284,12 +284,12 @@ WHAT_IF = {
     "20% fewer docks everywhere": {"docks_factor": 0.8},
     "20% more docks everywhere": {"docks_factor": 1.2},
     "Riders refused a dock leave the area": {"spill": False},
-    "E-bikes may lock up beside a full rack": {"ebikes_need_docks": False},
+    "E-bikes may lock up beside a full station": {"ebikes_need_docks": False},
     "Vans at 10 km/h, not 15": {"van_kmh": 10.0},
     "Depot 1 km away": {"depot_km": 1.0},
     "Depot 3 km away": {"depot_km": 3.0},
     "Depot 4 km away": {"depot_km": 4.0},
-    "No depot: vans unload only at other racks": {"depot_km": None},
+    "No depot: vans unload only at other stations": {"depot_km": None},
 }
 
 
