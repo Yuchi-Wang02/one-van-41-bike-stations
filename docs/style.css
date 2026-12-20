@@ -19,24 +19,41 @@ a:hover { color: var(--red-text) }
 .two > * { min-width: 0 }
 .fig { display: block; width: 100% }
 .cap, figcaption, .note { font-size: 15px; line-height: 1.5; color: var(--soft) }
-section { margin-top: clamp(84px, 11vw, 170px) }
+section { margin-top: clamp(76px, 8.6vw, 136px) }      /* was 11vw; a screen no longer holds only empty paper */
 svg text { font-family: var(--sans); fill: var(--ink); font-variant-numeric: tabular-nums }
 svg .s { font-family: var(--serif) }
 
-/* cover */
+/* The first screen. 1vw is 22.56 px of the painting, so the words stay on the same calm places at every width. */
 .hero { position: relative }
 .hero svg { display: block; width: 100%; aspect-ratio: 2256 / 1160 }
 .hero nav { position: absolute; top: 2.2vw; right: var(--side); font-size: 17px }
 .hero nav > * { margin-left: 26px }
 .hero nav span { font-family: var(--serif); font-size: 19px }
-.hero h1 { position: absolute; left: 59.6%; top: 23.4%; font-size: 4.15vw; line-height: 1.04 }
-.hero .lede { position: absolute; left: 38.6%; top: 71.6%; width: 26%; font-size: clamp(15px, 1.36vw, 25px); font-weight: 500; line-height: 1.42; margin: 0 }
+.hero h1 { --w: 17.6vw; position: absolute; left: 60.1%; top: 23.1%; line-height: 1; white-space: nowrap }      /* three lines of one width: one large van, 41 small stations */
+.hero h1 span { display: block }
+.hero h1 .van { font-size: calc(var(--w) * .257); margin-left: -.05em }
+.hero h1 .stations { font-size: calc(var(--w) * .1404); margin-top: .12em }
+.hero h1 .go { font-size: calc(var(--w) * .1135); margin-top: .3em }
+.answer { position: absolute; left: 37.4%; top: 71.4%; width: 26.2vw }
+.answer .say { font: 500 2.08vw/1.2 var(--serif); letter-spacing: -.012em; margin: 0 0 .35em }
+.answer .how { font-size: max(14px, 1.13vw); line-height: 1.3; margin: 0 0 .7em; max-width: none }
+.answer table { margin: 0; table-layout: auto; font-size: max(15px, 1.2vw) }
+.answer th, .answer td { padding: .34em 0; text-align: right; vertical-align: baseline; font-weight: 500; white-space: nowrap }
+.answer th:first-child { width: auto; text-align: left }
+.answer thead th { font-size: max(12px, .98vw); line-height: 1.2; color: var(--ink); padding: 0 0 .25em 1em }
+.answer thead th:first-child { padding-left: 0 }
+.answer tbody th, .answer tbody td { font-size: inherit; line-height: 1.2; color: var(--ink); border-top: 1px solid rgb(43 37 48 / .45) }
+.answer td:nth-child(n) { font: 500 1.62vw/1 var(--serif); padding-left: .6em }
+.answer tr.ours :is(th, td):nth-child(n) { color: var(--ink); font-weight: 600 }      /* red on this water is only 2.5 : 1, so the bead alone is red */
+.answer .ours > :first-child::before { content: ""; display: inline-block; box-sizing: border-box; width: .8em; height: .8em; margin-right: .5em; border: 1.5px solid var(--ink); border-radius: 50%; background: var(--red) }
+.answer tbody tr:last-child > :first-child { padding-left: 1.3em }
 
 /* the proof */
 .proof { position: relative; margin-top: 0 }
 .proof .fig { height: clamp(640px, 56vw, 900px) }
 .proof .words { position: absolute; left: var(--side); top: clamp(56px, 6vw, 110px); width: min(37vw, 560px) }
 .proof h2 { margin-bottom: .5em }
+#fig-proof .late, #fig-proof .over { transition: opacity .5s }
 .sum { font: 500 clamp(30px, 3vw, 44px)/1.2 var(--serif); margin: 0 }
 .sum b { font-weight: 500 }
 .under { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px clamp(32px, 6vw, 96px); align-items: start }
@@ -45,10 +62,7 @@ details { font-size: 15px; min-width: 0 }
 summary { cursor: pointer; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px }
 pre { font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; overflow-x: auto; margin: 14px 0 0; padding-left: 14px; border-left: 2px solid var(--road) }
 
-/* the trees */
-.trees h2 { margin-bottom: .8em }
 figure { margin: 0 }
-#fig-trees { display: block; width: 100%; height: clamp(300px, 30vw, 430px) }
 figcaption { margin-top: 10px }
 #fig-others { display: block; width: 100%; height: 132px; margin-top: 22px }
 
@@ -57,9 +71,6 @@ figcaption { margin-top: 10px }
 .when h2 { margin-bottom: .5em }
 
 /* the plans */
-.plans h2 { margin-bottom: .45em }
-.intro, .fair { max-width: 40em }
-.plans h3 { font-size: clamp(24px, 2.2vw, 32px); margin: 84px 0 .5em }
 table { border-collapse: collapse; table-layout: fixed; width: 100%; margin: 34px 0 30px; font-variant-numeric: tabular-nums }
 th { font-weight: 400; font-size: 15px; line-height: 1.3; color: var(--soft); text-align: left; padding: 0 0 10px; vertical-align: bottom }
 th img { vertical-align: -5px }
@@ -75,45 +86,106 @@ td:nth-child(n+3) { font: 500 24px/1 var(--serif) }
 .petals { --p: min(23px, 100cqw / 31.1); display: block; height: var(--p); width: calc(var(--n) * var(--p)); background: url(art/petal.svg) left center / var(--p) var(--p) repeat-x }
 tr.ours td { color: var(--red-text) }
 tr.ours td:first-child { font-weight: 600 }
-.maps { margin: 26px 0 14px }
-.maps svg { display: block; width: 100%; overflow: visible }
-.maps figcaption { color: var(--ink); font-size: 17px }
-.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 clamp(28px, 4vw, 64px); margin-top: 64px }
-.three p { margin: 0 }
-.three b { display: block; font: 500 22px/1.25 var(--serif); margin-bottom: 4px }
 
 /* send the van home */
 .stage { position: relative }
 .stage .fig { height: clamp(560px, 48vw, 780px) }
 .stage .words { position: absolute; left: var(--side); right: var(--side); top: 0; pointer-events: none; z-index: 2 }
 .stage .cap { margin: 0 0 8px }
-.stage h2 { font-size: clamp(32px, 3.9vw, 58px); min-height: 2.16em }
-.stage h2 b { font-weight: 500; color: var(--red-text); font-variant-numeric: tabular-nums }
+.stage h2 { font-size: clamp(32px, 3.9vw, 58px); min-height: 2.16em; max-width: 23em }
+.stage h2 b { white-space: nowrap; font-weight: 500; color: var(--red-text); font-variant-numeric: tabular-nums }
 .switch { margin-top: 18px; pointer-events: auto; display: inline-flex; flex-wrap: wrap; gap: 6px 26px }
 button { font: inherit; color: inherit; background: none; border: 0; border-bottom: 2px solid transparent; padding: 6px 0; cursor: pointer; text-align: left }
 .switch button { color: var(--soft) }
 .switch button[aria-pressed=true] { color: var(--ink); border-color: var(--ink) }
 input[type=range] { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none }
 .stage:has(input:focus-visible) { outline: 2px solid var(--red-text); outline-offset: -2px }
-.home .col > .cap { margin-top: 16px; max-width: 46em }
+.home .col > .cap { margin-top: 16px; max-width: 40em }
 .total { margin: 26px 0 18px; max-width: none; font-size: 19px }
 .days { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 22px 18px }
 #fig-home { cursor: ew-resize; touch-action: pan-y }
 #fig-home * { pointer-events: none }
 .days button { padding: 0; border: 0 }
 .days svg { display: block; width: 100%; height: 66px }
-.days span { display: block; font-size: 14px; margin-top: 5px; white-space: nowrap; font-variant-numeric: tabular-nums }
+.days span { display: block; border-bottom: 2px solid transparent; font-size: 14px; margin-top: 5px; white-space: nowrap; font-variant-numeric: tabular-nums }
 .days b { font: 500 23px/1 var(--serif); margin-right: 5px }
-.days button[aria-pressed=true] { color: var(--red-text) }
+.days button[aria-pressed=true] span { width: max-content; font-weight: 600; border-color: var(--ink) }
+
+/* the dashboard: pictures of the real pages, the places to click lie on top */
+.dash { margin-top: clamp(36px, 3vw, 52px); scroll-margin-top: 14px; --w: min(100% - 2 * var(--side), max(1000px, (100svh - 48px) * 1.69877), 1720px) }     /* the whole page of the dashboard fits on the screen */
+.dash > .head, .dash > .foot, .viewer { width: var(--w); margin-inline: auto }
+.dash .head { display: grid; grid-template-columns: auto minmax(0, 37em); justify-content: space-between; align-items: end; gap: 0 60px; padding-bottom: 24px }
+.dash .head p { margin: 0 }
+.if-narrow, .crops, .plans { display: none }
+.viewer { position: relative; aspect-ratio: 1376 / 810; outline: 1.5px solid var(--ink); background: #faf8ee; overflow: hidden }
+.viewer img { position: absolute; inset: 0; width: 100%; height: 100%; display: block }
+.spots button { position: absolute; padding: 0; border: 0; border-radius: 8px; transition: background-color .12s }
+.spots button:hover { background: rgb(43 37 48 / .07) }
+.spots button:focus-visible { outline-offset: 0 }
+.spots button[aria-current], .spots button[aria-pressed=true] { cursor: default; background: none }
+.viewer i { position: absolute; left: 1.163%; width: 11.047%; height: 2.963%; background: 0 0 / 100% no-repeat }
+.viewer .now { top: 74.074%; background-image: url(dashboard/now.webp) }
+.viewer .lit { top: 85.185%; background-image: url(dashboard/lit.webp) }
+.viewer:not(.used) [data-what=plan][data-value="7"]:not([tabindex])::after { content: ""; position: absolute; inset: 8%; border: 2px solid var(--red); border-radius: 50%; animation: call 1.8s ease-out infinite }
+@keyframes call { from { transform: scale(.55); opacity: 1 } to { transform: scale(1.7); opacity: 0 } }
+.viewer.hint .spots button:not([aria-current]) { box-shadow: inset 0 0 0 2px var(--red) }      /* a click beside every live place shows where they are */
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 40px; padding-top: 16px }
+.foot .cap { max-width: 40em; margin: 0 }
+.foot .links { margin: 0 } .foot .links a { margin-right: 0 }
+
+/* one day twice */
+.day .head { display: grid; grid-template-columns: auto minmax(0, 37em); justify-content: space-between; align-items: end; gap: 0 60px }
+.day .head p { margin: 0 }
+#day-play { border-bottom: 1px solid var(--ink); padding: 0; margin-left: 8px }
+#day-play:hover { color: var(--red-text) }
+.time { position: relative; margin: 26px 0 20px; scroll-margin-top: 14px }
+#day-road { display: block; width: 100%; height: 120px; overflow: visible }
+#day-time { pointer-events: auto; left: var(--side); width: calc(100% - 2 * var(--side)); cursor: ew-resize; touch-action: pan-y }
+.time:has(input:focus-visible) { outline: 2px solid var(--red-text); outline-offset: 2px }
+#day-maps figcaption { margin: 0; color: var(--ink) }
+#day-maps .switch { display: flex; margin: 0; gap: 4px 22px }
+#day-maps .switch button, .day .name { display: block; font: 500 22px/1.3 var(--serif); padding: 0 0 2px; border-bottom: 2px solid transparent }
+#day-maps .switch button[aria-pressed=true] { border-color: var(--ink) }
+.tally { display: flex; gap: 26px; margin-top: 8px; font-size: 16px; white-space: nowrap }
+.tally b { font: 500 42px/1 var(--serif); font-variant-numeric: tabular-nums; margin-right: 4px }
+.tally > :first-child { min-width: 9.6em }
+.day .ours .name, .day .ours .tally b { color: var(--red-text) }
+#day-maps canvas { display: block; width: 100%; aspect-ratio: 3.5 / 2.96 }
+.day .sum { font: inherit; font-size: 17px; margin: 34px 0 16px; max-width: none }
+.day .sum b { font-weight: 600 }
+.day .sum span { white-space: nowrap }
+.day i { font-style: normal }
+.sum i { display: inline-block; width: 13px; height: 13px; border: 1.2px solid var(--ink); margin: 0 6px 0 12px; vertical-align: -1px }
+i.all, i.nobody { background: var(--under) } i.parked { background: var(--red) }
+.pick { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px 10px }
+.pick button { padding: 0; border: 0 }
+.bars { display: flex; align-items: flex-end; gap: 4px; height: 84px; border-bottom: 1.2px solid var(--ink) }
+.bars i { position: relative; flex: 0 0 24px; border: 1.2px solid var(--ink); border-bottom: 0 }
+.bars b { position: absolute; left: 50%; bottom: calc(100% + 3px); transform: translateX(-50%); font: 500 14px/1 var(--sans); font-variant-numeric: tabular-nums }
+.date { display: block; border-bottom: 2px solid transparent; font-size: 14px; margin-top: 6px; white-space: nowrap }
+.pick button[aria-pressed=true] .date { width: max-content; font-weight: 600; border-color: var(--ink) }
+.pick button:hover .date { color: var(--red-text) }
+.after { margin-top: 34px }
+
+/* the checks */
+.checks h2 { margin-bottom: .6em }
+.checks h2, .sheet h2, .mind h2 { font-size: clamp(30px, 3vw, 44px) }      /* the figures keep the big heads */
+.checks dl { margin: 0 0 26px }
+.checks dl > div { display: grid; grid-template-columns: 5fr 7fr; gap: 6px clamp(32px, 6vw, 96px); padding: 20px 0; border-top: 1px solid rgb(43 37 48 / .22) }
+.checks dt { font: 500 24px/1.25 var(--serif); text-wrap: balance }
+.checks dd { margin: 0 } .checks dd p { margin: 0 }
+.checks table { margin-top: 20px }
 
 /* the sheet */
 .sheet .two { grid-template-columns: 5fr 7fr; align-items: center }
 .sheet h2, .mind h2 { margin-bottom: .55em }
-.links a { margin-right: 24px }
+.links a { margin-right: 24px; white-space: nowrap }
 .paper img { display: block; width: 100%; height: auto; border: 1.5px solid var(--ink) }
 
 /* March 2027: the words stand in the painted sky, like on the cover */
 .claims { aspect-ratio: 2256 / 1104; background: #fbe8d3 url(art/closing.webp) center / 100% 100% no-repeat }
+.claims.later { background-image: none }      /* the last painting waits until the reader comes near */
 .claims .words { padding: clamp(30px, 3.2vw, 64px) var(--side) 0 23vw }
 .claims h2 { margin-bottom: .35em }
 .claims ol { list-style: none; padding: 0; margin: 26px 0 }
@@ -125,51 +197,80 @@ footer { background: #d5d9e8; padding: 44px 0 56px; font-size: 16px }
 footer p { max-width: 38em }
 
 @media (max-width: 1280px) {
-  .claims { aspect-ratio: auto; background: none }
-  .claims .words { padding: 0 var(--side) 40px }
-  .claims::after { content: ""; display: block; aspect-ratio: 2256 / 1104; background: #fbe8d3 url(art/closing.webp) left bottom / cover no-repeat }
+  .claims { aspect-ratio: auto; background: #fbe8d3 url(art/closing.webp) left bottom / auto 100% no-repeat }      /* the sky holds the words here too */
+  .claims .words { padding: 44px var(--side) 200px max(27vw, 292px) }
 }
-@media (max-width: 1180px) {
+@media (max-width: 1240px) {      /* question and answer side by side above the painting: below this the table would reach the trees */
+  .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4vw; align-items: end }
+  .hero svg { order: 1; grid-column: 1 / -1 }
+  .hero nav { position: static; grid-column: 1 / -1; padding: 22px var(--side) 0 }
+  .hero nav > * { margin: 0 19px 0 0 }
+  .hero h1 { --w: 37vw; position: static; margin: 26px 0 34px var(--side) }
+  .answer { position: static; width: auto; margin: 26px var(--side) 30px 0 }
+  .answer .say { font-size: 3.2vw }
+  .answer td:nth-child(n) { font-size: 21px }
+  .answer thead th { font-size: 13px }
+  .pick { grid-template-columns: repeat(6, 1fr) }
   .proof .words { position: static; width: auto; margin: 64px var(--side) 0 }
   .proof .fig { height: 480px }
 }
 @media (max-width: 980px) {
-  .hero { display: flex; flex-direction: column }
-  .hero nav, .hero h1, .hero .lede { position: static; width: auto; margin: 0 var(--side) }
-  .hero nav { order: -3; padding-top: 22px }
-  .hero nav > * { margin: 0 26px 0 0 }
-  .hero h1 { order: -2; font-size: 84px; margin-top: 30px }
-  .hero .lede { order: -1; font-size: 20px; margin: 16px var(--side) 30px }
+  .claims { background: url(art/closing.webp) left top / max(100%, 675px) auto no-repeat, linear-gradient(#fbe8d3 calc(max(100vw, 675px) * .3791), #d5d9e8 0) }      /* the picture first, the words on its water. Its sky is transparent, the horizon is at .7745 of its height */
+  .claims .words { padding: calc(max(100vw, 675px) * .4894 + 12px) var(--side) 1px }
   .days { grid-template-columns: repeat(4, minmax(0, 1fr)) }
 }
-@media (max-width: 760px) {
-  .claims::after { aspect-ratio: 10 / 8 }
-  body { font-size: 17px }
-  .two, .sheet .two, .under, .three { grid-template-columns: 1fr; gap: 14px }
-  .maps { gap: 26px }
-  .three { gap: 24px; margin-top: 44px }
-  .hero { display: flex; flex-direction: column }
-  .hero nav, .hero h1, .hero .lede { position: static; width: auto; margin: 0 20px }
-  .hero nav { order: -3; padding-top: 18px; font-size: 15px; display: flex; flex-wrap: wrap; gap: 4px 18px }
+@media (max-width: 1000px) { #day-maps .switch button, .day .name { font-size: 17px } #day-maps .switch { gap: 4px 16px } }
+@media (max-width: 899px) {
+  .dash > .head, .dash > .foot { width: auto; margin-inline: var(--side) }
+  .dash .head, .day .head { display: block }
+  .dash .head p, .day .head p { margin: 14px 0 0 }
+  .viewer { width: 100%; aspect-ratio: 1176 / 810; outline: 0; border-block: 1.5px solid var(--ink) }     /* one page, edge to edge, without its menu */
+  .viewer img { object-fit: cover; object-position: right }
+  .viewer .spots, .viewer i { display: none }                              /* a tablet turned upright: the places fit only the whole page */
+  .if-wide { display: none }
+  .if-narrow, .plans { display: block }
+  .plans .switch { margin-top: 20px; gap: 4px 22px }
+  .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 26em; margin: 14px 0 0; font-size: 15px; line-height: 1.3; color: var(--soft) }
+  .three b { display: block; font: 500 34px/1.15 var(--serif); color: var(--ink) }
+  .crops { display: grid; grid-template-columns: 1fr 1fr; gap: 30px clamp(28px, 3.6vw, 64px); margin-top: 32px }
+  .crops img { display: block; width: 100%; height: auto; border: 1.5px solid var(--ink); aspect-ratio: 900 / 487; object-fit: cover; object-position: left }
+  .crops figcaption { margin: 0 0 10px; font: 500 20px/1.25 var(--serif); color: var(--ink) }
+}
+@media (max-width: 759px) {
+  :root { --side: 20px }
+  .hero { grid-template-columns: 100% }
+  .hero nav { padding: 18px 20px 0; font-size: 15px; display: flex; flex-wrap: wrap; gap: 4px 18px }
   .hero nav > * { margin: 0 }
   .hero nav span { flex: 1 0 100%; font-size: 17px }
-  .hero h1 { order: -2; font-size: 15.5vw; margin-top: 26px }
-  .hero .lede { order: -1; font-size: 18px; font-weight: 400; margin: 14px 20px 22px }
+  .hero h1 { --w: calc((100vw - 40px) * .95); margin: 22px 20px 0 }
+  .answer { margin: 22px 20px 24px }
+  .answer .say { font-size: calc((100vw - 40px) * .0775) }
+  .answer table { font-size: 16px }
+  .answer tbody th { white-space: normal }
   .hero svg { aspect-ratio: 10 / 8 }
+  #day-maps { gap: 16px } .tally { margin-top: 4px; gap: 16px } .tally b { font-size: 30px } .tally > :first-child { min-width: 8.6em } #day-maps .switch button, .day .name { font-size: 18px }
+  .time { margin: 14px 0 12px }
+  .bars b, .date { font-size: 12px }
+  .checks dl > div { grid-template-columns: 1fr }
+  .links a { white-space: normal }
+  .bars i { flex-basis: 24px }
+  .crops { grid-template-columns: 1fr }
+  .crops img { aspect-ratio: auto }
+  body { font-size: 17px }
+  .two, .sheet .two, .under { grid-template-columns: 1fr; gap: 14px }
   .proof .fig { height: 430px }
-  #fig-trees { height: 300px }
-  table, tbody, tr, td { display: block }
-  thead tr { display: block }
-  th { display: none }
-  th:nth-child(2) { display: block }
-  tr { border-top: 1px solid rgb(43 37 48 / .22); padding: 12px 0; display: grid; grid-template-columns: 1fr auto; gap: 4px 14px }
-  thead tr { border: 0; padding: 0 }
-  td, td:first-child, td:nth-child(n+3) { border: 0; padding: 0; width: auto; max-width: none }
-  td:nth-child(1) { grid-column: 1; grid-row: 1 }
-  td:nth-child(3) { grid-column: 2; grid-row: 1 }
-  td:nth-child(2) { grid-column: 1 / 3; grid-row: 2 }
-  td:nth-child(4) { grid-column: 1 / 3; grid-row: 3; text-align: left; font: 14px/1.4 var(--sans); color: var(--soft) }
-  td:nth-child(5), .wide { display: none }
+  .nine, .nine tbody, .nine tr, .nine td { display: block }
+  .nine thead tr { display: block }
+  .nine th { display: none }
+  .nine th:nth-child(2) { display: block }
+  .nine tr { border-top: 1px solid rgb(43 37 48 / .22); padding: 12px 0; display: grid; grid-template-columns: 1fr auto; gap: 4px 14px }
+  .nine thead tr { border: 0; padding: 0 }
+  .nine td, .nine td:first-child, .nine td:nth-child(n+3) { border: 0; padding: 0; width: auto; max-width: none }
+  .nine td:nth-child(1) { grid-column: 1; grid-row: 1 }
+  .nine td:nth-child(3) { grid-column: 2; grid-row: 1 }
+  .nine td:nth-child(2) { grid-column: 1 / 3; grid-row: 2 }
+  .nine td:nth-child(4) { grid-column: 1 / 3; grid-row: 3; text-align: left; font: 14px/1.4 var(--sans); color: var(--soft) }
+  .nine td:nth-child(5), .wide { display: none }
   .small { display: inline }
   .stage .fig { height: 570px }
   .stage h2 { font-size: 31px; min-height: 3.3em }
@@ -178,4 +279,10 @@ footer p { max-width: 38em }
   .days span { font-size: 12px }
   .days b { display: block }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+@media (max-width: 560px) {
+  .pick { grid-template-columns: repeat(4, 1fr); column-gap: 6px }
+  .viewer { height: 540px; aspect-ratio: auto; overflow: auto hidden }     /* large enough to read; the rest is a swipe away */
+  .viewer img { inset: 0 auto 0 0; width: 784px; max-width: none }
+}
+@media (max-width: 370px) { .hero nav { column-gap: 14px } .day .name { font-size: 16px } .pick { grid-template-columns: repeat(3, 1fr) } .answer table { font-size: 15px } .answer thead th { padding-left: .7em } .answer tbody th { font-size: 14px; white-space: nowrap } .answer thead th:first-child { white-space: normal } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .viewer ::after { animation: none !important } }
