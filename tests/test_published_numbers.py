@@ -11,11 +11,13 @@ import json
 import re
 import sys
 
+import numpy as np
 import pandas as pd
 import pytest
 
 from playbook import config as cfg, experiments as ex, forecast
 from playbook.data import load_trips, stations_in
+from playbook.film import PLANS as film_plans
 from playbook.hidden import minimum_moves
 from playbook.replay import Days, replay
 
@@ -121,7 +123,7 @@ def test_the_same_plan_has_the_same_total_in_every_table():
     both = table("parked_settings").query(f"opening_level == {cfg.OPENING}").merge(table("which_hours"), on=["from_hour", "to_hour"])
     assert len(both) == 5 and (both.failed_x == both.failed_y).all()                             # all five shifts of seven hours
 
-    # Two tables go day by day, one rack by rack.
+    # Two tables go day by day, one station by station.
     failed, what_if, parked = days.set_index(["plan", "day"]).failed, table("what_if"), table("which_station")
     as_published = what_if[what_if.assumption == "As published"].set_index(["plan", "day"]).failed
     assert as_published.to_dict() == failed[as_published.index].to_dict()
@@ -245,6 +247,7 @@ def test_the_claims_follow_from_the_published_facts():
 README, METHODS, SITE, SHEET = "README.md", "METHODS.md", "docs/index.html", "docs/run-sheet.html"
 PROOF, WHEN, CROWD, HELD, SPEED, BUSY = (S[k] for k in ("proof", "when", "crowd", "held_out", "speed_14_to_16_kmh", "busiest_days"))
 PLAN = {name: f"{plan['failed']:,}" for name, plan in S["plans"].items()}
+HOURS = {name: f"{plan['hours']:.0f}" for name, plan in S["plans"].items()}
 LESS = {name: f"{abs(plan['change']):.0%}" for name, plan in S["plans"].items()}
 LESS_IN_A_NEW_YEAR = {name: f"{abs(plan['change']):.0%}" for name, plan in HELD.items()}
 CITY = {year: f"{share:.1%}" for year, share in CROWD["same_weekend_mid_march"].items()}
@@ -262,8 +265,14 @@ def van_for_all(**where):
     return one("van_settings", plan=ex.ONE_VAN, **where, **dict(zip(("fuller_than", "down_to", "emptier_than"), cfg.VAN_RULE)))
 
 
+def docks_that_do_the_same():
+    """Docks at 14th St that bring the failed trips down to those of the run sheet with nobody there, to the nearest ten."""
+    sizes = table("more_docks").sort_values("failed")
+    return round(np.interp(S["plans"][ex.RUN_SHEET]["failed"], sizes.failed, sizes.docks_at_14th), -1)
+
+
 def moved_by_hand_on_overflow_days():
-    """Classic bikes taken out of all racks near the Basin on the nine days."""
+    """Classic bikes taken out of all stations near the Basin on the nine days."""
     moves, nine = table("hidden_moves"), table("overflow_days").query("classic_taken_out > 0").day
     return moves[moves.day.isin(nine)].taken_out.sum()
 
@@ -271,6 +280,11 @@ def moved_by_hand_on_overflow_days():
 def festival_days_called_right():
     days = table("overflow_days").query("festival_weekend")
     return ((days.net_by_1pm >= cfg.GATE) == (days.all_bikes_taken_out > 0)).sum()
+
+
+def days_won(plan, against):
+    by_day = table("compare_plans").pivot(index="day", columns="plan", values="failed")
+    return (by_day[plan] < by_day[against]).sum()
 
 
 # The results that the README, METHODS.md, the site and the run sheet quote in their text (the tables have their own test below):
@@ -289,9 +303,9 @@ QUOTED = [
     ("11 of 12", f"{festival_days_called_right()} of {WHEN['festival_weekend_days']}", [SHEET]),
     ("8 of the 9", f"{WHEN['held_out_caught']} of the {PROOF['overflow_days']}", [SITE]),
     ("8 of 9", f"{WHEN['held_out_caught']} of {table('gate').overflow_days.sum()}", [METHODS]),
-    ("14.7%", CITY["2024"], [METHODS, SITE]),
-    ("7.5%", CITY["2025"], [METHODS, SITE]),
-    ("7.2%", CITY["2026"], [METHODS, SITE]),
+    ("14.7%", CITY["2024"], [METHODS]),
+    ("7.5%", CITY["2025"], [METHODS]),
+    ("7.2%", CITY["2026"], [METHODS]),
     ("1.63", f"{CROWD['rise']:.2f}", [METHODS, SITE]),
     ("63%", f"{CROWD['rise'] - 1:.0%}", [SITE]),
     ("588", f"{CROWD['neighbourhoods']}", [METHODS, SITE]),
@@ -302,16 +316,16 @@ QUOTED = [
     ("5%", LESS[ex.SHUTTLING], [SITE, SHEET]),
     ("3,100", PLAN[ex.NOBODY], [README, METHODS, SITE]),
     ("1,573", PLAN[ex.RUN_SHEET], [README, METHODS, SITE]),
-    ("1,576", PLAN[ex.PARKED_VAN], [README, METHODS, SITE, SHEET]),
-    ("1,558", PLAN[ex.FIRST_SAME_HOURS], [README, METHODS, SITE]),
+    ("1,576", PLAN[ex.PARKED_VAN], [README, METHODS, SHEET]),
+    ("1,558", PLAN[ex.FIRST_SAME_HOURS], [README, METHODS]),
     ("1,833", PLAN[ex.SAME_HOURS], [README, METHODS]),
     ("1,394", PLAN[ex.FIRST], [README, METHODS, SITE]),
     ("65%", f"{-S['other_racks']['within_1_km']['change']:.0%}", [README, SITE]),
     ("45%", LESS_IN_A_NEW_YEAR[ex.PARKED_VAN], [README, SITE]),
     ("36%", LESS_IN_A_NEW_YEAR[ex.SAME_HOURS], [README, SITE]),
-    ("43%", LESS_IN_A_NEW_YEAR[ex.FIRST_SAME_HOURS], [README, SITE]),
+    ("43%", LESS_IN_A_NEW_YEAR[ex.FIRST_SAME_HOURS], [README]),
     ("49%", LESS_IN_A_NEW_YEAR[ex.ONE_VAN], [README, SITE]),
-    ("52%", LESS_IN_A_NEW_YEAR[ex.FIRST], [README, SITE]),
+    ("52%", LESS_IN_A_NEW_YEAR[ex.FIRST], [README]),
     ("1,686", one("what_if", assumption="Depot 3 km away", plan=ex.RUN_SHEET), [README]),
     ("1,647", one("what_if", assumption="Depot 3 km away", plan=ex.ONE_VAN), [README]),
     ("1,831", one("what_if", assumption="Depot 4 km away", plan=ex.RUN_SHEET), [README, SITE]),
@@ -330,8 +344,8 @@ QUOTED = [
     ("756", one("compare_plans", "no_bike", plan=ex.RUN_SHEET), [METHODS]),
     ("883", one("which_station", "kept", station=cfg.S12), [METHODS]),
     ("1,524", one("which_station", "kept", station=cfg.S14), [METHODS]),
-    ("845", f"{BUSY['on_them'][ex.RUN_SHEET]}", [METHODS]),
-    ("1,051", f"{BUSY['on_them'][ex.ONE_VAN]:,}", [METHODS]),
+    ("845", f"{BUSY['on_them'][ex.RUN_SHEET]}", [METHODS, SITE]),
+    ("1,051", f"{BUSY['on_them'][ex.ONE_VAN]:,}", [METHODS, SITE]),
     ("728 and 560", f"{BUSY['on_the_other_8'][ex.RUN_SHEET]} and {BUSY['on_the_other_8'][ex.ONE_VAN]}", [METHODS]),
     ("1,496 to 1,725", f"{SPEED[ex.ONE_VAN]['lowest']:,} to {SPEED[ex.ONE_VAN]['highest']:,}", [METHODS]),
     ("1,288 to 1,557", f"{SPEED[ex.FIRST]['lowest']:,} to {SPEED[ex.FIRST]['highest']:,}", [METHODS]),
@@ -341,13 +355,24 @@ QUOTED = [
     ("330 of their 519", f"{S['pooled']['moved_if_one_rack']} of their {S['pooled']['moved_at_both']}", [SITE]),
     ("91%", f"{S['area_fullest']['share']:.0%}", [METHODS]),
     ("0.105", f"{S['forecast']['rehearsal_brier']:.3f}", [METHODS]),
+    ("None rises by more than 18%", f"None rises by more than {CROWD['highest_other_rise'] - 1:.0%}", [SITE]),
+    ("about 130", f"about {docks_that_do_the_same():.0f}", [SITE]),
+    ("35 settings", f"{len(table('shuttle_settings'))} settings", [README, SITE]),
+    ("13 stations within", f"{S['other_racks']['within_1_km']['racks']} stations within", [SITE]),
     # With a few words around it, where the bare number also stands somewhere else on the page.
-    ("cuts failed trips by 49%", f"cuts failed trips by {LESS[ex.RUN_SHEET]}", [README, SITE]),
-    ("cuts them by 48%", f"cuts them by {LESS[ex.ONE_VAN]}", [README, SITE]),
+    ("<td>−49%</td><td>66</td>", f"<td>−{LESS[ex.RUN_SHEET]}</td><td>{HOURS[ex.RUN_SHEET]}</td>", [SITE]),
+    ("<td>−48%</td><td>145</td>", f"<td>−{LESS[ex.ONE_VAN]}</td><td>{HOURS[ex.ONE_VAN]}</td>", [SITE]),
+    ("needs 66 hours for that and the other one 145", f"needs {HOURS[ex.RUN_SHEET]} hours for that and the other one {HOURS[ex.ONE_VAN]}", [SITE]),
+    ("Each van does better on 6 of the 12 days", f"Each van does better on {days_won(ex.RUN_SHEET, ex.ONE_VAN)} of the {2 * days_won(ex.ONE_VAN, ex.RUN_SHEET)} days", [SITE]),
+    ("8 of the 12 March weekend days", f"{WHEN['of_which_overflow']} of the {WHEN['festival_weekend_days']} March weekend days", [README, SITE]),
+    ("none of the 17 weekend days", f"{WHEN['earlier_overflow'] or 'none'} of the {WHEN['earlier_weekend_days']} weekend days", [SITE]),
+    ("30% full", f"{cfg.OPENING:.0%} full", [README, METHODS, SITE, SHEET]),
+    ("1,394 failed trips in 146 hours, against 1,573 in 66", f"{PLAN[ex.FIRST]} failed trips in {HOURS[ex.FIRST]} hours, against {PLAN[ex.RUN_SHEET]} in {HOURS[ex.RUN_SHEET]}", [SITE]),
+    ("49% fewer failed trips than with no van, in 66 van hours", f"{LESS[ex.RUN_SHEET]} fewer failed trips than with no van, in {HOURS[ex.RUN_SHEET]} van hours", [README]),
+    ("takes 145 hours for 48%", f"takes {HOURS[ex.ONE_VAN]} hours for {LESS[ex.ONE_VAN]}", [README]),
     ("| 2,878 | −7% |", f"| {PLAN[ex.REWARD]} | −{LESS[ex.REWARD]} |", [README]),
     ("744 trips fail at 14th St and 365 at 12th St", "{} trips fail at 14th St and {} at 12th St".format(*(one("where_trips_fail", "nobody", station=s) for s in (cfg.S14, cfg.S12))), [README]),
     ("it is 97 and 97", "it is {} and {}".format(*(one("where_trips_fail", "run_sheet", station=s) for s in (cfg.S14, cfg.S12))), [README]),
-    ("it is 744 and 97", "it is {} and {}".format(*(one("where_trips_fail", c, station=cfg.S14) for c in ("nobody", "run_sheet"))), [SITE]),
     ("1,527 trips, and 880", "{:,} trips, and {}".format(*(S["plans"][ex.NOBODY][k] - S["plans"][ex.RUN_SHEET][k] for k in ("failed", "elsewhere"))), [METHODS]),
     ("about 275 trips", f"about {S['plans'][ex.SAME_HOURS]['failed'] - S['plans'][ex.FIRST_SAME_HOURS]['failed']} trips", [METHODS]),
     ("52 more trips for 21 more hours", "{:.0f} more trips for {:.0f} more hours".format(S["plans"][ex.RUN_SHEET]["failed"] - S["plans"][ex.NOT_HOME]["failed"],
@@ -398,6 +423,30 @@ def test_the_tables_in_the_readme_and_the_method_notes():
     for assumption, failed in what_if.iterrows():
         cells = [failed[p] for p in (ex.NOBODY, ex.SHUTTLING, ex.RUN_SHEET, ex.ONE_VAN, ex.FIRST, ex.TWO_VANS)]
         assert row(assumption, *("" if pd.isna(n) else int(n) for n in cells)).replace("|  |", "| |") in methods
+
+
+def test_the_dashboard_shows_the_published_plans():
+    # docs/data/dashboard.js says in words what each picture of the Tableau pages shows.
+    say = json.loads(text_of("docs/data/dashboard.js").split("window.DASHBOARD = ")[1].rstrip().rstrip(";"))["say"]
+    for number, name in enumerate((ex.RUN_SHEET, ex.SAME_HOURS, ex.FIRST, ex.ONE_VAN, ex.WITH_VAN, ex.TWO_VANS, ex.SHUTTLING, ex.REWARD, ex.NOBODY), 1):
+        plan, words = S["plans"][name], say[f"plan-{number}"]
+        assert f"{plan['failed']:,} failed trips" in words
+        assert (f"{plan['hours']:.0f} van hours" if plan["hours"] else "no van hours") in words
+
+
+def test_the_moving_maps_show_the_published_days():
+    film = json.loads(text_of("docs/data/film.js").split("window.FILM = ")[1].rstrip().rstrip(";"))
+    days, where, page = table("compare_plans").set_index(["plan", "day"]), table("where_trips_fail"), text_of(SITE)
+    assert (where.station[film["home"]], where.station[film["next"]]) == (cfg.S14, cfg.S12)
+    for key, plan in film_plans.items():
+        for day in film["days"]:
+            assert len(day[key]["failed"]) == 3 * days.failed[plan, day["day"]]
+            assert day[key]["hours"] == pytest.approx(days.hours[plan, day["day"]], abs=.051)
+        shown = pd.Series([station for day in film["days"] for station in day[key]["failed"][1::3]]).value_counts()
+        if key != "all":                                                       # the table has no column for the van that drives around
+            assert [shown.get(i, 0) for i in where.index] == list(where["nobody" if key == "nobody" else "run_sheet"])
+    for side, plan in {"left": ex.ONE_VAN, "right": ex.RUN_SHEET}.items():     # the page as it stands before the script runs
+        assert f'<b id="n-{side}">{days.failed[plan, "2025-03-30"]}</b>' in page and f'<b id="h-{side}">{days.hours[plan, "2025-03-30"]:.1f}</b>' in page
 
 
 # ---------------------------------------------------------------- 4. counted again from the trips

@@ -18,26 +18,26 @@ from playbook.replay import DEPOT, replay
 # ---------------------------------------------------------------- the running count
 
 def test_a_rise_of_5_in_a_rack_with_3_docks_means_2_bikes_were_taken_out():
-    # Running count: 1, 2, 1, 2, 3, 4, 5. A rack with 3 docks cannot hold 5 more bikes than it started with.
+    # Running count: 1, 2, 1, 2, 3, 4, 5. A station with 3 docks cannot hold 5 more bikes than it started with.
     floor = minimum_moves([+1, +1, -1, +1, +1, +1, +1], docks=3)
     assert (floor["removed"], floor["added"]) == (2, 0)
 
 
 def test_the_opening_stock_does_not_matter():
-    # Five bikes come in. An empty rack takes 3 and 2 are too many; a full rack has no room for any of the 5.
-    # The smallest answer is published, so nobody can say "perhaps the rack was empty that morning".
+    # Five bikes come in. An empty station takes 3 and 2 are too many; a full station has no room for any of the 5.
+    # The smallest answer is published, so nobody can say "perhaps the station was empty that morning".
     five_come_in = [+1] * 5
     assert list(failed_by_opening(five_come_in, docks=3)) == [2, 3, 4, 5]      # opening with 0, 1, 2, 3 bikes
     assert minimum_moves(five_come_in, docks=3)["removed"] == 2
 
 
 def test_bikes_may_also_have_to_be_brought_in():
-    # Four bikes leave a rack that holds 3 at most: one was brought in. Then five come in: two were taken out.
+    # Four bikes leave a station that holds 3 at most: one was brought in. Then five come in: two were taken out.
     floor = minimum_moves([-1] * 4 + [+1] * 5, docks=3)
     assert (floor["added"], floor["removed"], floor["moved"]) == (1, 2, 3)
 
 
-# ---------------------------------------------------------------- one rack, one van
+# ---------------------------------------------------------------- one station, one van
 
 @pytest.fixture
 def small_van(monkeypatch):
@@ -63,7 +63,7 @@ def test_the_van_waits_until_it_can_take_10_bikes_and_leave_8():
 
 def test_nobody_makes_room_while_the_van_is_away(small_van):
     # 6 docks, 1 bike at 5 am, 5 more before 10:00. The van comes at 10:00, takes 4, leaves 2 and is away for 29.6 minutes.
-    # Four riders fill the rack again, so 10:10 and 10:20 are refused. At 10:29.6 the van takes 4 more, and 10:30 finds a dock.
+    # Four riders fill the station again, so 10:10 and 10:20 are refused. At 10:29.6 the van takes 4 more, and 10:30 finds a dock.
     moves = [(540 + i, +1) for i in range(5)] + [(601 + i, +1) for i in range(4)] + [(610, +1), (620, +1), (630, +1)]
     day = one_day(moves, docks=6, opening=1, shift=(10, 17))
     assert day["loads"] == [(600, 4), (pytest.approx(629.6), 4)]
@@ -71,15 +71,15 @@ def test_nobody_makes_room_while_the_van_is_away(small_van):
 
 
 def test_the_van_starts_no_trip_after_its_shift(small_van):
-    # 3 docks, 1 bike at 5 am, shift from 10 to 11 am. The rack is full at 10:59: the van takes 2 and is back at 11:26.6.
-    # Now its shift is over. Two riders have filled the rack, so 11:10 and 11:40 are refused.
+    # 3 docks, 1 bike at 5 am, shift from 10 to 11 am. The station is full at 10:59: the van takes 2 and is back at 11:26.6.
+    # Now its shift is over. Two riders have filled the station, so 11:10 and 11:40 are refused.
     moves = [(658, +1), (659, +1), (661, +1), (662, +1), (670, +1), (700, +1)]
     day = one_day(moves, docks=3, opening=1, shift=(10, 11))
     assert (day["loads"], day["refused"], day["refused_after"]) == ([(659, 2)], 2, 2)
     # The last trip counts in its hours: from 10:00 to 11:26.6.
     assert replay(one_rack(moves, docks=3), DAY, {A: 1, B: 0, C: 0}, parked={A: (10, 11)})["hours"] * 60 == pytest.approx(86.6)
 
-    # Another day: the van waits from 10:00 without a load and goes home. The rack fills up at 11:00 sharp, too late for a trip,
+    # Another day: the van waits from 10:00 without a load and goes home. The station fills up at 11:00 sharp, too late for a trip,
     # and 11:10 is refused. rack.py and the replay have to say the same.
     moves = [(659, +1), (660, +1), (670, +1)]
     day = one_day(moves, docks=3, opening=1, shift=(10, 11))
@@ -99,15 +99,15 @@ def test_the_1_pm_rule(monkeypatch):
     assert ex.run_sheet(DAY) == {"parked": {A: (10, 13)}}
 
 
-# ---------------------------------------------------------------- the replay, on a street with three racks
+# ---------------------------------------------------------------- the replay, on a street with three stations
 
-A, B, C = cfg.S14, cfg.S12, "C"                             # A is the busy rack, B is next door, C is further on
+A, B, C = cfg.S14, cfg.S12, "C"                             # A is the busy station, B is next door, C is further on
 OUTSIDE = None                                              # anywhere outside the study area
 DAY = "2025-03-30"
 
 
 class SmallStreet:
-    """Stands in for replay.Days: three racks and a handful of trips."""
+    """Stands in for replay.Days: three stations and a handful of trips."""
 
     def __init__(self, trips, docks):
         self.trips = {DAY: [(leaves, arrives, start, end, False) for leaves, arrives, start, end in trips]}
@@ -128,12 +128,12 @@ def three_stations(monkeypatch):
 
 
 def bikes_at_the_end(opening, log):
-    """The last stock written in the log for each rack, and for the depot if a van has been there."""
+    """The last stock written in the log for each station, and for the depot if a van has been there."""
     return {**opening, **{station: stock for _, station, _, stock in log}}
 
 
 def test_the_replay_and_rack_py_agree_on_one_rack():
-    # Two programs, one rule, twenty made-up days: 400 riders at random minutes, three in five bring a bike, at a rack like 14th St.
+    # Two programs, one rule, twenty made-up days: 400 riders at random minutes, three in five bring a bike, at a station like 14th St.
     # Both refuse the same riders, and the van leaves at the same minutes with as many bikes.
     dice = random.Random(2027)
     for _ in range(20):
@@ -155,8 +155,8 @@ def test_a_refused_bike_goes_to_the_nearest_free_dock_and_counts_once():
 
 
 def test_a_staffed_corral_refuses_nobody_during_the_shift(small_van):
-    # 3 docks, 1 bike at 5 am, shift from 10:00 to 10:15. Two riders fill the rack, the van takes 2 at 10:02 and is back at 10:29.6.
-    # Six more riders come while it is away: 1 + 6 = 7 bikes, 4 of them beside the rack. At 10:20 nobody is there: refused.
+    # 3 docks, 1 bike at 5 am, shift from 10:00 to 10:15. Two riders fill the station, the van takes 2 at 10:02 and is back at 10:29.6.
+    # Six more riders come while it is away: 1 + 6 = 7 bikes, 4 of them beside the station. At 10:20 nobody is there: refused.
     riders = [(590, 601 + i, OUTSIDE, A) for i in range(8)] + [(590, 620, OUTSIDE, A)]
     street, opening, log = SmallStreet(riders, docks={A: 3, B: 9, C: 9}), {A: 1, B: 0, C: 0}, []
     corral = replay(street, DAY, opening, parked={A: (10, 10.25)}, corral=True, record=log)
