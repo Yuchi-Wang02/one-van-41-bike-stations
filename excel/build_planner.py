@@ -1,4 +1,4 @@
-"""Build excel/Peak_Bloom_Planner.xlsx: plan the vans for one rack on one day.
+"""Build excel/Peak_Bloom_Planner.xlsx: plan the vans for one station on one day.
 
     python excel/build_planner.py
 
@@ -66,13 +66,13 @@ def round_trip(s):
 
 
 def hour_table(moves, s, vans):
-    """For each hour: (bikes in, bikes out, is a van there, bikes the vans take, bikes in the rack at its end, no dock, no bike)."""
+    """For each hour: (bikes in, bikes out, is a van there, bikes the vans take, bikes in the docks at its end, no dock, no bike)."""
     hours = lambda t: t.hour + t.minute / 60
     per_hour, rows = int(vans * s["load"] * 60 / round_trip(s)), []
     start = now = min(s["opening"], s["docks"])
     for h, come, go in zip(HOURS, *by_hour(moves)):
         there = hours(s["arrive"]) < h + 1 <= hours(s["home"])
-        wanted = now + come - go                        # bikes there would be if the rack had no end
+        wanted = now + come - go                        # bikes there would be if the docks had no end
         take = min(per_hour, max(0, wanted - start)) if there else 0
         now = max(0, min(s["docks"], wanted - take))
         rows.append((come, go, "yes" if there else "-", take, now, max(0, wanted - take - s["docks"]), max(0, -wanted)))
@@ -120,13 +120,13 @@ def page(ws, title, text, widths, freeze=None, wide=True):
     ws.sheet_properties.pageSetUpPr.fitToPage = True
     ws.page_margins.left = ws.page_margins.right = ws.page_margins.top = ws.page_margins.bottom = 0.5
     ws.print_options.horizontalCentered = True
-    ws.oddFooter.left.text, ws.oddFooter.left.size = "Peak Bloom Playbook. Data: Capital Bikeshare trip history, March 2024, 2025 and 2026.", 8
+    ws.oddFooter.left.text, ws.oddFooter.left.size = "Yuchi Wang, github.com/Yuchi-Wang02/one-van-41-bike-stations. Data: Capital Bikeshare trip history, March 2024, 2025 and 2026.", 8
 
 
 def plan_sheet(ws, s):
-    page(ws, "Peak Bloom Planner", "Vans for one rack on one day: 14th St (Jefferson Dr & 14th St SW), Washington, DC. Change the green cells and everything else follows.",
+    page(ws, "Peak Bloom Planner", "Vans for one station on one day: 14th St (Jefferson Dr & 14th St SW), Washington, DC. Change the green cells and everything else follows.",
          dict(A=33, B=14, C=29, D=16, E=8, F=8.5, G=9.5, H=10.5, I=9.5, J=12, K=9, L=7.5, M=12, N=9, O=8.5), "A5")
-    for cell, text in {"A4": "Your choices", "A19": "What it takes", "A32": "Bikes in the rack at the end of each hour. A bar that touches the line is a full rack.",
+    for cell, text in {"A4": "Your choices", "A19": "What it takes", "A32": "Bikes in the docks at the end of each hour. A bar that touches the line is a full station.",
                        "D27": "One hour, step by step"}.items():
         put(ws, cell, text, bold=True)
     ws.sheet_view.selection[0].activeCell = ws.sheet_view.selection[0].sqref = "B5"
@@ -134,7 +134,7 @@ def plan_sheet(ws, s):
 
     choices = [("Plan against this past day", dt.date.fromisoformat(s["day"]), "d mmmm yyyy", "pick one from the list"),
                ("Docks", s["docks"], WHOLE, "14th St today"),
-               ("Bikes in the rack at 5 am", s["opening"], WHOLE, "my guess; the van leaves as many"),
+               ("Bikes in the docks at 5 am", s["opening"], WHOLE, "my guess; the van leaves as many"),
                ("Van arrives", s["arrive"], TIME, "as on the run sheet"),
                ("Van goes home", s["home"], TIME, "as on the run sheet"),
                ("Vans parked here", s["vans"], WHOLE, "as on the run sheet"),
@@ -151,7 +151,7 @@ def plan_sheet(ws, s):
                ("Loads", "=ROUNDUP(B22/B11,0)", WHOLE, "if every load is full"),
                ("Busiest hour", '=IF(B25=0,"none",INDEX(D6:D24,MATCH(B25,N6:N24,0)))', WHOLE, "the highest number under No dock"),
                ("Bikes to take out in that hour", "=MAX(N6:N24)", WHOLE, "if nobody is to be refused"),
-               ("Vans needed in that hour", "=ROUNDUP(B25/(B21/B10),0)", WHOLE, "fewer if the rack has room by then"),
+               ("Vans needed in that hour", "=ROUNDUP(B25/(B21/B10),0)", WHOLE, "fewer if there is room by then"),
                ("Riders refused with this plan", "=K25", WHOLE, "usually too few, see Read me"),
                ("Riders refused with nobody", "=N25+O25", WHOLE, "no dock or no bike, gray columns"),
                ("Count at 1 pm", "=SUM(F6:F13)-SUM(G6:G13)", WHOLE, "bikes in minus out since 5 am"),
@@ -179,8 +179,8 @@ def plan_sheet(ws, s):
     allow("B13 B14 B16", "decimal", "A number above 0.", "0.01", "500")
     allow("B17", "whole", "A whole number of bikes.", "-500", "500")
 
-    heads = ["Hour", "Ends at", "Bikes in", "Bikes out", "Van there at the end", "The vans take", "In the rack at the end", "Riders refused", "Docks",
-             "In the rack at the end", "No dock", "No bike"]
+    heads = ["Hour", "Ends at", "Bikes in", "Bikes out", "Van there at the end", "The vans take", "In the docks at the end", "Riders refused", "Docks",
+             "In the docks at the end", "No dock", "No bike"]
     look = lambda column: dict(colour=SOFT if column in "MNO" else INK, side="left" if column == "D" else "right")
     for column, text in zip("DEFGHIJKLMNO", heads):
         put(ws, f"{column}4", text, bold=True, wrap=True, **look(column))
@@ -209,15 +209,15 @@ def plan_sheet(ws, s):
             put(ws, f"{column}{r}", value, "h AM/PM" if column == "E" else WHOLE, bold=r == 25, **look(column))
     for cells, colour in {"M3:O3": HAIR, "D5:O23": HAIR, "D4:O4": INK, "D24:O24": INK}.items():
         line(ws, cells, colour)
-    for r, text in enumerate(("1. Take the bikes in the rack, add the bikes in, subtract the bikes out.",
+    for r, text in enumerate(("1. Take the bikes in the docks, add the bikes in, subtract the bikes out.",
                               "2. If a van is there when the hour ends, it takes what is above the 5 am number, at most what the vans can take in an hour.",
-                              "3. What then does not fit in the rack, or is missing, is a rider refused."), 28):
+                              "3. What then does not fit in the docks, or is missing, is a rider refused."), 28):
         put(ws, f"D{r}", text, size=9, colour=SOFT)
     ws.add_chart(chart(ws))
 
 
 def chart(ws):
-    """Bars: bikes in the rack at the end of each hour. Line: the docks. A bar that touches the line is a full rack."""
+    """Bars: bikes in the docks at the end of each hour. Line: all the docks. A bar that touches the line is a full station."""
     words = lambda size: RichText(p=[Paragraph(pPr=ParagraphProperties(defRPr=CharacterProperties(
         sz=size * 100, solidFill=INK, latin=ChartFont(typeface="Arial"))), r=[], endParaRPr=CharacterProperties())])
     bars, docks = BarChart(), LineChart()
@@ -291,17 +291,17 @@ def plans_sheet(ws):
     line(ws, "A4:F4", INK)
     for r, text in enumerate(("A failed trip is a recorded trip that does not work in the replay: no bike at the start, or no dock at the end.",
                               "Hours are van or shuttle hours over the 12 days, the last trip included, plus the hours of the people at the corral.",
-                              "This sheet counts trips at all 41 stations. The sheet Plan counts riders at the 14th St rack alone."), r + 2):
+                              "This sheet counts trips at all 41 stations. The sheet Plan counts riders at 14th St alone."), r + 2):
         put(ws, f"A{r}", text, colour=SOFT)
 
 
 def read_me_sheet(ws, twelve, one):
-    page(ws, "Read me", "Plan the vans for one rack on one day, with a past day as the model.", dict(A=4, B=104), wide=False)
+    page(ws, "Read me", "Plan the vans for one station on one day, with a past day as the model.", dict(A=4, B=104), wide=False)
     steps = ["On Plan, pick a past day from the list and change the green cells. Nothing else needs typing.",
              'Read "What it takes" from the top: minutes for one round trip, bikes in an hour, vans needed in the busiest hour.',
              "Compare the riders refused with this plan and with nobody. The hour table shows when they come.",
              "If the 1 pm rule says go home, type 1:00 PM as the time the van goes home.",
-             "For another rack, type its docks on Plan and its hourly bikes in and out over one of the days on Days."]
+             "For another station, type its docks on Plan and its hourly bikes in and out over one of the days on Days."]
     day, shift = dt.date.fromisoformat(START["day"]), f"{clock(cfg.SHIFT[0])} to {clock(cfg.SHIFT[1])}"
     direction = ("The hour table is too kind: too few riders refused, too many bikes taken out. Inside an hour it sets bikes in against bikes out, "
                  f"and its van takes bikes without a break. Trip by trip (playbook/rack.py) the van waits for {cfg.VAN_BIKES // 2} bikes and is then away for most of an hour.")
@@ -309,7 +309,7 @@ def read_me_sheet(ws, twelve, one):
             f"Bikes taken out: {twelve[4]} and {twelve[5]}. On {day.day} {day:%B %Y} alone: {one[0]} riders refused and {one[1]}. On some days the table shows a few riders too many.")
     limit = "The counts are past trips, not a forecast. They hold only riders who found a bike and a dock."
     source = ("Source: Capital Bikeshare trip history, March 2024, 2025 and 2026 (capitalbikeshare.com/system-data). "
-              "Built by excel/build_planner.py in the Peak Bloom Playbook. Not affiliated with Capital Bikeshare.")
+              "Built by excel/build_planner.py in github.com/Yuchi-Wang02/one-van-41-bike-stations. Not affiliated with Capital Bikeshare.")
     for r, text in enumerate(steps, 4):
         put(ws, f"A{r}", r - 3, side="right")
         put(ws, f"B{r}", text, indent=1)
