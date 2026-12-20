@@ -1,27 +1,30 @@
-<a href="https://yuchi-wang02.github.io/peak-bloom-playbook/"><img src="docs/art/readme_cover.jpg" alt="A pink road lifts off from the Tidal Basin. 27 docks. 144 bikes."></a>
+<a href="https://yuchi-wang02.github.io/one-van-41-bike-stations/#dashboard"><img src="docs/art/dashboard.gif" width="100%" alt="The Tableau dashboard in use. One van parked at 14th St keeps 23 trips per van hour. The shuttle keeps 1, two vans keep 7."></a>
 
-# Peak Bloom Playbook
+# One Van, 41 Bike Stations: Where Should It Go?
 
-**On cherry blossom weekends one bike-share rack in Washington overflows. This project finds out when, tests what would help, and ends in one page a van driver can use.**
+**Park it at the one that overflows and take the extra bikes to a depot. In a replay of 53,116 Capital Bikeshare trips, that means 49% fewer failed trips than with no van, in 66 van hours. Driving to all 41 takes 145 hours for 48%.** A trip fails when the rider finds no bike at the start or no free dock at the end.
 
-[Open the site](https://yuchi-wang02.github.io/peak-bloom-playbook/) · [The run sheet (PDF)](docs/run-sheet.pdf) · [The planner (Excel)](excel/Peak_Bloom_Planner.xlsx) · [Methods](METHODS.md)
+[**Try the dashboard**](https://yuchi-wang02.github.io/one-van-41-bike-stations/#dashboard) · [Read the story](https://yuchi-wang02.github.io/one-van-41-bike-stations/) · [Run sheet (PDF)](docs/run-sheet.pdf) · [Planner (Excel)](excel/Peak_Bloom_Planner.xlsx) · [Methods](METHODS.md)
 
-## The answer: park the van
+| Built with | What it does |
+|---|---|
+| **Tableau** | [Ten linked pages](tableau/). Click an hour or a day, and every page keeps it |
+| **Python** | [A replay](playbook/replay.py) of nine plans, the one-van plans tested on a year they had not seen |
+| **SQL** | [Four queries](sql/) on 1.6 million trip records. One finds the bikes that somebody carried away |
+| **Excel** | [A planner](excel/) with live formulas: how many vans does one station need? |
+| **One page** | [A run sheet](docs/run-sheet.pdf) for the van driver, hour by hour |
 
-- **When.** The rack at Jefferson Dr & 14th St SW overflowed on 9 of 93 March days in 2024, 2025 and 2026. Eight of the nine are weekend days of the cherry blossom festival, and the three Marches have only 12 of those.
-- **What helps.** One van that waits at that one rack from 10 am to 5 pm, or only until 1 pm on quiet days, and drives bikes to a depot. In a replay of 53,116 recorded trips it cuts failed trips by 49%, compared with nobody helping. The same van serving all 41 stations from 8 am to 8 pm cuts them by 48%, in more than twice the hours.
-- **Why.** In the replay, riders who find this rack full go on to the next free dock and fill the racks around it. More than half of the gain is at other racks, where the van never goes.
-- **When to go home.** At 1 pm. But if 20 more bikes have come in than gone out since 5 am, stay until 5 pm.
+## The problem
 
-## How I know the rack overflows
+Capital Bikeshare has about 800 stations in and around Washington, DC. On cherry blossom weekends one of them, at Jefferson Dr & 14th St SW, takes in far more bikes than its 27 docks can hold. It overflowed on 9 of 93 March days in 2024, 2025 and 2026: 8 of the 12 March weekend days of the cherry blossom festival, and one weekday.
 
-The public trip files list 1,565,644 rides in those three Marches. They do not list bikes that somebody carried away. But the rides give it away. Take the classic bikes, add one for each return and take one off for each departure: on 30 March 2025 the count climbs by 144, in a rack with 27 docks. At least 117 bikes left by hand. With e-bikes it is 125, but an e-bike can sometimes be locked beside a full rack.
+The public trip files do not say so. They list 1,565,644 rides, and no bike that somebody carried away. But you can count them. Take the classic bikes, add one for each return and take one off for each departure: on 30 March 2025 the count climbs by 144. At least 117 bikes were taken out by hand. With e-bikes it is 125, but an e-bike can sometimes be locked beside a full station.
 
 <img src="docs/art/readme_proof.png" alt="The running count at 14th St on 30 March 2025 climbs to 144, far above the 27 docks" width="100%">
 
-## What I tested
+## The plans
 
-A failed trip is a recorded trip that does not work in the replay: no bike at the start, or no dock at the end. On the day itself they all worked, while somebody was already taking bikes out. So "Nobody helps" is where the replay starts, not what happened. Trips kept are the ones that no longer fail. Every van is the same van, with the same depot 2 km away. The shuttle moves up to ten bikes at a time, twelve minutes each way.
+A failed trip is a recorded trip that does not work in the replay: no bike at the start, or no dock at the end. "Nobody helps" is the replay without any help. The real days were different: somebody took bikes out, and all these trips worked. Trips kept are the ones that no longer fail. Every van is the same van, with the same depot 2 km away.
 
 | Plan, 12 festival weekend days | Failed trips | Change | Hours | Trips kept per hour |
 |---|---:|---:|---:|---:|
@@ -35,23 +38,25 @@ A failed trip is a recorded trip that does not work in the replay: no bike at th
 | The run sheet and a second van for all stations | 1,143 | −63% | 211 | 9 |
 | Two vans for all stations, 8 am to 8 pm | 1,155 | −63% | 289 | 7 |
 
-**Is that fair to the van that drives around?** Tell it that 14th St comes first and it does better than the parked van: 1,394 failed trips. But that takes twelve hours a day and a live map of every rack. From 10 am to 5 pm the two are level: 1,558 failed trips if the van also serves the other 40 stations, 1,576 if it only serves 14th St. Going home at 1 pm on quiet days then saves 20 hours and costs nothing: 1,573.
+**The run sheet.** Wait at 14th St from 10 am and drive bikes to the depot. At 1 pm go home, unless 20 more bikes have come in than gone out since 5 am. Then stay until 5 pm.
 
-<img src="docs/art/readme_maps.png" alt="Two maps of failed trips at the racks around the Tidal Basin. With nobody helping, 744 trips fail at 14th St and 365 at 12th St. With one van parked at 14th St it is 97 and 97, and the racks within 1 km improve too." width="100%">
+**Why it works.** In the replay, riders who find this station full go on to the next free dock and fill the stations around it. More than half of the gain is there, where the van never goes.
 
-Each petal is 10 failed trips, at the rack where they fail. Left: nobody helps. Right: one van, parked at 14th St. The 13 other racks within 1 km lose 65% of their failed trips, though the van never goes there.
+<img src="docs/art/readme_maps.png" alt="Two maps of failed trips at the stations around the Tidal Basin. With nobody helping, 744 trips fail at 14th St and 365 at 12th St. With one van parked at 14th St it is 97 and 97, and the stations within 1 km improve too." width="100%">
 
-**Does it hold on days it has not seen?** I chose the settings on two springs and tested them on the third. The parked van, seven hours every day, cuts failed trips by 45%. A van for all stations, with the best of 80 rules, cuts them by 36% in the same hours, or by 43% with 14th St first. In a twelve-hour day it is 49% and 52%.
+Each petal is 10 failed trips, at the station where they fail. The 13 other stations within 1 km lose 65% of them. Three stations across the river are counted, not drawn.
 
-**What would break it?** Racks that are too full in the morning. Every plan starts with the racks near the Basin 30% full at 5 am. Half full, the parked van leaves 3,899 failed trips and the van for all stations 2,946. The other danger is a depot that is far away. At 3 km the two are about level, 1,686 failed trips against 1,647. At 4 km the parked van falls behind, 1,831 against 1,659.
+**Is that fair to the van that drives around?** Tell it that 14th St comes first and it does better than the parked van: 1,394 failed trips. But that takes twelve hours a day and a live map of every station. From 10 am to 5 pm the two are level: 1,558 failed trips if the van also serves the other 40 stations, 1,576 if it only serves 14th St. Going home at 1 pm on quiet days then saves 20 hours and costs nothing: 1,573.
 
-**Docks instead of a van?** The rack would need about 130, not 27, with only 8 bikes in them at 5 am.
+My first advice was the shuttle, until the replay gave it 5%.
 
-My first advice was the shuttle. The test killed it.
+## Does it hold?
 
-## What comes next
+**On a year it has not seen.** I chose the settings on two springs and tested them on the third. In seven hours a day, the parked van cuts failed trips by 45%. A van for all stations, with the best of 80 rules, cuts them by 36%, or by 43% with 14th St first. With twelve hours a day those two reach 49% and 52%.
 
-[Five claims about March 2027](predictions/2027.json) were written down on 19 December 2026. When the March file comes out in April 2027, one command scores them.
+**What would break it.** Stations that are too full in the morning. Every plan starts with them 30% full at 5 am. Half full, the parked van leaves 3,899 failed trips and the twelve-hour van for all stations 2,946. The other danger is a depot that is far away. At 3 km the two are about level, 1,686 failed trips against 1,647. At 4 km the parked van falls behind, 1,831 against 1,659.
+
+**What comes next.** [Five predictions for March 2027](predictions/2027.json) were written down on 19 December 2026. When the March file comes out in April 2027, one command scores them.
 
 ## Run it
 
@@ -65,18 +70,19 @@ pytest
 
 | Folder | What is inside |
 |---|---|
+| `tableau/` | The dashboard as a Tableau workbook, and how each page is built |
 | `playbook/` | The analysis, in plain Python and pandas |
 | `sql/` | The proof and three more questions as SQL queries |
+| `excel/` | The planner: how many vans one station needs, with live formulas |
 | `results/` | Every table behind the numbers here |
-| `predictions/` | The claims for March 2027 and how to score them |
-| `excel/` | The planner: how many vans one rack needs, with live formulas |
+| `predictions/` | The predictions for March 2027 and how to score them |
 | `docs/` | The site and the run sheet |
 | `tests/` | Checks you can do by hand, and checks that the published numbers match the data |
 
 ## What this cannot tell you
 
-It is a replay of past trips, not a trial. It covers three springs and only March. The depot is made up, and so are the van's speed and loading times. Bringing the racks to 30% full the night before is not in the hours. The file holds only riders who found a bike and a dock, and it shows an overflow only where somebody had already made room, so it cannot point to a rack that nobody helped. Today's dock counts are applied to all three years.
+It is a replay of past trips, not a trial. It covers three springs and only March. The depot is made up, and so are the van's speed and loading times. Bringing the stations to 30% full the night before is not in the hours. The file holds only riders who found a bike and a dock, and it shows an overflow only where somebody had already made room, so it cannot point to a station that nobody helped. Today's dock counts are applied to all three years.
 
 ## Credits
 
-By Yuchi Wang. It began as a two-person class dashboard. Trips: [Capital Bikeshare](https://capitalbikeshare.com/system-data). Peak-bloom dates: [National Park Service](https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm). Claude helped with the code and the text. The paintings were generated with Google Gemini. The code is under the MIT license; the trip data has its own and is not included. Not affiliated with Capital Bikeshare, Lyft, DDOT or the National Park Service.
+By Yuchi Wang. It began as a two-person class dashboard. Trips: [Capital Bikeshare](https://capitalbikeshare.com/system-data). Peak-bloom dates: [National Park Service](https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm). Maps: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Claude helped with the code and the text. The paintings were generated with Google Gemini. The code is under the MIT license; the trip data has its own and is not included. Not affiliated with Capital Bikeshare, Lyft, DDOT or the National Park Service.
