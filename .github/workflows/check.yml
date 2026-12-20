@@ -1,4 +1,4 @@
-# Rebuilds every published number from the official trip files. The build fails if one of them comes out different.
+# Rebuilds every table in results/ from the official trip files. The build fails if one number comes out different.
 name: check
 
 on:
@@ -39,10 +39,11 @@ jobs:
 
       - name: Throw the published numbers away and make them again
         run: |
-          rm -r results/*.csv results/summary.json results/sql predictions/2027.json docs/data/site.js
+          rm -r results/*.csv results/summary.json results/sql predictions/2027.json docs/data/site.js docs/data/film.js
           python -m playbook.run_all
           python sql/run_sql.py
           python -m playbook.site_data
+          python -m playbook.film
 
       - name: Compare with the published numbers
         run: python tests/compare_results.py
