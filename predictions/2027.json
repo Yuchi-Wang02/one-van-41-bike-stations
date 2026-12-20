@@ -1,0 +1,59 @@
+{
+ "made_on": "2026-12-19",
+ "for": "March 2027",
+ "from_years": [
+  2024,
+  2025,
+  2026
+ ],
+ "station": "31247",
+ "docks": 27,
+ "festival_weekend_days_in_march": [
+  "2027-03-20",
+  "2027-03-21",
+  "2027-03-27",
+  "2027-03-28"
+ ],
+ "void": "Claims 1 to 4 are void if station 31247 is closed or its dock count changes.",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "14th St overflows on at least one festival weekend day in March",
+   "key": "overflow_on_a_festival_weekend_day",
+   "counts": "classic bikes",
+   "chance": 0.8
+  },
+  {
+   "id": 2,
+   "claim": "14th St does not overflow on any March day before the 20th",
+   "key": "no_overflow_before_the_festival",
+   "counts": "classic bikes",
+   "chance": 0.8
+  },
+  {
+   "id": 3,
+   "claim": "The 1 pm rule makes the right call on every festival weekend day in March",
+   "key": "rule_right_every_day",
+   "counts": "all bikes",
+   "chance": 0.6
+  },
+  {
+   "id": 4,
+   "claim": "No day beats the record of 117 classic bikes taken out",
+   "key": "worst_day",
+   "counts": "classic bikes",
+   "at_most": 117,
+   "chance": 0.75
+  },
+  {
+   "id": 5,
+   "claim": "On the last full weekend of March, 11.3 to 17.7% of the city's rides start near the Basin",
+   "key": "last_weekend_share",
+   "between": [
+    11.3,
+    17.7
+   ],
+   "chance": 0.8
+  }
+ ]
+}
