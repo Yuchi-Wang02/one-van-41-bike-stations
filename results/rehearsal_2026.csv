@@ -1,0 +1,6 @@
+id,claim,chance,seen,right
+1,14th St overflows on at least one festival weekend day in March,0.7500,True,True
+2,14th St does not overflow on any March day before the 20th,0.7500,True,True
+3,The 1 pm rule makes the right call on every festival weekend day in March,0.5000,True,True
+4,No day beats the record of 117 classic bikes taken out,0.6670,22,True
+5,"On the last full weekend of March, 11.4 to 19.0% of the city's rides start near the Basin",0.8000,0.13032758013384996,True

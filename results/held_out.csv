@@ -1,0 +1,19 @@
+held_out,plan,failed,chosen
+2024,Nobody helps,1231,opening_level 0.2
+2024,"One van parked at 14th St, 10 am to 5 pm",572,opening_level 0.3; from_hour 10; to_hour 17
+2024,"One van for all stations, 8 am to 8 pm",577,opening_level 0.25; fuller_than 0.7; down_to 0.6; emptier_than 0.05
+2024,"One van for all stations, 14th St first, 8 am to 8 pm",513,opening_level 0.3; fuller_than 0.7; down_to 0.6; emptier_than 0.2
+2024,"One van for all stations, 10 am to 5 pm",725,opening_level 0.25; fuller_than 0.75; down_to 0.6; emptier_than 0.2
+2024,"One van for all stations, 14th St first, 10 am to 5 pm",566,opening_level 0.3; fuller_than 0.9; down_to 0.6; emptier_than 0.15
+2025,Nobody helps,1100,opening_level 0.25
+2025,"One van parked at 14th St, 10 am to 5 pm",631,opening_level 0.3; from_hour 10; to_hour 17
+2025,"One van for all stations, 8 am to 8 pm",564,opening_level 0.25; fuller_than 0.7; down_to 0.6; emptier_than 0.05
+2025,"One van for all stations, 14th St first, 8 am to 8 pm",483,opening_level 0.25; fuller_than 0.8; down_to 0.6; emptier_than 0.05
+2025,"One van for all stations, 10 am to 5 pm",727,opening_level 0.25; fuller_than 0.85; down_to 0.5; emptier_than 0.05
+2025,"One van for all stations, 14th St first, 10 am to 5 pm",589,opening_level 0.25; fuller_than 0.85; down_to 0.6; emptier_than 0.15
+2026,Nobody helps,614,opening_level 0.2
+2026,"One van parked at 14th St, 10 am to 5 pm",406,opening_level 0.25; from_hour 10; to_hour 17
+2026,"One van for all stations, 8 am to 8 pm",372,opening_level 0.2; fuller_than 0.7; down_to 0.6; emptier_than 0.1
+2026,"One van for all stations, 14th St first, 8 am to 8 pm",423,opening_level 0.2; fuller_than 0.8; down_to 0.6; emptier_than 0.1
+2026,"One van for all stations, 10 am to 5 pm",428,opening_level 0.2; fuller_than 0.8; down_to 0.6; emptier_than 0.15
+2026,"One van for all stations, 14th St first, 10 am to 5 pm",516,opening_level 0.2; fuller_than 0.75; down_to 0.5; emptier_than 0.1

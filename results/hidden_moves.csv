@@ -1,0 +1,53 @@
+day,station,name,docks,taken_out,brought_in
+2024-03-03,31609,Maine Ave & 7th St SW,21,4,0
+2024-03-03,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,5,0
+2024-03-12,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,0,4
+2024-03-13,31646,Maine Ave & 9th St SW,15,4,0
+2024-03-14,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,1,0
+2024-03-16,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,0,1
+2024-03-16,31666,4th & G St SW,19,6,0
+2024-03-17,31646,Maine Ave & 9th St SW,15,10,0
+2024-03-17,31609,Maine Ave & 7th St SW,21,8,0
+2024-03-18,30200,9th St & Pennsylvania Ave NW,27,5,0
+2024-03-20,30200,9th St & Pennsylvania Ave NW,27,3,0
+2024-03-23,31247,Jefferson Dr & 14th St SW,27,7,0
+2024-03-24,31646,Maine Ave & 9th St SW,15,4,0
+2024-03-24,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,3,0
+2024-03-24,31247,Jefferson Dr & 14th St SW,27,95,0
+2024-03-25,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,1,0
+2024-03-26,31261,Virginia Ave & C St NW,15,2,0
+2024-03-29,31129,15th St & Pennsylvania Ave NW,19,7,0
+2024-03-29,31273,Hains Point/Buckeye & Ohio Dr SW,17,2,0
+2024-03-29,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,1,1
+2024-03-29,31321,15th St & Constitution Ave NW,20,6,0
+2024-03-29,31220,21st & E St NW,15,0,5
+2024-03-30,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,6,6
+2024-03-30,31247,Jefferson Dr & 14th St SW,27,88,0
+2024-03-31,31247,Jefferson Dr & 14th St SW,27,49,0
+2024-03-31,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,2,0
+2024-03-31,31646,Maine Ave & 9th St SW,15,7,0
+2024-03-31,31321,15th St & Constitution Ave NW,20,5,0
+2025-03-08,31646,Maine Ave & 9th St SW,15,1,0
+2025-03-11,33200,17th St & New York Ave NW,15,3,0
+2025-03-15,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,1,0
+2025-03-22,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,5,4
+2025-03-23,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,5,0
+2025-03-23,31646,Maine Ave & 9th St SW,15,1,0
+2025-03-27,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,6,0
+2025-03-28,31646,Maine Ave & 9th St SW,15,4,0
+2025-03-28,31247,Jefferson Dr & 14th St SW,27,25,0
+2025-03-28,31321,15th St & Constitution Ave NW,20,0,4
+2025-03-29,31646,Maine Ave & 9th St SW,15,5,1
+2025-03-29,31217,USDA / 12th & C St SW,39,4,0
+2025-03-29,31666,4th & G St SW,19,5,0
+2025-03-29,31247,Jefferson Dr & 14th St SW,27,71,0
+2025-03-29,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,0,8
+2025-03-29,31258,Lincoln Memorial,27,4,0
+2025-03-29,31249,Jefferson Memorial,29,34,0
+2025-03-29,31609,Maine Ave & 7th St SW,21,5,0
+2025-03-29,31292,22nd St & Constitution Ave NW,24,3,0
+2025-03-30,31247,Jefferson Dr & 14th St SW,27,117,0
+2025-03-30,31235,19th St & Constitution Ave NW,35,1,0
+2025-03-31,31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,27,0,2
+2026-03-28,31247,Jefferson Dr & 14th St SW,27,22,0
+2026-03-29,31247,Jefferson Dr & 14th St SW,27,20,0

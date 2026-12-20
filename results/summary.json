@@ -1,0 +1,369 @@
+{
+ "data": {
+  "records": 1565644,
+  "trips": 1565600,
+  "march_days": 93,
+  "weekend_days": 29,
+  "test_days": [
+   "2024-03-23",
+   "2024-03-24",
+   "2024-03-30",
+   "2024-03-31",
+   "2025-03-22",
+   "2025-03-23",
+   "2025-03-29",
+   "2025-03-30",
+   "2026-03-21",
+   "2026-03-22",
+   "2026-03-28",
+   "2026-03-29"
+  ],
+  "stations": {
+   "2024": 40,
+   "2025": 41,
+   "2026": 40
+  }
+ },
+ "proof": {
+  "day": "2025-03-30",
+  "docks": 27,
+  "biggest_rise": 144,
+  "taken_out": 117,
+  "all_bikes": 125,
+  "with_twice_the_docks": 90,
+  "overflow_days": 9,
+  "by_day": {
+   "2024-03-23": 7,
+   "2024-03-24": 95,
+   "2024-03-30": 88,
+   "2024-03-31": 49,
+   "2025-03-28": 25,
+   "2025-03-29": 71,
+   "2025-03-30": 117,
+   "2026-03-28": 22,
+   "2026-03-29": 20
+  },
+  "all_bikes_by_day": {
+   "2024-03-23": 13,
+   "2024-03-24": 122,
+   "2024-03-30": 119,
+   "2024-03-31": 53,
+   "2025-03-28": 28,
+   "2025-03-29": 87,
+   "2025-03-30": 125,
+   "2026-03-28": 57,
+   "2026-03-29": 57
+  },
+  "total": 494,
+  "total_all_bikes": 661,
+  "share_of_all_moves_near_the_basin": 0.8430034129692833
+ },
+ "when": {
+  "festival_weekend_days": 12,
+  "of_which_overflow": 8,
+  "earlier_weekend_days": 17,
+  "earlier_overflow": 0,
+  "weekdays": 64,
+  "weekday_overflow": 1,
+  "rule_right": 92,
+  "held_out_caught": 8,
+  "held_out_false_alarms": 0
+ },
+ "crowd": {
+  "same_weekend_mid_march": {
+   "2024": 0.14726200080677693,
+   "2025": 0.07516045191746672,
+   "2026": 0.07185942827170207
+  },
+  "rise": 1.6324476242882964,
+  "labelings": 27,
+  "as_large": 1,
+  "neighbourhoods": 588,
+  "highest_other_rise": 1.1780502361202434
+ },
+ "trips_replayed": 53116,
+ "plans": {
+  "Nobody helps": {
+   "failed": 3100,
+   "change": 0.0,
+   "hours": 0.0,
+   "kept_per_hour": null,
+   "at_14th": 744,
+   "elsewhere": 2356,
+   "bikes_moved": 0,
+   "loads_or_stops": 0
+  },
+  "Shuttle bikes 324 m to 12th St": {
+   "failed": 2942,
+   "change": -0.05096774193548392,
+   "hours": 132.0,
+   "kept_per_hour": 1.196969696969697,
+   "at_14th": 524,
+   "elsewhere": 2418,
+   "bikes_moved": 304,
+   "loads_or_stops": 44
+  },
+  "Reward riders who return at 12th St": {
+   "failed": 2878,
+   "change": -0.07161290322580649,
+   "hours": 0.0,
+   "kept_per_hour": null,
+   "at_14th": 460,
+   "elsewhere": 2418,
+   "bikes_moved": 0,
+   "loads_or_stops": 0
+  },
+  "One van for all stations, 10 am to 5 pm": {
+   "failed": 1833,
+   "change": -0.4087096774193548,
+   "hours": 85.2928984287263,
+   "kept_per_hour": 14.854695095849616,
+   "at_14th": 416,
+   "elsewhere": 1417,
+   "bikes_moved": 3074,
+   "loads_or_stops": 340
+  },
+  "One van for all stations, 8 am to 8 pm": {
+   "failed": 1611,
+   "change": -0.4803225806451613,
+   "hours": 145.4491220603146,
+   "kept_per_hour": 10.237256704667793,
+   "at_14th": 401,
+   "elsewhere": 1210,
+   "bikes_moved": 4457,
+   "loads_or_stops": 495
+  },
+  "One van for all stations, 14th St first, 10 am to 5 pm": {
+   "failed": 1558,
+   "change": -0.4974193548387097,
+   "hours": 85.47885497903088,
+   "kept_per_hour": 18.039549083551403,
+   "at_14th": 181,
+   "elsewhere": 1377,
+   "bikes_moved": 3192,
+   "loads_or_stops": 315
+  },
+  "One van for all stations, 14th St first, 8 am to 8 pm": {
+   "failed": 1394,
+   "change": -0.5503225806451613,
+   "hours": 145.68756016844185,
+   "kept_per_hour": 11.709990873809318,
+   "at_14th": 179,
+   "elsewhere": 1215,
+   "bikes_moved": 4500,
+   "loads_or_stops": 476
+  },
+  "One van parked at 14th St, 10 am to 5 pm": {
+   "failed": 1576,
+   "change": -0.4916129032258064,
+   "hours": 86.1456761111111,
+   "kept_per_hour": 17.690963363434953,
+   "at_14th": 100,
+   "elsewhere": 1476,
+   "bikes_moved": 738,
+   "loads_or_stops": 58
+  },
+  "The run sheet: the parked van, home at 1 pm on quiet days": {
+   "failed": 1573,
+   "change": -0.4925806451612903,
+   "hours": 66.1456761111111,
+   "kept_per_hour": 23.08540920248445,
+   "at_14th": 97,
+   "elsewhere": 1476,
+   "bikes_moved": 688,
+   "loads_or_stops": 53
+  },
+  "The run sheet, but on quiet days all stations until 5 pm": {
+   "failed": 1521,
+   "change": -0.5093548387096773,
+   "hours": 86.65843540725825,
+   "kept_per_hour": 18.220961324530766,
+   "at_14th": 77,
+   "elsewhere": 1444,
+   "bikes_moved": 1431,
+   "loads_or_stops": 139
+  },
+  "The run sheet and a staffed corral": {
+   "failed": 1504,
+   "change": -0.5148387096774194,
+   "hours": 129.72439555555556,
+   "kept_per_hour": 12.303005869983025,
+   "at_14th": 55,
+   "elsewhere": 1449,
+   "bikes_moved": 714,
+   "loads_or_stops": 53
+  },
+  "The run sheet and a second van for all stations": {
+   "failed": 1143,
+   "change": -0.6312903225806452,
+   "hours": 211.05809635597294,
+   "kept_per_hour": 9.272328490537042,
+   "at_14th": 72,
+   "elsewhere": 1071,
+   "bikes_moved": 4398,
+   "loads_or_stops": 486
+  },
+  "Two vans for all stations, 8 am to 8 pm": {
+   "failed": 1155,
+   "change": -0.6274193548387097,
+   "hours": 288.87645284203063,
+   "kept_per_hour": 6.732982148128235,
+   "at_14th": 232,
+   "elsewhere": 923,
+   "bikes_moved": 6002,
+   "loads_or_stops": 693
+  }
+ },
+ "other_racks": {
+  "within_1_km": {
+   "racks": 13,
+   "nobody": 1224,
+   "run_sheet": 433,
+   "change": -0.6462418300653594
+  },
+  "farther": {
+   "racks": 27,
+   "nobody": 1132,
+   "run_sheet": 1043,
+   "change": -0.07862190812720848
+  }
+ },
+ "held_out": {
+  "Nobody helps": {
+   "failed": 2945,
+   "change": 0.0,
+   "by_year": {
+    "2024": 1231,
+    "2025": 1100,
+    "2026": 614
+   }
+  },
+  "One van parked at 14th St, 10 am to 5 pm": {
+   "failed": 1609,
+   "change": -0.4536502546689304,
+   "by_year": {
+    "2024": 572,
+    "2025": 631,
+    "2026": 406
+   }
+  },
+  "One van for all stations, 8 am to 8 pm": {
+   "failed": 1513,
+   "change": -0.4862478777589134,
+   "by_year": {
+    "2024": 577,
+    "2025": 564,
+    "2026": 372
+   }
+  },
+  "One van for all stations, 14th St first, 8 am to 8 pm": {
+   "failed": 1419,
+   "change": -0.5181663837011885,
+   "by_year": {
+    "2024": 513,
+    "2025": 483,
+    "2026": 423
+   }
+  },
+  "One van for all stations, 10 am to 5 pm": {
+   "failed": 1880,
+   "change": -0.3616298811544991,
+   "by_year": {
+    "2024": 725,
+    "2025": 727,
+    "2026": 428
+   }
+  },
+  "One van for all stations, 14th St first, 10 am to 5 pm": {
+   "failed": 1671,
+   "change": -0.43259762308998306,
+   "by_year": {
+    "2024": 566,
+    "2025": 589,
+    "2026": 516
+   }
+  }
+ },
+ "busiest_days": {
+  "days": [
+   "2024-03-24",
+   "2024-03-30",
+   "2025-03-29",
+   "2025-03-30"
+  ],
+  "on_them": {
+   "Nobody helps": 2115,
+   "One van for all stations, 8 am to 8 pm": 1051,
+   "The run sheet: the parked van, home at 1 pm on quiet days": 845
+  },
+  "on_the_other_8": {
+   "Nobody helps": 985,
+   "One van for all stations, 8 am to 8 pm": 560,
+   "The run sheet: the parked van, home at 1 pm on quiet days": 728
+  }
+ },
+ "speed_14_to_16_kmh": {
+  "One van for all stations, 14th St first, 8 am to 8 pm": {
+   "lowest": 1288,
+   "highest": 1557
+  },
+  "One van for all stations, 8 am to 8 pm": {
+   "lowest": 1496,
+   "highest": 1725
+  },
+  "The run sheet: the parked van, home at 1 pm on quiet days": {
+   "lowest": 1569,
+   "highest": 1602
+  }
+ },
+ "van_rules": {
+  "tried": 80,
+  "best": 1525,
+  "middle": 1714.0,
+  "worst": 2036
+ },
+ "rack": {
+  "nobody": 685,
+  "van_until_1pm": 369,
+  "van_until_4pm": 162,
+  "van_until_5pm": 98,
+  "van_until_6pm": 95
+ },
+ "pooled": {
+  "moved_at_both": 519,
+  "moved_if_one_rack": 330
+ },
+ "area_fullest": {
+  "day": "2025-03-29",
+  "time": "16:00",
+  "share": 0.907051282051282
+ },
+ "forecast": {
+  "facts": {
+   "2024": {
+    "overflow_on_a_festival_weekend_day": true,
+    "no_overflow_before_the_festival": true,
+    "rule_right_every_day": false,
+    "worst_day": 95,
+    "last_weekend_share": 0.1594542802391099
+   },
+   "2025": {
+    "overflow_on_a_festival_weekend_day": true,
+    "no_overflow_before_the_festival": true,
+    "rule_right_every_day": true,
+    "worst_day": 117,
+    "last_weekend_share": 0.1451906451906452
+   },
+   "2026": {
+    "overflow_on_a_festival_weekend_day": true,
+    "no_overflow_before_the_festival": true,
+    "rule_right_every_day": true,
+    "worst_day": 22,
+    "last_weekend_share": 0.13032758013384996
+   }
+  },
+  "rehearsal_right": 5,
+  "rehearsal_claims": 5,
+  "rehearsal_brier": 0.10517779999999999
+ }
+}

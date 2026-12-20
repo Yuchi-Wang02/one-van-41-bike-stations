@@ -1,0 +1,709 @@
+assumption,plan,day,failed
+As published,Nobody helps,2024-03-23,80
+As published,Nobody helps,2024-03-24,374
+As published,Nobody helps,2024-03-30,651
+As published,Nobody helps,2024-03-31,234
+As published,Nobody helps,2025-03-22,109
+As published,Nobody helps,2025-03-23,54
+As published,Nobody helps,2025-03-29,615
+As published,Nobody helps,2025-03-30,475
+As published,Nobody helps,2026-03-21,72
+As published,Nobody helps,2026-03-22,72
+As published,Nobody helps,2026-03-28,203
+As published,Nobody helps,2026-03-29,161
+As published,Shuttle bikes 324 m to 12th St,2024-03-23,64
+As published,Shuttle bikes 324 m to 12th St,2024-03-24,349
+As published,Shuttle bikes 324 m to 12th St,2024-03-30,631
+As published,Shuttle bikes 324 m to 12th St,2024-03-31,213
+As published,Shuttle bikes 324 m to 12th St,2025-03-22,106
+As published,Shuttle bikes 324 m to 12th St,2025-03-23,68
+As published,Shuttle bikes 324 m to 12th St,2025-03-29,571
+As published,Shuttle bikes 324 m to 12th St,2025-03-30,456
+As published,Shuttle bikes 324 m to 12th St,2026-03-21,72
+As published,Shuttle bikes 324 m to 12th St,2026-03-22,72
+As published,Shuttle bikes 324 m to 12th St,2026-03-28,184
+As published,Shuttle bikes 324 m to 12th St,2026-03-29,156
+As published,"One van for all stations, 8 am to 8 pm",2024-03-23,44
+As published,"One van for all stations, 8 am to 8 pm",2024-03-24,167
+As published,"One van for all stations, 8 am to 8 pm",2024-03-30,336
+As published,"One van for all stations, 8 am to 8 pm",2024-03-31,126
+As published,"One van for all stations, 8 am to 8 pm",2025-03-22,84
+As published,"One van for all stations, 8 am to 8 pm",2025-03-23,22
+As published,"One van for all stations, 8 am to 8 pm",2025-03-29,347
+As published,"One van for all stations, 8 am to 8 pm",2025-03-30,201
+As published,"One van for all stations, 8 am to 8 pm",2026-03-21,96
+As published,"One van for all stations, 8 am to 8 pm",2026-03-22,41
+As published,"One van for all stations, 8 am to 8 pm",2026-03-28,105
+As published,"One van for all stations, 8 am to 8 pm",2026-03-29,42
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-23,50
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-24,128
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-30,264
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-31,118
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-22,79
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-23,19
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-29,281
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-30,175
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-21,96
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-22,55
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-28,91
+As published,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-29,38
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-23,80
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-24,130
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-30,251
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-31,120
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-22,116
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-23,49
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-29,322
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-30,142
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-21,72
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-22,72
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-28,153
+As published,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-29,66
+As published,"Two vans for all stations, 8 am to 8 pm",2024-03-23,46
+As published,"Two vans for all stations, 8 am to 8 pm",2024-03-24,75
+As published,"Two vans for all stations, 8 am to 8 pm",2024-03-30,209
+As published,"Two vans for all stations, 8 am to 8 pm",2024-03-31,68
+As published,"Two vans for all stations, 8 am to 8 pm",2025-03-22,74
+As published,"Two vans for all stations, 8 am to 8 pm",2025-03-23,10
+As published,"Two vans for all stations, 8 am to 8 pm",2025-03-29,283
+As published,"Two vans for all stations, 8 am to 8 pm",2025-03-30,128
+As published,"Two vans for all stations, 8 am to 8 pm",2026-03-21,93
+As published,"Two vans for all stations, 8 am to 8 pm",2026-03-22,47
+As published,"Two vans for all stations, 8 am to 8 pm",2026-03-28,87
+As published,"Two vans for all stations, 8 am to 8 pm",2026-03-29,35
+20% fewer docks everywhere,Nobody helps,2024-03-23,102
+20% fewer docks everywhere,Nobody helps,2024-03-24,566
+20% fewer docks everywhere,Nobody helps,2024-03-30,1228
+20% fewer docks everywhere,Nobody helps,2024-03-31,395
+20% fewer docks everywhere,Nobody helps,2025-03-22,218
+20% fewer docks everywhere,Nobody helps,2025-03-23,138
+20% fewer docks everywhere,Nobody helps,2025-03-29,1881
+20% fewer docks everywhere,Nobody helps,2025-03-30,800
+20% fewer docks everywhere,Nobody helps,2026-03-21,139
+20% fewer docks everywhere,Nobody helps,2026-03-22,131
+20% fewer docks everywhere,Nobody helps,2026-03-28,316
+20% fewer docks everywhere,Nobody helps,2026-03-29,256
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2024-03-23,87
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2024-03-24,544
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2024-03-30,1216
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2024-03-31,381
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2025-03-22,237
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2025-03-23,169
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2025-03-29,1874
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2025-03-30,780
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2026-03-21,139
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2026-03-22,131
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2026-03-28,310
+20% fewer docks everywhere,Shuttle bikes 324 m to 12th St,2026-03-29,266
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2024-03-23,59
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2024-03-24,360
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2024-03-30,738
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2024-03-31,258
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2025-03-22,130
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2025-03-23,55
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2025-03-29,1367
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2025-03-30,555
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2026-03-21,133
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2026-03-22,87
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2026-03-28,230
+20% fewer docks everywhere,"One van for all stations, 8 am to 8 pm",2026-03-29,125
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-23,44
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-24,281
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-30,663
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-31,155
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-22,129
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-23,71
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-29,1307
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-30,392
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-21,158
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-22,95
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-28,207
+20% fewer docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-29,116
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-23,102
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-24,208
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-30,662
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-31,240
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-22,219
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-23,122
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-29,1464
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-30,410
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-21,139
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-22,131
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-28,214
+20% fewer docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-29,114
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2024-03-23,50
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2024-03-24,187
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2024-03-30,459
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2024-03-31,132
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2025-03-22,84
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2025-03-23,19
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2025-03-29,578
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2025-03-30,306
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2026-03-21,106
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2026-03-22,76
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2026-03-28,153
+20% fewer docks everywhere,"Two vans for all stations, 8 am to 8 pm",2026-03-29,73
+20% more docks everywhere,Nobody helps,2024-03-23,67
+20% more docks everywhere,Nobody helps,2024-03-24,295
+20% more docks everywhere,Nobody helps,2024-03-30,452
+20% more docks everywhere,Nobody helps,2024-03-31,177
+20% more docks everywhere,Nobody helps,2025-03-22,62
+20% more docks everywhere,Nobody helps,2025-03-23,22
+20% more docks everywhere,Nobody helps,2025-03-29,264
+20% more docks everywhere,Nobody helps,2025-03-30,376
+20% more docks everywhere,Nobody helps,2026-03-21,62
+20% more docks everywhere,Nobody helps,2026-03-22,54
+20% more docks everywhere,Nobody helps,2026-03-28,180
+20% more docks everywhere,Nobody helps,2026-03-29,116
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2024-03-23,56
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2024-03-24,273
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2024-03-30,441
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2024-03-31,155
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2025-03-22,63
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2025-03-23,34
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2025-03-29,225
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2025-03-30,357
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2026-03-21,62
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2026-03-22,54
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2026-03-28,158
+20% more docks everywhere,Shuttle bikes 324 m to 12th St,2026-03-29,106
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2024-03-23,48
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2024-03-24,82
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2024-03-30,172
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2024-03-31,61
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2025-03-22,58
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2025-03-23,14
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2025-03-29,167
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2025-03-30,152
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2026-03-21,82
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2026-03-22,55
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2026-03-28,99
+20% more docks everywhere,"One van for all stations, 8 am to 8 pm",2026-03-29,43
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-23,48
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-24,63
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-30,84
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-31,51
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-22,78
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-23,10
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-29,120
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-30,93
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-21,82
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-22,65
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-28,88
+20% more docks everywhere,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-29,44
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-23,67
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-24,93
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-30,72
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-31,72
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-22,69
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-23,22
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-29,160
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-30,115
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-21,62
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-22,54
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-28,148
+20% more docks everywhere,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-29,47
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2024-03-23,46
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2024-03-24,72
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2024-03-30,78
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2024-03-31,65
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2025-03-22,49
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2025-03-23,12
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2025-03-29,141
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2025-03-30,80
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2026-03-21,81
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2026-03-22,57
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2026-03-28,91
+20% more docks everywhere,"Two vans for all stations, 8 am to 8 pm",2026-03-29,43
+Riders refused a dock leave the area,Nobody helps,2024-03-23,77
+Riders refused a dock leave the area,Nobody helps,2024-03-24,238
+Riders refused a dock leave the area,Nobody helps,2024-03-30,243
+Riders refused a dock leave the area,Nobody helps,2024-03-31,147
+Riders refused a dock leave the area,Nobody helps,2025-03-22,88
+Riders refused a dock leave the area,Nobody helps,2025-03-23,41
+Riders refused a dock leave the area,Nobody helps,2025-03-29,278
+Riders refused a dock leave the area,Nobody helps,2025-03-30,258
+Riders refused a dock leave the area,Nobody helps,2026-03-21,77
+Riders refused a dock leave the area,Nobody helps,2026-03-22,61
+Riders refused a dock leave the area,Nobody helps,2026-03-28,213
+Riders refused a dock leave the area,Nobody helps,2026-03-29,111
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2024-03-23,61
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2024-03-24,229
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2024-03-30,231
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2024-03-31,147
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2025-03-22,85
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2025-03-23,48
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2025-03-29,218
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2025-03-30,243
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2026-03-21,77
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2026-03-22,61
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2026-03-28,177
+Riders refused a dock leave the area,Shuttle bikes 324 m to 12th St,2026-03-29,101
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2024-03-23,44
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2024-03-24,137
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2024-03-30,183
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2024-03-31,109
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2025-03-22,85
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2025-03-23,20
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2025-03-29,246
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2025-03-30,128
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2026-03-21,96
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2026-03-22,43
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2026-03-28,105
+Riders refused a dock leave the area,"One van for all stations, 8 am to 8 pm",2026-03-29,55
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-23,51
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-24,98
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-30,126
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-31,121
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-22,86
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-23,16
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-29,235
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-30,126
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-21,96
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-22,54
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-28,98
+Riders refused a dock leave the area,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-29,41
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-23,77
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-24,120
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-30,136
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-31,90
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-22,95
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-23,38
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-29,198
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-30,154
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-21,77
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-22,61
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-28,153
+Riders refused a dock leave the area,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-29,54
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2024-03-23,46
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2024-03-24,64
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2024-03-30,160
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2024-03-31,80
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2025-03-22,77
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2025-03-23,12
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2025-03-29,265
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2025-03-30,77
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2026-03-21,93
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2026-03-22,49
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2026-03-28,108
+Riders refused a dock leave the area,"Two vans for all stations, 8 am to 8 pm",2026-03-29,36
+E-bikes may lock up beside a full rack,Nobody helps,2024-03-23,73
+E-bikes may lock up beside a full rack,Nobody helps,2024-03-24,266
+E-bikes may lock up beside a full rack,Nobody helps,2024-03-30,353
+E-bikes may lock up beside a full rack,Nobody helps,2024-03-31,174
+E-bikes may lock up beside a full rack,Nobody helps,2025-03-22,96
+E-bikes may lock up beside a full rack,Nobody helps,2025-03-23,44
+E-bikes may lock up beside a full rack,Nobody helps,2025-03-29,354
+E-bikes may lock up beside a full rack,Nobody helps,2025-03-30,315
+E-bikes may lock up beside a full rack,Nobody helps,2026-03-21,67
+E-bikes may lock up beside a full rack,Nobody helps,2026-03-22,57
+E-bikes may lock up beside a full rack,Nobody helps,2026-03-28,164
+E-bikes may lock up beside a full rack,Nobody helps,2026-03-29,97
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2024-03-23,61
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2024-03-24,251
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2024-03-30,355
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2024-03-31,150
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2025-03-22,93
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2025-03-23,45
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2025-03-29,316
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2025-03-30,304
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2026-03-21,67
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2026-03-22,57
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2026-03-28,158
+E-bikes may lock up beside a full rack,Shuttle bikes 324 m to 12th St,2026-03-29,86
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2024-03-23,43
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2024-03-24,138
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2024-03-30,198
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2024-03-31,97
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2025-03-22,83
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2025-03-23,14
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2025-03-29,291
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2025-03-30,131
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2026-03-21,94
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2026-03-22,40
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2026-03-28,103
+E-bikes may lock up beside a full rack,"One van for all stations, 8 am to 8 pm",2026-03-29,26
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-23,50
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-24,93
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-30,159
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-31,84
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-22,74
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-23,13
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-29,300
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-30,108
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-21,94
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-22,54
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-28,74
+E-bikes may lock up beside a full rack,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-29,38
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-23,73
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-24,123
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-30,153
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-31,91
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-22,103
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-23,40
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-29,240
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-30,135
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-21,67
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-22,57
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-28,153
+E-bikes may lock up beside a full rack,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-29,50
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2024-03-23,46
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2024-03-24,60
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2024-03-30,137
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2024-03-31,65
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2025-03-22,73
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2025-03-23,11
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2025-03-29,241
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2025-03-30,108
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2026-03-21,91
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2026-03-22,47
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2026-03-28,85
+E-bikes may lock up beside a full rack,"Two vans for all stations, 8 am to 8 pm",2026-03-29,25
+"Vans at 10 km/h, not 15",Nobody helps,2024-03-23,80
+"Vans at 10 km/h, not 15",Nobody helps,2024-03-24,374
+"Vans at 10 km/h, not 15",Nobody helps,2024-03-30,651
+"Vans at 10 km/h, not 15",Nobody helps,2024-03-31,234
+"Vans at 10 km/h, not 15",Nobody helps,2025-03-22,109
+"Vans at 10 km/h, not 15",Nobody helps,2025-03-23,54
+"Vans at 10 km/h, not 15",Nobody helps,2025-03-29,615
+"Vans at 10 km/h, not 15",Nobody helps,2025-03-30,475
+"Vans at 10 km/h, not 15",Nobody helps,2026-03-21,72
+"Vans at 10 km/h, not 15",Nobody helps,2026-03-22,72
+"Vans at 10 km/h, not 15",Nobody helps,2026-03-28,203
+"Vans at 10 km/h, not 15",Nobody helps,2026-03-29,161
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2024-03-23,64
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2024-03-24,349
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2024-03-30,631
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2024-03-31,213
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2025-03-22,106
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2025-03-23,68
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2025-03-29,571
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2025-03-30,456
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2026-03-21,72
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2026-03-22,72
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2026-03-28,184
+"Vans at 10 km/h, not 15",Shuttle bikes 324 m to 12th St,2026-03-29,156
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2024-03-23,45
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2024-03-24,194
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2024-03-30,468
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2024-03-31,125
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2025-03-22,103
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2025-03-23,17
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2025-03-29,385
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2025-03-30,221
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2026-03-21,110
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2026-03-22,47
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2026-03-28,110
+"Vans at 10 km/h, not 15","One van for all stations, 8 am to 8 pm",2026-03-29,57
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2024-03-23,50
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2024-03-24,188
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2024-03-30,332
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2024-03-31,118
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2025-03-22,86
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2025-03-23,16
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2025-03-29,446
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2025-03-30,159
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2026-03-21,110
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2026-03-22,54
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2026-03-28,84
+"Vans at 10 km/h, not 15","One van for all stations, 14th St first, 8 am to 8 pm",2026-03-29,35
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2024-03-23,80
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2024-03-24,139
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2024-03-30,309
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2024-03-31,120
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2025-03-22,116
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2025-03-23,49
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2025-03-29,342
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2025-03-30,168
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2026-03-21,72
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2026-03-22,72
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2026-03-28,153
+"Vans at 10 km/h, not 15","The run sheet: the parked van, home at 1 pm on quiet days",2026-03-29,66
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2024-03-23,46
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2024-03-24,92
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2024-03-30,284
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2024-03-31,92
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2025-03-22,67
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2025-03-23,18
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2025-03-29,296
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2025-03-30,175
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2026-03-21,74
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2026-03-22,39
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2026-03-28,100
+"Vans at 10 km/h, not 15","Two vans for all stations, 8 am to 8 pm",2026-03-29,30
+Depot 1 km away,Nobody helps,2024-03-23,80
+Depot 1 km away,Nobody helps,2024-03-24,374
+Depot 1 km away,Nobody helps,2024-03-30,651
+Depot 1 km away,Nobody helps,2024-03-31,234
+Depot 1 km away,Nobody helps,2025-03-22,109
+Depot 1 km away,Nobody helps,2025-03-23,54
+Depot 1 km away,Nobody helps,2025-03-29,615
+Depot 1 km away,Nobody helps,2025-03-30,475
+Depot 1 km away,Nobody helps,2026-03-21,72
+Depot 1 km away,Nobody helps,2026-03-22,72
+Depot 1 km away,Nobody helps,2026-03-28,203
+Depot 1 km away,Nobody helps,2026-03-29,161
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2024-03-23,64
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2024-03-24,349
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2024-03-30,631
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2024-03-31,213
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2025-03-22,106
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2025-03-23,68
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2025-03-29,571
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2025-03-30,456
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2026-03-21,72
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2026-03-22,72
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2026-03-28,184
+Depot 1 km away,Shuttle bikes 324 m to 12th St,2026-03-29,156
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2024-03-23,44
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2024-03-24,158
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2024-03-30,350
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2024-03-31,127
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2025-03-22,87
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2025-03-23,14
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2025-03-29,308
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2025-03-30,201
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2026-03-21,96
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2026-03-22,40
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2026-03-28,108
+Depot 1 km away,"One van for all stations, 8 am to 8 pm",2026-03-29,42
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-23,50
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-24,139
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-30,225
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-31,89
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-22,91
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-23,18
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-29,269
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-30,169
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-21,96
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-22,43
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-28,108
+Depot 1 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-29,53
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-23,80
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-24,121
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-30,210
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-31,114
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-22,116
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-23,49
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-29,326
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-30,136
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-21,72
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-22,72
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-28,153
+Depot 1 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-29,66
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-23,46
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-24,83
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-30,208
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-31,55
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-22,70
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-23,8
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-29,252
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-30,116
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-21,93
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-22,47
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-28,93
+Depot 1 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-29,35
+Depot 3 km away,Nobody helps,2024-03-23,80
+Depot 3 km away,Nobody helps,2024-03-24,374
+Depot 3 km away,Nobody helps,2024-03-30,651
+Depot 3 km away,Nobody helps,2024-03-31,234
+Depot 3 km away,Nobody helps,2025-03-22,109
+Depot 3 km away,Nobody helps,2025-03-23,54
+Depot 3 km away,Nobody helps,2025-03-29,615
+Depot 3 km away,Nobody helps,2025-03-30,475
+Depot 3 km away,Nobody helps,2026-03-21,72
+Depot 3 km away,Nobody helps,2026-03-22,72
+Depot 3 km away,Nobody helps,2026-03-28,203
+Depot 3 km away,Nobody helps,2026-03-29,161
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2024-03-23,64
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2024-03-24,349
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2024-03-30,631
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2024-03-31,213
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2025-03-22,106
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2025-03-23,68
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2025-03-29,571
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2025-03-30,456
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2026-03-21,72
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2026-03-22,72
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2026-03-28,184
+Depot 3 km away,Shuttle bikes 324 m to 12th St,2026-03-29,156
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2024-03-23,44
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2024-03-24,164
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2024-03-30,378
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2024-03-31,129
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2025-03-22,90
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2025-03-23,15
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2025-03-29,345
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2025-03-30,201
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2026-03-21,96
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2026-03-22,43
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2026-03-28,100
+Depot 3 km away,"One van for all stations, 8 am to 8 pm",2026-03-29,42
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-23,50
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-24,116
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-30,328
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-31,103
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-22,82
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-23,21
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-29,424
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-30,187
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-21,96
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-22,44
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-28,85
+Depot 3 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-29,32
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-23,80
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-24,139
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-30,309
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-31,120
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-22,116
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-23,49
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-29,342
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-30,168
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-21,72
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-22,72
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-28,153
+Depot 3 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-29,66
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-23,46
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-24,60
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-30,217
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-31,67
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-22,68
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-23,5
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-29,245
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-30,99
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-21,93
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-22,47
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-28,75
+Depot 3 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-29,35
+Depot 4 km away,Nobody helps,2024-03-23,80
+Depot 4 km away,Nobody helps,2024-03-24,374
+Depot 4 km away,Nobody helps,2024-03-30,651
+Depot 4 km away,Nobody helps,2024-03-31,234
+Depot 4 km away,Nobody helps,2025-03-22,109
+Depot 4 km away,Nobody helps,2025-03-23,54
+Depot 4 km away,Nobody helps,2025-03-29,615
+Depot 4 km away,Nobody helps,2025-03-30,475
+Depot 4 km away,Nobody helps,2026-03-21,72
+Depot 4 km away,Nobody helps,2026-03-22,72
+Depot 4 km away,Nobody helps,2026-03-28,203
+Depot 4 km away,Nobody helps,2026-03-29,161
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2024-03-23,64
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2024-03-24,349
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2024-03-30,631
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2024-03-31,213
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2025-03-22,106
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2025-03-23,68
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2025-03-29,571
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2025-03-30,456
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2026-03-21,72
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2026-03-22,72
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2026-03-28,184
+Depot 4 km away,Shuttle bikes 324 m to 12th St,2026-03-29,156
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2024-03-23,44
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2024-03-24,165
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2024-03-30,399
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2024-03-31,122
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2025-03-22,86
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2025-03-23,15
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2025-03-29,366
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2025-03-30,201
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2026-03-21,96
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2026-03-22,46
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2026-03-28,77
+Depot 4 km away,"One van for all stations, 8 am to 8 pm",2026-03-29,42
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-23,50
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-24,104
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-30,318
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-31,103
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-22,71
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-23,21
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-29,404
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-30,170
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-21,96
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-22,50
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-28,78
+Depot 4 km away,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-29,32
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-23,80
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-24,156
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-30,367
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2024-03-31,144
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-22,116
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-23,49
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-29,346
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2025-03-30,203
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-21,72
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-22,72
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-28,160
+Depot 4 km away,"The run sheet: the parked van, home at 1 pm on quiet days",2026-03-29,66
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-23,46
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-24,84
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-30,218
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2024-03-31,60
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-22,66
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-23,7
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-29,293
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2025-03-30,110
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-21,93
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-22,47
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-28,86
+Depot 4 km away,"Two vans for all stations, 8 am to 8 pm",2026-03-29,35
+No depot: vans unload only at other racks,Nobody helps,2024-03-23,80
+No depot: vans unload only at other racks,Nobody helps,2024-03-24,374
+No depot: vans unload only at other racks,Nobody helps,2024-03-30,651
+No depot: vans unload only at other racks,Nobody helps,2024-03-31,234
+No depot: vans unload only at other racks,Nobody helps,2025-03-22,109
+No depot: vans unload only at other racks,Nobody helps,2025-03-23,54
+No depot: vans unload only at other racks,Nobody helps,2025-03-29,615
+No depot: vans unload only at other racks,Nobody helps,2025-03-30,475
+No depot: vans unload only at other racks,Nobody helps,2026-03-21,72
+No depot: vans unload only at other racks,Nobody helps,2026-03-22,72
+No depot: vans unload only at other racks,Nobody helps,2026-03-28,203
+No depot: vans unload only at other racks,Nobody helps,2026-03-29,161
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2024-03-23,64
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2024-03-24,349
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2024-03-30,631
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2024-03-31,213
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2025-03-22,106
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2025-03-23,68
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2025-03-29,571
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2025-03-30,456
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2026-03-21,72
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2026-03-22,72
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2026-03-28,184
+No depot: vans unload only at other racks,Shuttle bikes 324 m to 12th St,2026-03-29,156
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2024-03-23,44
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2024-03-24,155
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2024-03-30,424
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2024-03-31,122
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2025-03-22,86
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2025-03-23,15
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2025-03-29,441
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2025-03-30,201
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2026-03-21,96
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2026-03-22,38
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2026-03-28,77
+No depot: vans unload only at other racks,"One van for all stations, 8 am to 8 pm",2026-03-29,42
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-23,50
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-24,118
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-30,328
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2024-03-31,103
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-22,71
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-23,21
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-29,471
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2025-03-30,170
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-21,96
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-22,50
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-28,78
+No depot: vans unload only at other racks,"One van for all stations, 14th St first, 8 am to 8 pm",2026-03-29,32
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2024-03-23,46
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2024-03-24,75
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2024-03-30,285
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2024-03-31,58
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2025-03-22,66
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2025-03-23,7
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2025-03-29,436
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2025-03-30,106
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2026-03-21,93
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2026-03-22,39
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2026-03-28,79
+No depot: vans unload only at other racks,"Two vans for all stations, 8 am to 8 pm",2026-03-29,35

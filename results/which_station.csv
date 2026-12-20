@@ -1,0 +1,485 @@
+station,name,day,kept
+30200,9th St & Pennsylvania Ave NW,2024-03-23,0
+31064,Gravelly Point,2024-03-23,0
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2024-03-23,0
+31108,4th & M St SW,2024-03-23,0
+31129,15th St & Pennsylvania Ave NW,2024-03-23,0
+31204,20th & E St NW,2024-03-23,0
+31206,19th & E Street NW,2024-03-23,0
+31217,USDA / 12th & C St SW,2024-03-23,0
+31218,L'Enfant Plaza / 7th & C St SW,2024-03-23,0
+31219,10th St & Constitution Ave NW,2024-03-23,0
+31220,21st & E St NW,2024-03-23,0
+31231,14th & D St NW / John A Wilson Building,2024-03-23,0
+31235,19th St & Constitution Ave NW,2024-03-23,0
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2024-03-23,0
+31243,4th & C St SW,2024-03-23,0
+31244,4th & E St SW,2024-03-23,0
+31247,Jefferson Dr & 14th St SW,2024-03-23,9
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2024-03-23,0
+31249,Jefferson Memorial,2024-03-23,0
+31258,Lincoln Memorial,2024-03-23,0
+31259,20th St & Virginia Ave NW,2024-03-23,0
+31261,Virginia Ave & C St NW,2024-03-23,0
+31273,Hains Point/Buckeye & Ohio Dr SW,2024-03-23,0
+31284,18th & C St NW,2024-03-23,0
+31287,10th St & L'Enfant Plaza SW,2024-03-23,0
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2024-03-23,0
+31290,17th St & Independence Ave SW,2024-03-23,0
+31292,22nd St & Constitution Ave NW,2024-03-23,0
+31294,7th & E St SW,2024-03-23,0
+31321,15th St & Constitution Ave NW,2024-03-23,0
+31329,White House (closed since),2024-03-23,0
+31609,Maine Ave & 7th St SW,2024-03-23,10
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2024-03-23,0
+31646,Maine Ave & 9th St SW,2024-03-23,4
+31666,4th & G St SW,2024-03-23,0
+31673,Waterfront Park,2024-03-23,0
+31674,Maine Ave & Water St SW,2024-03-23,0
+31678,4th & O St SW,2024-03-23,0
+31950,Long Bridge Aquatic Center,2024-03-23,0
+33200,17th St & New York Ave NW,2024-03-23,0
+30200,9th St & Pennsylvania Ave NW,2024-03-24,-1
+31064,Gravelly Point,2024-03-24,0
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2024-03-24,0
+31108,4th & M St SW,2024-03-24,0
+31129,15th St & Pennsylvania Ave NW,2024-03-24,9
+31204,20th & E St NW,2024-03-24,0
+31206,19th & E Street NW,2024-03-24,0
+31217,USDA / 12th & C St SW,2024-03-24,60
+31218,L'Enfant Plaza / 7th & C St SW,2024-03-24,0
+31219,10th St & Constitution Ave NW,2024-03-24,1
+31220,21st & E St NW,2024-03-24,0
+31231,14th & D St NW / John A Wilson Building,2024-03-24,24
+31235,19th St & Constitution Ave NW,2024-03-24,0
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2024-03-24,-13
+31243,4th & C St SW,2024-03-24,0
+31244,4th & E St SW,2024-03-24,0
+31247,Jefferson Dr & 14th St SW,2024-03-24,244
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2024-03-24,126
+31249,Jefferson Memorial,2024-03-24,0
+31258,Lincoln Memorial,2024-03-24,-14
+31259,20th St & Virginia Ave NW,2024-03-24,0
+31261,Virginia Ave & C St NW,2024-03-24,1
+31273,Hains Point/Buckeye & Ohio Dr SW,2024-03-24,0
+31284,18th & C St NW,2024-03-24,0
+31287,10th St & L'Enfant Plaza SW,2024-03-24,12
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2024-03-24,-17
+31290,17th St & Independence Ave SW,2024-03-24,30
+31292,22nd St & Constitution Ave NW,2024-03-24,-2
+31294,7th & E St SW,2024-03-24,0
+31321,15th St & Constitution Ave NW,2024-03-24,62
+31329,White House (closed since),2024-03-24,0
+31609,Maine Ave & 7th St SW,2024-03-24,18
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2024-03-24,47
+31646,Maine Ave & 9th St SW,2024-03-24,20
+31666,4th & G St SW,2024-03-24,0
+31673,Waterfront Park,2024-03-24,0
+31674,Maine Ave & Water St SW,2024-03-24,3
+31678,4th & O St SW,2024-03-24,0
+31950,Long Bridge Aquatic Center,2024-03-24,0
+33200,17th St & New York Ave NW,2024-03-24,0
+30200,9th St & Pennsylvania Ave NW,2024-03-30,93
+31064,Gravelly Point,2024-03-30,0
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2024-03-30,0
+31108,4th & M St SW,2024-03-30,0
+31129,15th St & Pennsylvania Ave NW,2024-03-30,105
+31204,20th & E St NW,2024-03-30,0
+31206,19th & E Street NW,2024-03-30,0
+31217,USDA / 12th & C St SW,2024-03-30,218
+31218,L'Enfant Plaza / 7th & C St SW,2024-03-30,48
+31219,10th St & Constitution Ave NW,2024-03-30,145
+31220,21st & E St NW,2024-03-30,0
+31231,14th & D St NW / John A Wilson Building,2024-03-30,154
+31235,19th St & Constitution Ave NW,2024-03-30,46
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2024-03-30,-2
+31243,4th & C St SW,2024-03-30,-2
+31244,4th & E St SW,2024-03-30,0
+31247,Jefferson Dr & 14th St SW,2024-03-30,400
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2024-03-30,263
+31249,Jefferson Memorial,2024-03-30,-2
+31258,Lincoln Memorial,2024-03-30,-6
+31259,20th St & Virginia Ave NW,2024-03-30,0
+31261,Virginia Ave & C St NW,2024-03-30,15
+31273,Hains Point/Buckeye & Ohio Dr SW,2024-03-30,8
+31284,18th & C St NW,2024-03-30,56
+31287,10th St & L'Enfant Plaza SW,2024-03-30,77
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2024-03-30,6
+31290,17th St & Independence Ave SW,2024-03-30,107
+31292,22nd St & Constitution Ave NW,2024-03-30,-14
+31294,7th & E St SW,2024-03-30,27
+31321,15th St & Constitution Ave NW,2024-03-30,209
+31329,White House (closed since),2024-03-30,49
+31609,Maine Ave & 7th St SW,2024-03-30,6
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2024-03-30,167
+31646,Maine Ave & 9th St SW,2024-03-30,18
+31666,4th & G St SW,2024-03-30,0
+31673,Waterfront Park,2024-03-30,1
+31674,Maine Ave & Water St SW,2024-03-30,6
+31678,4th & O St SW,2024-03-30,0
+31950,Long Bridge Aquatic Center,2024-03-30,0
+33200,17th St & New York Ave NW,2024-03-30,28
+30200,9th St & Pennsylvania Ave NW,2024-03-31,0
+31064,Gravelly Point,2024-03-31,0
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2024-03-31,0
+31108,4th & M St SW,2024-03-31,0
+31129,15th St & Pennsylvania Ave NW,2024-03-31,1
+31204,20th & E St NW,2024-03-31,0
+31206,19th & E Street NW,2024-03-31,0
+31217,USDA / 12th & C St SW,2024-03-31,1
+31218,L'Enfant Plaza / 7th & C St SW,2024-03-31,0
+31219,10th St & Constitution Ave NW,2024-03-31,-6
+31220,21st & E St NW,2024-03-31,0
+31231,14th & D St NW / John A Wilson Building,2024-03-31,0
+31235,19th St & Constitution Ave NW,2024-03-31,0
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2024-03-31,-4
+31243,4th & C St SW,2024-03-31,0
+31244,4th & E St SW,2024-03-31,0
+31247,Jefferson Dr & 14th St SW,2024-03-31,114
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2024-03-31,57
+31249,Jefferson Memorial,2024-03-31,-6
+31258,Lincoln Memorial,2024-03-31,3
+31259,20th St & Virginia Ave NW,2024-03-31,0
+31261,Virginia Ave & C St NW,2024-03-31,0
+31273,Hains Point/Buckeye & Ohio Dr SW,2024-03-31,0
+31284,18th & C St NW,2024-03-31,0
+31287,10th St & L'Enfant Plaza SW,2024-03-31,0
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2024-03-31,15
+31290,17th St & Independence Ave SW,2024-03-31,-3
+31292,22nd St & Constitution Ave NW,2024-03-31,6
+31294,7th & E St SW,2024-03-31,0
+31321,15th St & Constitution Ave NW,2024-03-31,11
+31329,White House (closed since),2024-03-31,0
+31609,Maine Ave & 7th St SW,2024-03-31,6
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2024-03-31,6
+31646,Maine Ave & 9th St SW,2024-03-31,10
+31666,4th & G St SW,2024-03-31,0
+31673,Waterfront Park,2024-03-31,0
+31674,Maine Ave & Water St SW,2024-03-31,0
+31678,4th & O St SW,2024-03-31,0
+31950,Long Bridge Aquatic Center,2024-03-31,0
+33200,17th St & New York Ave NW,2024-03-31,0
+30200,9th St & Pennsylvania Ave NW,2025-03-22,0
+31064,Gravelly Point,2025-03-22,0
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2025-03-22,0
+31108,4th & M St SW,2025-03-22,0
+31129,15th St & Pennsylvania Ave NW,2025-03-22,0
+31204,20th & E St NW,2025-03-22,0
+31206,19th & E Street NW,2025-03-22,0
+31217,USDA / 12th & C St SW,2025-03-22,0
+31218,L'Enfant Plaza / 7th & C St SW,2025-03-22,0
+31219,10th St & Constitution Ave NW,2025-03-22,-2
+31220,21st & E St NW,2025-03-22,0
+31231,14th & D St NW / John A Wilson Building,2025-03-22,0
+31235,19th St & Constitution Ave NW,2025-03-22,0
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2025-03-22,-5
+31243,4th & C St SW,2025-03-22,0
+31244,4th & E St SW,2025-03-22,0
+31247,Jefferson Dr & 14th St SW,2025-03-22,-7
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2025-03-22,-10
+31249,Jefferson Memorial,2025-03-22,-1
+31258,Lincoln Memorial,2025-03-22,4
+31259,20th St & Virginia Ave NW,2025-03-22,0
+31261,Virginia Ave & C St NW,2025-03-22,0
+31273,Hains Point/Buckeye & Ohio Dr SW,2025-03-22,-1
+31284,18th & C St NW,2025-03-22,0
+31287,10th St & L'Enfant Plaza SW,2025-03-22,0
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2025-03-22,17
+31290,17th St & Independence Ave SW,2025-03-22,-25
+31292,22nd St & Constitution Ave NW,2025-03-22,16
+31294,7th & E St SW,2025-03-22,0
+31321,15th St & Constitution Ave NW,2025-03-22,0
+31329,White House (closed since),2025-03-22,0
+31429,Rock Creek Pkwy & Pkwy Dr NW,2025-03-22,-1
+31609,Maine Ave & 7th St SW,2025-03-22,-7
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2025-03-22,2
+31646,Maine Ave & 9th St SW,2025-03-22,2
+31666,4th & G St SW,2025-03-22,0
+31673,Waterfront Park,2025-03-22,0
+31674,Maine Ave & Water St SW,2025-03-22,0
+31678,4th & O St SW,2025-03-22,0
+31950,Long Bridge Aquatic Center,2025-03-22,0
+33200,17th St & New York Ave NW,2025-03-22,0
+30200,9th St & Pennsylvania Ave NW,2025-03-23,0
+31064,Gravelly Point,2025-03-23,0
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2025-03-23,0
+31108,4th & M St SW,2025-03-23,0
+31129,15th St & Pennsylvania Ave NW,2025-03-23,0
+31204,20th & E St NW,2025-03-23,0
+31206,19th & E Street NW,2025-03-23,0
+31217,USDA / 12th & C St SW,2025-03-23,0
+31218,L'Enfant Plaza / 7th & C St SW,2025-03-23,-6
+31219,10th St & Constitution Ave NW,2025-03-23,0
+31220,21st & E St NW,2025-03-23,0
+31231,14th & D St NW / John A Wilson Building,2025-03-23,0
+31235,19th St & Constitution Ave NW,2025-03-23,0
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2025-03-23,0
+31243,4th & C St SW,2025-03-23,0
+31244,4th & E St SW,2025-03-23,0
+31247,Jefferson Dr & 14th St SW,2025-03-23,3
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2025-03-23,8
+31249,Jefferson Memorial,2025-03-23,0
+31258,Lincoln Memorial,2025-03-23,4
+31259,20th St & Virginia Ave NW,2025-03-23,0
+31261,Virginia Ave & C St NW,2025-03-23,0
+31273,Hains Point/Buckeye & Ohio Dr SW,2025-03-23,0
+31284,18th & C St NW,2025-03-23,0
+31287,10th St & L'Enfant Plaza SW,2025-03-23,-1
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2025-03-23,-4
+31290,17th St & Independence Ave SW,2025-03-23,-6
+31292,22nd St & Constitution Ave NW,2025-03-23,0
+31294,7th & E St SW,2025-03-23,0
+31321,15th St & Constitution Ave NW,2025-03-23,0
+31329,White House (closed since),2025-03-23,0
+31429,Rock Creek Pkwy & Pkwy Dr NW,2025-03-23,-9
+31609,Maine Ave & 7th St SW,2025-03-23,8
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2025-03-23,3
+31646,Maine Ave & 9th St SW,2025-03-23,12
+31666,4th & G St SW,2025-03-23,0
+31673,Waterfront Park,2025-03-23,0
+31674,Maine Ave & Water St SW,2025-03-23,5
+31678,4th & O St SW,2025-03-23,0
+31950,Long Bridge Aquatic Center,2025-03-23,0
+33200,17th St & New York Ave NW,2025-03-23,0
+30200,9th St & Pennsylvania Ave NW,2025-03-29,82
+31064,Gravelly Point,2025-03-29,13
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2025-03-29,0
+31108,4th & M St SW,2025-03-29,0
+31129,15th St & Pennsylvania Ave NW,2025-03-29,99
+31204,20th & E St NW,2025-03-29,136
+31206,19th & E Street NW,2025-03-29,0
+31217,USDA / 12th & C St SW,2025-03-29,171
+31218,L'Enfant Plaza / 7th & C St SW,2025-03-29,79
+31219,10th St & Constitution Ave NW,2025-03-29,113
+31220,21st & E St NW,2025-03-29,113
+31231,14th & D St NW / John A Wilson Building,2025-03-29,110
+31235,19th St & Constitution Ave NW,2025-03-29,101
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2025-03-29,18
+31243,4th & C St SW,2025-03-29,18
+31244,4th & E St SW,2025-03-29,33
+31247,Jefferson Dr & 14th St SW,2025-03-29,293
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2025-03-29,216
+31249,Jefferson Memorial,2025-03-29,59
+31258,Lincoln Memorial,2025-03-29,57
+31259,20th St & Virginia Ave NW,2025-03-29,140
+31261,Virginia Ave & C St NW,2025-03-29,138
+31273,Hains Point/Buckeye & Ohio Dr SW,2025-03-29,21
+31284,18th & C St NW,2025-03-29,100
+31287,10th St & L'Enfant Plaza SW,2025-03-29,112
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2025-03-29,112
+31290,17th St & Independence Ave SW,2025-03-29,114
+31292,22nd St & Constitution Ave NW,2025-03-29,125
+31294,7th & E St SW,2025-03-29,76
+31321,15th St & Constitution Ave NW,2025-03-29,158
+31329,White House (closed since),2025-03-29,89
+31429,Rock Creek Pkwy & Pkwy Dr NW,2025-03-29,65
+31609,Maine Ave & 7th St SW,2025-03-29,45
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2025-03-29,147
+31646,Maine Ave & 9th St SW,2025-03-29,49
+31666,4th & G St SW,2025-03-29,11
+31673,Waterfront Park,2025-03-29,6
+31674,Maine Ave & Water St SW,2025-03-29,10
+31678,4th & O St SW,2025-03-29,0
+31950,Long Bridge Aquatic Center,2025-03-29,0
+33200,17th St & New York Ave NW,2025-03-29,98
+30200,9th St & Pennsylvania Ave NW,2025-03-30,0
+31064,Gravelly Point,2025-03-30,0
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2025-03-30,0
+31108,4th & M St SW,2025-03-30,0
+31129,15th St & Pennsylvania Ave NW,2025-03-30,5
+31204,20th & E St NW,2025-03-30,0
+31206,19th & E Street NW,2025-03-30,0
+31217,USDA / 12th & C St SW,2025-03-30,142
+31218,L'Enfant Plaza / 7th & C St SW,2025-03-30,5
+31219,10th St & Constitution Ave NW,2025-03-30,0
+31220,21st & E St NW,2025-03-30,0
+31231,14th & D St NW / John A Wilson Building,2025-03-30,12
+31235,19th St & Constitution Ave NW,2025-03-30,9
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2025-03-30,-4
+31243,4th & C St SW,2025-03-30,0
+31244,4th & E St SW,2025-03-30,0
+31247,Jefferson Dr & 14th St SW,2025-03-30,333
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2025-03-30,206
+31249,Jefferson Memorial,2025-03-30,0
+31258,Lincoln Memorial,2025-03-30,-25
+31259,20th St & Virginia Ave NW,2025-03-30,0
+31261,Virginia Ave & C St NW,2025-03-30,-4
+31273,Hains Point/Buckeye & Ohio Dr SW,2025-03-30,0
+31284,18th & C St NW,2025-03-30,5
+31287,10th St & L'Enfant Plaza SW,2025-03-30,13
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2025-03-30,-3
+31290,17th St & Independence Ave SW,2025-03-30,47
+31292,22nd St & Constitution Ave NW,2025-03-30,0
+31294,7th & E St SW,2025-03-30,0
+31321,15th St & Constitution Ave NW,2025-03-30,98
+31329,White House (closed since),2025-03-30,0
+31429,Rock Creek Pkwy & Pkwy Dr NW,2025-03-30,0
+31609,Maine Ave & 7th St SW,2025-03-30,-8
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2025-03-30,124
+31646,Maine Ave & 9th St SW,2025-03-30,-6
+31666,4th & G St SW,2025-03-30,0
+31673,Waterfront Park,2025-03-30,0
+31674,Maine Ave & Water St SW,2025-03-30,0
+31678,4th & O St SW,2025-03-30,0
+31950,Long Bridge Aquatic Center,2025-03-30,0
+33200,17th St & New York Ave NW,2025-03-30,0
+30200,9th St & Pennsylvania Ave NW,2026-03-21,0
+31064,Gravelly Point,2026-03-21,0
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2026-03-21,0
+31108,4th & M St SW,2026-03-21,0
+31129,15th St & Pennsylvania Ave NW,2026-03-21,0
+31204,20th & E St NW,2026-03-21,0
+31206,19th & E Street NW,2026-03-21,0
+31217,USDA / 12th & C St SW,2026-03-21,0
+31218,L'Enfant Plaza / 7th & C St SW,2026-03-21,0
+31219,10th St & Constitution Ave NW,2026-03-21,-12
+31220,21st & E St NW,2026-03-21,0
+31231,14th & D St NW / John A Wilson Building,2026-03-21,0
+31235,19th St & Constitution Ave NW,2026-03-21,0
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2026-03-21,0
+31243,4th & C St SW,2026-03-21,-6
+31244,4th & E St SW,2026-03-21,0
+31247,Jefferson Dr & 14th St SW,2026-03-21,0
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2026-03-21,-15
+31249,Jefferson Memorial,2026-03-21,-12
+31258,Lincoln Memorial,2026-03-21,-16
+31259,20th St & Virginia Ave NW,2026-03-21,0
+31261,Virginia Ave & C St NW,2026-03-21,0
+31273,Hains Point/Buckeye & Ohio Dr SW,2026-03-21,0
+31284,18th & C St NW,2026-03-21,-4
+31287,10th St & L'Enfant Plaza SW,2026-03-21,0
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2026-03-21,-15
+31290,17th St & Independence Ave SW,2026-03-21,-5
+31292,22nd St & Constitution Ave NW,2026-03-21,-15
+31294,7th & E St SW,2026-03-21,0
+31321,15th St & Constitution Ave NW,2026-03-21,0
+31429,Rock Creek Pkwy & Pkwy Dr NW,2026-03-21,-9
+31609,Maine Ave & 7th St SW,2026-03-21,0
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2026-03-21,-3
+31646,Maine Ave & 9th St SW,2026-03-21,0
+31666,4th & G St SW,2026-03-21,0
+31673,Waterfront Park,2026-03-21,0
+31674,Maine Ave & Water St SW,2026-03-21,0
+31678,4th & O St SW,2026-03-21,0
+31950,Long Bridge Aquatic Center,2026-03-21,0
+33200,17th St & New York Ave NW,2026-03-21,0
+30200,9th St & Pennsylvania Ave NW,2026-03-22,0
+31064,Gravelly Point,2026-03-22,0
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2026-03-22,0
+31108,4th & M St SW,2026-03-22,0
+31129,15th St & Pennsylvania Ave NW,2026-03-22,1
+31204,20th & E St NW,2026-03-22,0
+31206,19th & E Street NW,2026-03-22,0
+31217,USDA / 12th & C St SW,2026-03-22,0
+31218,L'Enfant Plaza / 7th & C St SW,2026-03-22,-6
+31219,10th St & Constitution Ave NW,2026-03-22,-1
+31220,21st & E St NW,2026-03-22,-3
+31231,14th & D St NW / John A Wilson Building,2026-03-22,0
+31235,19th St & Constitution Ave NW,2026-03-22,0
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2026-03-22,-4
+31243,4th & C St SW,2026-03-22,0
+31244,4th & E St SW,2026-03-22,0
+31247,Jefferson Dr & 14th St SW,2026-03-22,-10
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2026-03-22,0
+31249,Jefferson Memorial,2026-03-22,0
+31258,Lincoln Memorial,2026-03-22,-11
+31259,20th St & Virginia Ave NW,2026-03-22,0
+31261,Virginia Ave & C St NW,2026-03-22,0
+31273,Hains Point/Buckeye & Ohio Dr SW,2026-03-22,0
+31284,18th & C St NW,2026-03-22,0
+31287,10th St & L'Enfant Plaza SW,2026-03-22,0
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2026-03-22,0
+31290,17th St & Independence Ave SW,2026-03-22,0
+31292,22nd St & Constitution Ave NW,2026-03-22,6
+31294,7th & E St SW,2026-03-22,0
+31321,15th St & Constitution Ave NW,2026-03-22,-10
+31429,Rock Creek Pkwy & Pkwy Dr NW,2026-03-22,6
+31609,Maine Ave & 7th St SW,2026-03-22,0
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2026-03-22,0
+31646,Maine Ave & 9th St SW,2026-03-22,0
+31666,4th & G St SW,2026-03-22,0
+31673,Waterfront Park,2026-03-22,0
+31674,Maine Ave & Water St SW,2026-03-22,1
+31678,4th & O St SW,2026-03-22,0
+31950,Long Bridge Aquatic Center,2026-03-22,0
+33200,17th St & New York Ave NW,2026-03-22,0
+30200,9th St & Pennsylvania Ave NW,2026-03-28,-5
+31064,Gravelly Point,2026-03-28,0
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2026-03-28,0
+31108,4th & M St SW,2026-03-28,2
+31129,15th St & Pennsylvania Ave NW,2026-03-28,0
+31204,20th & E St NW,2026-03-28,0
+31206,19th & E Street NW,2026-03-28,0
+31217,USDA / 12th & C St SW,2026-03-28,0
+31218,L'Enfant Plaza / 7th & C St SW,2026-03-28,-11
+31219,10th St & Constitution Ave NW,2026-03-28,-12
+31220,21st & E St NW,2026-03-28,0
+31231,14th & D St NW / John A Wilson Building,2026-03-28,0
+31235,19th St & Constitution Ave NW,2026-03-28,0
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2026-03-28,0
+31243,4th & C St SW,2026-03-28,-5
+31244,4th & E St SW,2026-03-28,0
+31247,Jefferson Dr & 14th St SW,2026-03-28,50
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2026-03-28,-4
+31249,Jefferson Memorial,2026-03-28,0
+31258,Lincoln Memorial,2026-03-28,0
+31259,20th St & Virginia Ave NW,2026-03-28,0
+31261,Virginia Ave & C St NW,2026-03-28,0
+31273,Hains Point/Buckeye & Ohio Dr SW,2026-03-28,0
+31284,18th & C St NW,2026-03-28,0
+31287,10th St & L'Enfant Plaza SW,2026-03-28,-9
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2026-03-28,0
+31290,17th St & Independence Ave SW,2026-03-28,-12
+31292,22nd St & Constitution Ave NW,2026-03-28,-6
+31294,7th & E St SW,2026-03-28,0
+31321,15th St & Constitution Ave NW,2026-03-28,-6
+31429,Rock Creek Pkwy & Pkwy Dr NW,2026-03-28,-11
+31609,Maine Ave & 7th St SW,2026-03-28,-3
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2026-03-28,-9
+31646,Maine Ave & 9th St SW,2026-03-28,-4
+31666,4th & G St SW,2026-03-28,0
+31673,Waterfront Park,2026-03-28,0
+31674,Maine Ave & Water St SW,2026-03-28,-7
+31678,4th & O St SW,2026-03-28,0
+31950,Long Bridge Aquatic Center,2026-03-28,0
+33200,17th St & New York Ave NW,2026-03-28,1
+30200,9th St & Pennsylvania Ave NW,2026-03-29,0
+31064,Gravelly Point,2026-03-29,0
+31090,Long Bridge Park / Long Bridge Dr & 6th St S,2026-03-29,0
+31108,4th & M St SW,2026-03-29,0
+31129,15th St & Pennsylvania Ave NW,2026-03-29,0
+31204,20th & E St NW,2026-03-29,0
+31206,19th & E Street NW,2026-03-29,0
+31217,USDA / 12th & C St SW,2026-03-29,2
+31218,L'Enfant Plaza / 7th & C St SW,2026-03-29,0
+31219,10th St & Constitution Ave NW,2026-03-29,0
+31220,21st & E St NW,2026-03-29,0
+31231,14th & D St NW / John A Wilson Building,2026-03-29,0
+31235,19th St & Constitution Ave NW,2026-03-29,0
+31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,2026-03-29,0
+31243,4th & C St SW,2026-03-29,0
+31244,4th & E St SW,2026-03-29,0
+31247,Jefferson Dr & 14th St SW,2026-03-29,95
+31248,Smithsonian-National Mall / Jefferson Dr & 12th St SW,2026-03-29,36
+31249,Jefferson Memorial,2026-03-29,-2
+31258,Lincoln Memorial,2026-03-29,0
+31259,20th St & Virginia Ave NW,2026-03-29,0
+31261,Virginia Ave & C St NW,2026-03-29,0
+31273,Hains Point/Buckeye & Ohio Dr SW,2026-03-29,-14
+31284,18th & C St NW,2026-03-29,0
+31287,10th St & L'Enfant Plaza SW,2026-03-29,0
+31289,Henry Bacon Dr & Lincoln Memorial Circle NW,2026-03-29,0
+31290,17th St & Independence Ave SW,2026-03-29,-4
+31292,22nd St & Constitution Ave NW,2026-03-29,0
+31294,7th & E St SW,2026-03-29,0
+31321,15th St & Constitution Ave NW,2026-03-29,-5
+31429,Rock Creek Pkwy & Pkwy Dr NW,2026-03-29,0
+31609,Maine Ave & 7th St SW,2026-03-29,-2
+31633,Independence Ave & L'Enfant Plaza SW/DOE,2026-03-29,13
+31646,Maine Ave & 9th St SW,2026-03-29,6
+31666,4th & G St SW,2026-03-29,0
+31673,Waterfront Park,2026-03-29,0
+31674,Maine Ave & Water St SW,2026-03-29,0
+31678,4th & O St SW,2026-03-29,0
+31950,Long Bridge Aquatic Center,2026-03-29,0
+33200,17th St & New York Ave NW,2026-03-29,0
