@@ -182,13 +182,15 @@ function drawHome() {
   const i = Math.round((home.out - 300) / 10), p = v.pts[i], a = v.pts[Math.max(0, i - 4)], b = v.pts[Math.min(v.pts.length - 1, i + 4)], z = small ? 52 : 82;
   const lean = Math.max(-34, Math.min(14, Math.atan2(b[1] - a[1], b[0] - a[0]) * 57.3));
   s += `<line x1="${r1(p[0])}" x2="${r1(p[0])}" y1="${r1(p[1])}" y2="${o.base + 6}" stroke="${RED}" stroke-width="1.6" stroke-dasharray="2 5"/><image href="art/rider.png" width="${z}" height="${z}" x="${r1(p[0] - z / 2)}" y="${r1(p[1] - z * .86)}" transform="rotate(${r1(lean)} ${r1(p[0])} ${r1(p[1])})"/>`;
-  if (!home.touched) s += text(p[0], p[1] - z - 2, f, "drag to send the van home", `text-anchor="middle" style="fill:#b5421f"`);
+  if (!home.touched) s += text(p[0], Math.min(p[1] - z - 2, ...v.pts.filter(q => Math.abs(q[0] - p[0]) < (small ? 84 : 100)).map(q => q[1] - (small ? 14 : 20))), f, "drag to send the van home", `text-anchor="middle" style="fill:#b5421f"`);
+  const wide = W >= 1280, name = small ? 56 : 66;                      /* "27 docks": inside the bracket, or on the line where that is low */
+  const docks = wide ? v.y(P.docks / 2) + 2 : Math.min(v.y(P.docks), ...v.pts.filter(q => q[0] > o.pad - 4 && q[0] < o.pad + name).map(q => q[1])) - 6;
   if (all.length) {                                                   /* left of the first step, above the water and the road */
     const right = Math.min(v.x(all[0][0]) - 10, p[0] - z / 2 - 6), red = `text-anchor="end" style="fill:#b5421f"`;
-    const over = Math.min(v.y(P.docks), ...v.pts.filter(q => q[0] < right + 8 && q[0] > right - (small ? 66 : 172)).map(q => q[1])) - 9;
+    const left = right - (small ? 66 : 172), over = Math.min(!wide && left < o.pad + name + 6 ? docks - f + 5 : W, v.y(P.docks), ...v.pts.filter(q => q[0] < right + 8 && q[0] > left).map(q => q[1])) - 9;
     s += text(right, over - f * 1.3, f, `${all.length} load${all.length === 1 ? "" : "s"},`, red) + text(right, over, f, `${all.reduce((t, l) => t + l[1], 0)} bikes${small ? "" : " to the depot"}`, red);
   }
-  s += `<path d="M${r1(o.pad + 6)},${r1(v.y(P.docks) + 2)}h-6V${r1(v.y(0))}h6" fill="none" stroke="${INK}" stroke-width="1.4"/>` + text(o.pad + 13, W < 1280 ? v.y(P.docks) + 17 : v.y(P.docks / 2) + 5, f, `${P.docks} docks`) +
+  s += `<path d="M${r1(o.pad + 6)},${r1(v.y(P.docks) + 2)}h-6V${r1(v.y(0))}h6" fill="none" stroke="${INK}" stroke-width="1.4"/>` + text(wide ? o.pad + 13 : o.pad, docks, f, `${P.docks} docks`) +
     hours(v.x, H - (small ? 14 : 20), small);
   el.innerHTML = s;
   $("home-day").textContent = `14th St & Jefferson Dr, ${dateName(D.day)}`;
