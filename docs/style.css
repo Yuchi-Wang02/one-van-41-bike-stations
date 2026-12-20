@@ -116,7 +116,7 @@ input[type=range] { position: absolute; inset: 0; width: 100%; height: 100%; mar
 .dash > .head, .dash > .foot, .viewer { width: var(--w); margin-inline: auto }
 .dash .head { display: grid; grid-template-columns: auto minmax(0, 37em); justify-content: space-between; align-items: end; gap: 0 60px; padding-bottom: 24px }
 .dash .head p { margin: 0 }
-.if-narrow, .crops, .plans { display: none }
+.if-narrow, .crops, .plans, .crops .close { display: none }
 .viewer { position: relative; aspect-ratio: 1376 / 810; outline: 1.5px solid var(--ink); background: #faf8ee; overflow: hidden }
 .viewer img { position: absolute; inset: 0; width: 100%; height: 100%; display: block }
 .spots button { position: absolute; padding: 0; border: 0; border-radius: 8px; transition: background-color .12s }
@@ -129,6 +129,7 @@ input[type=range] { position: absolute; inset: 0; width: 100%; height: 100%; mar
 .viewer:not(.used) [data-what=plan][data-value="7"]:not([tabindex])::after { content: ""; position: absolute; inset: 8%; border: 2px solid var(--red); border-radius: 50%; animation: call 1.8s ease-out infinite }
 @keyframes call { from { transform: scale(.55); opacity: 1 } to { transform: scale(1.7); opacity: 0 } }
 .viewer.hint .spots button:not([aria-current]) { box-shadow: inset 0 0 0 2px var(--red) }      /* a click beside every live place shows where they are */
+.viewer.hint::after { content: attr(data-hint); position: absolute; left: 56.2%; bottom: 1.4%; transform: translateX(-50%); padding: 8px 16px 9px; border-radius: 6px; background: var(--ink); color: #faf8ee; font-size: 15px; line-height: 1.35; white-space: nowrap; pointer-events: none }
 .unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 40px; padding-top: 16px }
 .foot .cap { max-width: 40em; margin: 0 }
@@ -246,7 +247,6 @@ footer p { max-width: 38em }
   .answer { margin: 22px 20px 24px }
   .answer .say { font-size: calc((100vw - 40px) * .0775) }
   .answer table { font-size: 16px }
-  .answer tbody th { white-space: normal }
   .hero svg { aspect-ratio: 10 / 8 }
   #day-maps { gap: 16px } .tally { margin-top: 4px; gap: 16px } .tally b { font-size: 30px } .tally > :first-child { min-width: 8.6em } #day-maps .switch button, .day .name { font-size: 18px }
   .time { margin: 14px 0 12px }
@@ -283,6 +283,9 @@ footer p { max-width: 38em }
   .pick { grid-template-columns: repeat(4, 1fr); column-gap: 6px }
   .viewer { height: 540px; aspect-ratio: auto; overflow: auto hidden }     /* large enough to read; the rest is a swipe away */
   .viewer img { inset: 0 auto 0 0; width: 784px; max-width: none }
+  .crops .close { display: block; margin-top: 3px; font: 400 15px/1.45 var(--sans); color: var(--soft); text-wrap: balance }      /* with a closer cut of the same page, so that a phone shows readable words */
 }
-@media (max-width: 370px) { .hero nav { column-gap: 14px } .day .name { font-size: 16px } .pick { grid-template-columns: repeat(3, 1fr) } .answer table { font-size: 15px } .answer thead th { padding-left: .7em } .answer tbody th { font-size: 14px; white-space: nowrap } .answer thead th:first-child { white-space: normal } }
+@media (max-width: 389px) { .answer thead th { vertical-align: bottom } .answer thead th:first-child { white-space: normal; text-wrap: balance } }
+@media (max-width: 370px) { .hero nav { column-gap: 14px } .day .name { font-size: 16px } .pick { grid-template-columns: repeat(3, 1fr) } .answer table { font-size: 15px } .answer thead th { padding-left: .7em } .answer tbody th { font-size: 14px } }
+@media (max-width: 345px) { .answer thead th { white-space: normal } .answer td:nth-child(n) { padding-left: .4em } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .viewer ::after { animation: none !important } }

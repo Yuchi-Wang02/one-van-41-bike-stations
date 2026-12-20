@@ -249,6 +249,7 @@ PROOF, WHEN, CROWD, HELD, SPEED, BUSY = (S[k] for k in ("proof", "when", "crowd"
 PLAN = {name: f"{plan['failed']:,}" for name, plan in S["plans"].items()}
 HOURS = {name: f"{plan['hours']:.0f}" for name, plan in S["plans"].items()}
 LESS = {name: f"{abs(plan['change']):.0%}" for name, plan in S["plans"].items()}
+MORE_TRIPS, MORE_HOURS = (abs(S["plans"][ex.RUN_SHEET][k] - S["plans"][ex.FIRST][k]) for k in ("failed", "hours"))      # the twelve-hour van that puts 14th St first, against the run sheet
 LESS_IN_A_NEW_YEAR = {name: f"{abs(plan['change']):.0%}" for name, plan in HELD.items()}
 CITY = {year: f"{share:.1%}" for year, share in CROWD["same_weekend_mid_march"].items()}
 
@@ -369,6 +370,8 @@ QUOTED = [
     ("30% full", f"{cfg.OPENING:.0%} full", [README, METHODS, SITE, SHEET]),
     ("1,394 failed trips in 146 hours, against 1,573 in 66", f"{PLAN[ex.FIRST]} failed trips in {HOURS[ex.FIRST]} hours, against {PLAN[ex.RUN_SHEET]} in {HOURS[ex.RUN_SHEET]}", [SITE]),
     ("49% fewer failed trips than with no van, in 66 van hours", f"{LESS[ex.RUN_SHEET]} fewer failed trips than with no van, in {HOURS[ex.RUN_SHEET]} van hours", [README]),
+    ("the 80 extra hours keep only 179 more trips, about 2 per hour", f"the {MORE_HOURS:.0f} extra hours keep only {MORE_TRIPS} more trips, about {MORE_TRIPS / MORE_HOURS:.0f} per hour", [README]),
+    ("80 more hours keep 179 more trips, about 2 per hour", f"{MORE_HOURS:.0f} more hours keep {MORE_TRIPS} more trips, about {MORE_TRIPS / MORE_HOURS:.0f} per hour", [SITE]),
     ("takes 145 hours for 48%", f"takes {HOURS[ex.ONE_VAN]} hours for {LESS[ex.ONE_VAN]}", [README]),
     ("| 2,878 | −7% |", f"| {PLAN[ex.REWARD]} | −{LESS[ex.REWARD]} |", [README]),
     ("744 trips fail at 14th St and 365 at 12th St", "{} trips fail at 14th St and {} at 12th St".format(*(one("where_trips_fail", "nobody", station=s) for s in (cfg.S14, cfg.S12))), [README]),

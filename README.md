@@ -2,9 +2,9 @@
 
 # One Van, 41 Bike Stations: Where Should It Go?
 
-**Park it at the one that overflows and take the extra bikes to a depot. In a replay of 53,116 Capital Bikeshare trips, that means 49% fewer failed trips than with no van, in 66 van hours. Driving to all 41 takes 145 hours for 48%.** A trip fails when the rider finds no bike at the start or no free dock at the end.
+**Park it at the one that overflows most and take the extra bikes to a depot. In a replay of 53,116 Capital Bikeshare trips on 12 cherry blossom festival days, that means 49% fewer failed trips than with no van, in 66 van hours. A van that drives to whichever station needs it most takes 145 hours for 48%.** A trip fails when the rider finds no bike at the start or no free dock at the end.
 
-[**Try the dashboard**](https://yuchi-wang02.github.io/one-van-41-bike-stations/#dashboard) · [Read the story](https://yuchi-wang02.github.io/one-van-41-bike-stations/) · [Run sheet (PDF)](docs/run-sheet.pdf) · [Planner (Excel)](excel/Peak_Bloom_Planner.xlsx) · [Methods](METHODS.md)
+[**Try the dashboard**](https://yuchi-wang02.github.io/one-van-41-bike-stations/#dashboard) · [Read the story](https://yuchi-wang02.github.io/one-van-41-bike-stations/) · [Run sheet (PDF)](docs/run-sheet.pdf) · [Planner (Excel)](excel/Bike_Van_Planner.xlsx) · [Methods](METHODS.md)
 
 | Built with | What it does |
 |---|---|
@@ -12,11 +12,11 @@
 | **Python** | [A replay](playbook/replay.py) of nine plans, the one-van plans tested on a year they had not seen |
 | **SQL** | [Four queries](sql/) on 1.6 million trip records. One finds the bikes that somebody carried away |
 | **Excel** | [A planner](excel/) with live formulas: how many vans does one station need? |
-| **One page** | [A run sheet](docs/run-sheet.pdf) for the van driver, hour by hour |
+| **One page** | [A run sheet](docs/run-sheet.pdf) for the van driver: the night before, 10 am, 1 pm and 5 pm |
 
 ## The problem
 
-Capital Bikeshare has about 800 stations in and around Washington, DC. On cherry blossom weekends one of them, at Jefferson Dr & 14th St SW, takes in far more bikes than its 27 docks can hold. It overflowed on 9 of 93 March days in 2024, 2025 and 2026: 8 of the 12 March weekend days of the cherry blossom festival, and one weekday.
+Capital Bikeshare has about 800 stations in and around Washington, DC. The 41 in this project are within 2 km of the Jefferson Memorial, beside the cherry trees. On cherry blossom weekends one of them, at Jefferson Dr & 14th St SW, takes in far more bikes than its 27 docks can hold. It overflowed on 9 of 93 March days in 2024, 2025 and 2026: 8 of the 12 March weekend days of the cherry blossom festival, and one weekday.
 
 The public trip files do not say so. They list 1,565,644 rides, and no bike that somebody carried away. But you can count them. Take the classic bikes, add one for each return and take one off for each departure: on 30 March 2025 the count climbs by 144. At least 117 bikes were taken out by hand. With e-bikes it is 125, but an e-bike can sometimes be locked beside a full station.
 
@@ -24,7 +24,7 @@ The public trip files do not say so. They list 1,565,644 rides, and no bike that
 
 ## The plans
 
-A failed trip is a recorded trip that does not work in the replay: no bike at the start, or no dock at the end. "Nobody helps" is the replay without any help. The real days were different: somebody took bikes out, and all these trips worked. Trips kept are the ones that no longer fail. Every van is the same van, with the same depot 2 km away.
+A failed trip is a recorded trip that does not work in the replay: no bike at the start, or no dock at the end. "Nobody helps" is the replay without any help. The real days were different: somebody took bikes out, and all these trips worked. The file does not say how many vans or hours that took, so every plan is measured against no help. Trips kept are the ones that no longer fail. Every van is the same van, with the same depot 2 km away. The shuttle takes up to 10 bikes a run and needs no depot.
 
 | Plan, 12 festival weekend days | Failed trips | Change | Hours | Trips kept per hour |
 |---|---:|---:|---:|---:|
@@ -46,7 +46,7 @@ A failed trip is a recorded trip that does not work in the replay: no bike at th
 
 Each petal is 10 failed trips, at the station where they fail. The 13 other stations within 1 km lose 65% of them. Three stations across the river are counted, not drawn.
 
-**Is that fair to the van that drives around?** Tell it that 14th St comes first and it does better than the parked van: 1,394 failed trips. But that takes twelve hours a day and a live map of every station. From 10 am to 5 pm the two are level: 1,558 failed trips if the van also serves the other 40 stations, 1,576 if it only serves 14th St. Going home at 1 pm on quiet days then saves 20 hours and costs nothing: 1,573.
+**Is that fair to the van that drives around?** Tell it that 14th St comes first and it does better than the parked van: 1,394 failed trips. But that takes twelve hours a day and a live map of every station, and the 80 extra hours keep only 179 more trips, about 2 per hour. From 10 am to 5 pm the two are level: 1,558 failed trips if the van also serves the other 40 stations, 1,576 if it only serves 14th St. Going home at 1 pm on quiet days then saves 20 hours and costs nothing: 1,573.
 
 My first advice was the shuttle, until the replay gave it 5%.
 

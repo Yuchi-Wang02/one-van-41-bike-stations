@@ -1,4 +1,4 @@
-"""Build excel/Peak_Bloom_Planner.xlsx: plan the vans for one station on one day.
+"""Build excel/Bike_Van_Planner.xlsx: plan the vans for one station on one day.
 
     python excel/build_planner.py
 
@@ -33,7 +33,7 @@ from formula_values import fill                         # noqa: E402
 from playbook import config as cfg, rack                # noqa: E402
 from playbook.experiments import test_days              # noqa: E402
 
-FILE = HERE / "Peak_Bloom_Planner.xlsx"
+FILE = HERE / "Bike_Van_Planner.xlsx"
 HOURS = range(cfg.DAY_START_H, 24)
 START = {"day": "2025-03-30", "docks": cfg.DOCKS_14, "opening": round(cfg.OPENING * cfg.DOCKS_14), "arrive": dt.time(cfg.SHIFT[0]), "home": dt.time(cfg.SHIFT[1]),
          "vans": 1, "load": cfg.VAN_BIKES, "km": cfg.DEPOT_KM, "road": cfg.ROAD_FACTOR, "kmh": cfg.VAN_KMH, "park": cfg.VAN_STOP_MIN,
@@ -124,7 +124,7 @@ def page(ws, title, text, widths, freeze=None, wide=True):
 
 
 def plan_sheet(ws, s):
-    page(ws, "Peak Bloom Planner", "Vans for one station on one day: 14th St (Jefferson Dr & 14th St SW), Washington, DC. Change the green cells and everything else follows.",
+    page(ws, "How Many Vans Does One Station Need?", "Vans for one station on one day: 14th St (Jefferson Dr & 14th St SW), Washington, DC. Change the green cells and everything else follows.",
          dict(A=33, B=14, C=29, D=16, E=8, F=8.5, G=9.5, H=10.5, I=9.5, J=12, K=9, L=7.5, M=12, N=9, O=8.5), "A5")
     for cell, text in {"A4": "Your choices", "A19": "What it takes", "A32": "Bikes in the docks at the end of each hour. A bar that touches the line is a full station.",
                        "D27": "One hour, step by step"}.items():
@@ -325,7 +325,7 @@ def build(path=FILE, **changes):
     days = {d: test_days().moves(d)[cfg.S14] for d in cfg.TEST_DAYS}
     book = Workbook()
     book._named_styles["Normal"].font = Font(name="Arial", size=10, color=INK)
-    book.properties.title, book.properties.creator = "Peak Bloom Planner", "Yuchi Wang"
+    book.properties.title, book.properties.creator = "How Many Vans Does One Station Need?", "Yuchi Wang"
     plan = book.active
     plan.title = "Plan"
     days_sheet(book.create_sheet("Days"), days)

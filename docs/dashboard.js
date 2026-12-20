@@ -63,7 +63,7 @@ async function show(next, told) {
   if (told) say.textContent = `${page(at.page).name}. ${D.say[name(at)]}`;
   if (at.page === "plan") for (let n = 1; n < 10; n++) load(file({ ...at, plan: n }));
 }
-box.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { box.classList.add("used"); show(after(b.dataset.what, b.dataset.value), true); } else if (menu.parentNode) { clearTimeout(hint); box.classList.add("hint"); hint = setTimeout(() => box.classList.remove("hint"), 900); } });      /* a click beside every live place shows where they are */
+box.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { box.classList.add("used"); show(after(b.dataset.what, b.dataset.value), true); } else if (menu.parentNode) { clearTimeout(hint); box.classList.add("hint"); say.textContent = box.dataset.hint; hint = setTimeout(() => box.classList.remove("hint"), 3000); } });      /* a click beside every live place shows where they are, and says what only the workbook can do */
 for (const kind of ["pointerover", "focusin"]) box.addEventListener(kind, e => { const b = e.target.closest("button"); if (b) load(file(after(b.dataset.what, b.dataset.value))); });
 
 few.innerHTML = SHORT.map(([n, words]) => `<button type="button" data-value="${n}">${words}</button>`).join(""); tell();
