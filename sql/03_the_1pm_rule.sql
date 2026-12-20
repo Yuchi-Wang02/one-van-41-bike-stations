@@ -1,6 +1,6 @@
--- Can the driver know by 1 pm whether the rack will overflow?
+-- Can the driver know by 1 pm whether the station will overflow?
 -- Returns minus departures at 14th St from 5 am to 1 pm, all bikes. The rule: stay at 20 or more.
--- Shown: every March day on which the rule says stay or the rack overflowed. The rule misses one, 23 March 2024.
+-- Shown: every March day on which the rule says stay or the station overflowed. The rule misses one, 23 March 2024.
 WITH moves AS (
     SELECT end_day AS day, end_hour AS hour, 1 AS bikes FROM trips WHERE end_station = '31247'
     UNION ALL
