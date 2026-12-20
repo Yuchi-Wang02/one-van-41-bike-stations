@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The run sheet | Peak Bloom Playbook</title>
+<meta name="description" content="One printable page for the van at 14th St: when to park, when to drive a load, what to count at 1 pm, and when to go home.">
+<link rel="icon" href="art/flower.svg" type="image/svg+xml">
+<style>
+/* One sheet, US Letter landscape (1056 x 816 px). The line on the left is the day.
+   Red is the van: solid while it works at the rack, broken where the 1 pm count decides. */
+@page { size: 11in 8.5in; margin: 0 }
+:root {
+  --page: #FAF8E6; --ink: #2B2530; --soft: #5A515D; --hair: #CAB2C6; --red: #D4552F;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: "Avenir Next", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --edge: 56px; --time: 149px; --line: 37px; --why: 296px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0 }
+html { background: var(--page); -webkit-print-color-adjust: exact; print-color-adjust: exact; -webkit-text-size-adjust: 100% }
+body { color: var(--ink); font: 400 14px/1.45 var(--sans); font-variant-numeric: lining-nums tabular-nums }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px }
+h1, h2, .do, .place { font-family: var(--serif); font-weight: 500 }
+
+.site { max-width: 1056px; margin: 0 auto; padding: 22px var(--edge) 0; font-size: 13px; display: flex; gap: 24px }
+.sheet { max-width: 1056px; margin: 0 auto; padding: 46px var(--edge) 32px }
+
+header { display: grid; grid-template-columns: 1fr var(--why); align-items: end; padding-bottom: 15px; border-bottom: 2px solid var(--ink) }
+h1 { font-size: 54px; line-height: 1; letter-spacing: -.01em }
+header p { font-size: 13px; line-height: 1.5 }
+header .place { font-size: 18px; line-height: 1.3; margin-bottom: 3px; text-wrap: balance }
+
+.heads, .row, .bring, footer { display: grid; grid-template-columns: var(--time) var(--line) 1fr var(--why); position: relative }
+.heads { font-size: 11.5px; line-height: 16px; color: var(--soft); padding: 8px 0 0 }
+.heads :nth-child(2), .step, footer :nth-child(2) { grid-column: 3 }
+
+.row { min-height: 87px }
+h2 { font-size: 25px; line-height: 30px; padding-top: 16px; white-space: nowrap }
+h2 small { font-size: 17px }
+.step, .why { border-top: 1px solid var(--hair) }
+.step { padding: 15px 8px 13px 0 }
+.do { font-size: 22px; line-height: 30px; text-wrap: balance }
+.how { color: var(--soft); text-wrap: pretty }
+.why { padding: 19px 0 13px; font-size: 12.5px; line-height: 21px }
+.why p { display: grid; grid-template-columns: 70px 1fr }
+.why b { font-weight: 600 }
+.why span { color: var(--soft) }
+.heads + .leg .row:first-child > div { border-color: transparent }
+
+/* the day as one line: a leg runs from its first stop to the first stop of the next leg */
+.leg { position: relative }
+.leg::before { content: ""; position: absolute; left: calc(var(--time) + 6px); top: 31px; bottom: -31px; border-left: 2px solid var(--ink) }
+.on::before, .maybe::before { left: calc(var(--time) + 5px); border-left: 4px solid var(--red) }
+.maybe::before { border-left-style: dashed }
+.home::before { display: none }
+.stop::before { content: ""; position: absolute; left: var(--time); top: 24px; width: 14px; height: 14px; border: 2px solid var(--ink); border-radius: 50%; background: var(--page) }
+.on .stop::before, .home .stop::before { border-color: var(--red); background: var(--red) }
+.maybe .stop::before { border-color: var(--red) }
+
+/* tried and crossed out */
+s { position: relative; display: inline-block; text-decoration: none }
+s svg { position: absolute; left: -5px; top: 0; width: calc(100% + 10px); height: 100%; overflow: visible }
+s path { fill: none; stroke: var(--red); stroke-width: 2; stroke-linecap: round; vector-effect: non-scaling-stroke }
+
+.bring { border-top: 2px solid var(--ink); border-bottom: 1px solid var(--hair); align-items: baseline; padding: 9px 0 10px }
+.bring h2, .bring .do { font-size: 18px; line-height: 26px; padding: 0 }
+.bring .do { grid-column: 3 }
+.bring .why { border: 0; padding: 0 }
+footer { font-size: 10.5px; line-height: 1.5; color: var(--soft); padding-top: 11px; text-wrap: pretty }
+footer p:nth-child(2) { padding-right: 30px }
+
+@media print {
+  .site { display: none }
+  .sheet { width: 11in; max-width: none; height: 8.45in; overflow: hidden }
+}
+@media screen and (max-width: 1000px) {
+  :root { --edge: 32px; --time: 122px; --line: 34px; --why: 250px }
+  h1 { font-size: 44px }
+  h2 { font-size: 21px } h2 small { font-size: 15px }
+  .do { font-size: 19px; line-height: 26px }
+  .stop::before { top: 24px }
+}
+@media screen and (max-width: 699px) {
+  :root { --edge: 22px; --time: 0px }
+  body { font-size: 15px }
+  .site { font-size: 14px }
+  .sheet { padding-top: 30px; padding-bottom: 40px }
+  header, .heads, .row, .bring, footer { display: block }
+  h1 { font-size: 46px; margin-bottom: 14px }
+  header p { font-size: 15px } header .place { font-size: 20px }
+  .heads { display: none }
+  .row { padding: 0 0 18px 34px }
+  .row h2 { border-top: 1px solid var(--hair); padding-top: 15px; font-size: 25px } h2 small { font-size: 17px }
+  .leg:first-of-type .row:first-child h2, .heads + .leg .row:first-child h2 { border-color: transparent }
+  .step, .why { border: 0; padding: 0 }
+  .do { font-size: 20px; line-height: 27px; margin-top: 3px }
+  s { white-space: nowrap; font-size: min(20px, 5.3vw) }
+  .why { margin-top: 9px; font-size: 14px; line-height: 22px }
+  .why p { grid-template-columns: 76px 1fr }
+  .bring { padding: 14px 0 16px 34px }
+  .bring h2 { font-size: 25px; line-height: 30px } .bring .do { font-size: 20px; line-height: 27px; margin-top: 3px }
+  .bring .why { margin-top: 9px }
+  footer { font-size: 13px; padding-top: 16px } footer p + p { margin-top: 10px }
+}
+</style>
+</head>
+<body>
+<nav class="site"><a href="index.html">Back to the site</a><a href="run-sheet.pdf">Print version (PDF)</a></nav>
+<main class="sheet">
+<header>
+  <h1>The run sheet</h1>
+  <div>
+    <p class="place">Jefferson Dr &amp; 14th&nbsp;St&nbsp;SW, 27&nbsp;docks</p>
+    <p>The festival’s weekend days in March:<br>20, 21, 27 and 28 March 2027</p>
+  </div>
+</header>
+
+<div class="heads"><p>When</p><p>What to do</p><p>What March 2024, 2025 and 2026 show</p></div>
+
+<div class="leg">
+  <section class="row stop">
+    <h2>This week</h2>
+    <div class="step"><p class="do">Book one van</p><p class="how">For all four days, even if the trees peak early.</p></div>
+    <div class="why"><p><b>8 of 12</b><span>festival weekend days overflowed</span></p><p><b>0 of 17</b><span>earlier weekend days in March did</span></p></div>
+  </section>
+  <section class="row stop">
+    <h2>Night before</h2>
+    <div class="step"><p class="do">Leave the racks about a third full</p><p class="how">All the racks near the Basin. At 14th&nbsp;St that is 8&nbsp;bikes.</p></div>
+    <div class="why"><p><b>1,576</b><span>failed trips with the van, a third full</span></p><p><b>3,899</b><span>the same, half full</span></p></div>
+  </section>
+</div>
+<div class="leg on">
+  <section class="row stop">
+    <h2>10:00 <small>am</small></h2>
+    <div class="step"><p class="do">Park the van at the rack</p><p class="how">At 18 bikes or more, take all but 8 to the depot. Come&nbsp;back.</p></div>
+    <div class="why"><p><b>1,576</b><span>failed trips, van from 10 am</span></p><p><b>1,723</b><span>an hour later, 147 more</span></p></div>
+  </section>
+</div>
+<div class="leg maybe">
+  <section class="row stop">
+    <h2>1:00 <small>pm</small></h2>
+    <div class="step"><p class="do">Add bikes taken and bikes in the rack</p><p class="how">28 or more (the 8 from 5&nbsp;am and 20 more), stay. Fewer, go&nbsp;home.</p></div>
+    <div class="why"><p><b>11 of 12</b><span>festival weekend days called right</span></p><p><b>1</b><span>missed, 23 March 2024</span></p></div>
+  </section>
+  <section class="row">
+    <h2>Afternoon</h2>
+    <div class="step"><p class="do"><s>Shuttle bikes 324 m to 12th St<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 63 L100 41"/></svg></s></p><p class="how">Skip it. The rack next door fills up too.</p></div>
+    <div class="why"><p><b>5%</b><span>fewer failed trips, at best</span></p><p><b>49%</b><span>fewer with the parked van</span></p></div>
+  </section>
+</div>
+<div class="leg home">
+  <section class="row stop">
+    <h2>5:00 <small>pm</small></h2>
+    <div class="step"><p class="do">Go home</p><p class="how">Finish the load you are on. Start no new one.</p></div>
+    <div class="why"><p><b>98</b><span>riders refused at this rack in 12 days</span></p><p><b>95</b><span>if the van stays an hour longer</span></p></div>
+  </section>
+</div>
+
+<section class="bring">
+  <h2>The depot</h2>
+  <p class="do">2&nbsp;km away or less, about 40&nbsp;minutes a trip</p>
+  <p class="why"><span>At 4 km, 258 more trips fail.</span></p>
+</section>
+
+<footer>
+  <p>Peak Bloom Playbook</p>
+  <p>Failed trips and refused riders come from a replay of past trips, not a trial: the 12 festival weekend days of March 2024, 2025 and 2026. A failed trip is a recorded trip that does not work in the replay: no bike at the start, or no dock at the end.</p>
+  <p>Source: Capital Bikeshare trip history. Not affiliated with Capital Bikeshare, Lyft, DDOT, the National Park Service or the festival.</p>
+</footer>
+</main>
+</body>
+</html>
