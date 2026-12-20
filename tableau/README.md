@@ -2,9 +2,9 @@
 
 [![Nine plans by failed trips and van hours, on a painted road](../docs/art/dashboard_plan.jpg)](https://yuchi-wang02.github.io/one-van-41-bike-stations/#dashboard)
 
-**One van, 41 bike stations: where should it go?** Ten pages follow the stations around the Tidal Basin in Washington, DC, from morning to night, and end with one decision. Pick an hour, a day or a station, and every page keeps it.
+**One van, 41 bike stations: where should it go?** Ten pages follow the stations around the Tidal Basin in Washington, DC, from morning to night, and lead to one decision. Pick an hour, a day or a station, and every page keeps it.
 
-[Click through it in the browser](https://yuchi-wang02.github.io/one-van-41-bike-stations/#dashboard), or download `One Van, 41 Bike Stations.twbx` from this folder. It opens in Tableau Desktop and in the free [Tableau Reader](https://www.tableau.com/products/reader), version 2025.3 or newer. The data is inside.
+[**Open the live dashboard**](https://yuchi-wang02.github.io/one-van-41-bike-stations/live/), published on Tableau Public. On a phone, [the website](https://yuchi-wang02.github.io/one-van-41-bike-stations/#dashboard) is easier to read. Or download `One Van, 41 Bike Stations.twbx` from this folder: it opens in Tableau Desktop and in the free [Tableau Reader](https://www.tableau.com/products/reader), version 2025.3 or newer. The data is inside.
 
 | Page | The question it answers | How it is built |
 |---|---|---|

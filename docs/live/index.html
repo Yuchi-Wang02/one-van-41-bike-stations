@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live dashboard: One Van, 41 Bike Stations</title>
+<meta name="description" content="Where should one van go when 41 bike stations fill up at cherry blossom time? Ten linked Tableau pages, live and sized to your window. By Yuchi Wang.">
+<meta property="og:title" content="Live dashboard: One Van, 41 Bike Stations">
+<meta property="og:description" content="Where should one van go when 41 bike stations fill up at cherry blossom time? Ten linked Tableau pages. Click an hour, a day or a station, and every page keeps it. By Yuchi Wang.">
+<meta property="og:image" content="https://yuchi-wang02.github.io/one-van-41-bike-stations/art/social_preview.jpg">
+<meta property="og:image:alt" content="A pink road falls from 3,100 failed trips to a parked van with a bike trailer. 49% fewer failed trips in a replay of 53,116 trips.">
+<meta property="og:url" content="https://yuchi-wang02.github.io/one-van-41-bike-stations/live/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../art/flower.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="live-page">
+<header>
+  <a class="home" href="../">One Van, 41 Bike Stations</a>
+  <span class="cap" id="state" role="status"></span>
+  <nav><a href="../">Website</a> <a href="https://github.com/Yuchi-Wang02/one-van-41-bike-stations">Code on GitHub</a></nav>
+</header>
+<main id="stage">
+  <!-- The dashboard is 1376 x 810. The script makes it smaller when the window is smaller. The picture behind it is the same page: it
+       shows until the live one has opened. No toolbar: its Undo empties a page whose pictures change with a click (Tableau, December 2026).
+       scrolling="no": Tableau keeps 27 px for the toolbar it does not show, and the wheel would slide the page up by that much. -->
+  <iframe id="viz" width="1376" height="810" scrolling="no" hidden title="Tableau dashboard: One Van, 41 Bike Stations" allowfullscreen data-src="https://public.tableau.com/views/OneVan41BikeStations/Cover?:embed=y&amp;:showVizHome=no&amp;:toolbar=no&amp;:display_count=no"></iframe>
+  <div id="small" hidden>
+    <h1>This dashboard needs a bigger screen.</h1>
+    <p>It has ten pages made for a computer. The website shows three of them at a size you can read here.</p>
+    <p class="links"><a href="../#dashboard">See them on the website</a> <a href="https://public.tableau.com/views/OneVan41BikeStations/Cover?:showVizHome=no">Open it anyway</a></p>
+    <img src="../art/cover.jpg" alt="A pink road curls over the Tidal Basin, with cherry blossoms and willows." loading="lazy">
+  </div>
+  <noscript><p class="note">The dashboard needs JavaScript. <a href="../">Back to the website</a></p></noscript>
+</main>
+<script>
+const W = 1376, H = 810, at = id => document.getElementById(id), stage = at("stage"), viz = at("viz"), small = at("small"), state = at("state");
+function fit() {
+  const w = stage.clientWidth, h = stage.clientHeight, s = Math.min(1, w / W, h / H), ok = s >= .5;
+  viz.hidden = !ok; small.hidden = ok;
+  if (!ok) return state.textContent = "";
+  if (!viz.src) { viz.src = viz.dataset.src; state.textContent = "Opening the live version, about four seconds"; }
+  viz.style.transform = `translate(${(w - W * s) / 2}px, ${Math.min(40, (h - H * s) / 2)}px) scale(${s})`;
+}
+addEventListener("resize", fit);
+addEventListener("message", e => { if (e.origin === "https://public.tableau.com" && e.data === "tableau.completed") state.innerHTML = 'Live from <a href="https://public.tableau.com/app/profile/yuchi.wang1142/viz/OneVan41BikeStations/Cover">Tableau Public</a>'; });
+fit();
+</script>
+</body>
+</html>

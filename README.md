@@ -4,7 +4,7 @@
 
 **Park it at the one that overflows most and take the extra bikes to a depot. In a replay of 53,116 Capital Bikeshare trips on 12 cherry blossom festival days, that means 49% fewer failed trips than with no van, in 66 van hours. A van that drives to whichever station needs it most takes 145 hours for 48%.** A trip fails when the rider finds no bike at the start or no free dock at the end.
 
-[**Try the dashboard**](https://yuchi-wang02.github.io/one-van-41-bike-stations/#dashboard) · [Read the story](https://yuchi-wang02.github.io/one-van-41-bike-stations/) · [Run sheet (PDF)](docs/run-sheet.pdf) · [Planner (Excel)](excel/Bike_Van_Planner.xlsx) · [Methods](METHODS.md)
+[**Live dashboard (Tableau)**](https://yuchi-wang02.github.io/one-van-41-bike-stations/live/) · [Website](https://yuchi-wang02.github.io/one-van-41-bike-stations/) · [Run sheet (PDF)](docs/run-sheet.pdf) · [Planner (Excel)](excel/Bike_Van_Planner.xlsx) · [Methods](METHODS.md)
 
 | Built with | What it does |
 |---|---|

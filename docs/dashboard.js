@@ -33,11 +33,12 @@ function places() {
 function mark() {
   menu.childNodes.forEach(b => b.dataset.value === at.page ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
   here.childNodes.forEach(b => { if (b.dataset.what === "plan" || b.dataset.what === "lit") b.setAttribute("aria-pressed", +b.dataset.value === at[b.dataset.what]); });
-  /* the corner "Your choices" on the pages that do not use a choice themselves */
-  now.hidden = at.now === 16 || own[at.page] === "now"; now.style.backgroundPositionY = `${(at.now - 6) / 14 * 100}%`;
+  /* the corner "Your choices" on the pages that do not use a choice themselves; the Cover has no such corner */
+  const bare = at.page === "cover";
+  now.hidden = bare || at.now === 16 || own[at.page] === "now"; now.style.backgroundPositionY = `${(at.now - 6) / 14 * 100}%`;
   if (!at.lit && clear.contains(document.activeElement)) menu.querySelector("[aria-current]").focus({ preventScroll: true });
   clear.hidden = !at.lit || own[at.page] !== "lit"; clear.firstChild.dataset.value = at.lit;
-  lit.hidden = !at.lit || own[at.page] === "lit"; lit.style.backgroundPositionY = `${DAYS.indexOf(at.lit) / 5 * 100}%`;
+  lit.hidden = bare || !at.lit || own[at.page] === "lit"; lit.style.backgroundPositionY = `${DAYS.indexOf(at.lit) / 5 * 100}%`;
 }
 /* on a phone: four plans under the picture, and what each of them does in readable size */
 const few = document.getElementById("plan-pick"), said = document.getElementById("plan-said"), SHORT = [[1, "Parked van"], [7, "Shuttle to 12th St"], [4, "One van for all 41"], [6, "Two vans"]];
